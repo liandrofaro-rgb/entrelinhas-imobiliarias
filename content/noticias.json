@@ -7739,5 +7739,77 @@
     "url": "https://conjur.com.br/2026-nov-20/condominio-indenizara-restaurante-por-fechamento-forcado-do-empreendimento/"
    }
   ]
+ },
+ {
+  "slug": "tjrs-torres-liminar-multipropriedade-cota-hotel-suspende-parcelas-pedido-rescisao-sumula-543",
+  "titulo": "TJRS (liminar): comprador de cota de hotel em multipropriedade que pede rescisão tem parcelas e encargos suspensos.",
+  "subtitulo": "Em Torres (RS), a juíza negou a rescisão imediata do contrato, mas mandou suspender as cobranças e proibiu a negativação enquanto o processo discute quanto será devolvido.",
+  "descricao": "Em decisão liminar, a 2ª Vara Cível de Torres/RS suspendeu parcelas e encargos de uma cota de multipropriedade após a notificação de desistência dos compradores, deixando para a sentença o valor a restituir.",
+  "orgao": "TJRS",
+  "area": "Imóvel na planta / multipropriedade",
+  "data_publicacao": "2026-11-22",
+  "imagem": "ilustracao-hospedagem.svg",
+  "imagem_alt": "Ilustração de uma mala de viagem ao lado de uma casa, símbolo de hospedagem e multipropriedade",
+  "resumo": [
+   "Decisão ==liminar== (provisória) da 2ª Vara Cível de Torres/RS, ainda sujeita ao andamento do processo.",
+   "Dois consumidores compraram, por ==R$ 74,9 mil==, uma cota de hotel em multipropriedade em Canela/RS e depois pediram a rescisão.",
+   "A juíza ==negou a rescisão imediata==, mas suspendeu parcelas e encargos vencidos desde 31 de julho de 2026 e os que vencerem até o julgamento.",
+   "Ficou proibida a ==negativação== dos compradores por esses débitos, com multa diária de R$ 500 em caso de descumprimento.",
+   "O valor a ser devolvido e a retenção de 50% pretendida pela empresa serão discutidos ao longo do processo."
+  ],
+  "aconteceu": [
+   "Segundo o relato dos compradores, publicado pelo Migalhas, eles foram abordados durante uma viagem de férias a Gramado e convencidos a adquirir uma **cota de participação em um hotel em regime de multipropriedade**, em Canela (RS), por R$ 74,9 mil. Afirmam que a abordagem veio acompanhada de promessas de alta rentabilidade por um sistema de locação, que não se concretizaram.",
+   "Eles alegam falta de transparência, retornos baixos e cobrança elevada de taxas condominiais e operacionais. Ao tentarem desfazer o contrato por via extrajudicial, foram informados de que a empresa reteria **50% dos valores pagos**, além de outras despesas, o que consideraram abusivo. Então ajuizaram ação de rescisão com restituição de valores e pediram, em caráter liminar, o fim do vínculo, a suspensão das cobranças (parcelas, taxas condominiais e IPTU) e a proibição de negativação. Esses são os argumentos de uma das partes; a posição da empresa não foi detalhada na fonte."
+  ],
+  "lei": [
+   "Súmula 543 do STJ (citada na decisão, conforme a fonte)."
+  ],
+  "decisao_titulo": "O que a Justiça decidiu, por enquanto",
+  "decisao": [
+   "A juíza **Rosane Ben Da Costa** negou a liminar de rescisão do contrato: para ela, o desfazimento definitivo é o objeto principal da ação e depende da manifestação da empresa e do exame das restituições devidas. Já quanto às demais medidas, entendeu que o comprador de fração em multipropriedade ==pode manifestar o desinteresse em continuar== e que, depois dessa manifestação formal, não seria razoável obrigá-lo a seguir pagando parcelas e custos de manutenção de um bem que não pretende usar.",
+   "A decisão aponta que a discussão restante tende a recair sobre o valor a ser devolvido e a legalidade do percentual retido, nos moldes da Súmula 543 do STJ. A magistrada reconheceu o risco de prejuízo financeiro e de restrição de crédito e destacou que a suspensão pode ser revertida se a ação for julgada improcedente, pois a empresa poderia cobrar os valores por vias próprias.",
+   "Foram suspensas as parcelas e os encargos contratuais vencidos a partir de **31 de julho de 2026** (data da notificação extrajudicial) e os que vencerem até o julgamento definitivo. A negativação dos compradores por esses débitos foi proibida, e eventuais restrições devem ser retiradas em até cinco dias após a intimação, sob multa diária de R$ 500. A data da decisão não foi informada pela fonte."
+  ],
+  "destaque": "A liminar ==não encerra o contrato==: ela apenas suspende as cobranças enquanto o processo discute quanto será devolvido.",
+  "entrelinhas_titulo": "Nas entrelinhas: desistir é uma coisa, definir quanto devolver é outra",
+  "entrelinhas": [
+   "**O conflito de fundo.** De um lado, compradores que dizem ter sido atraídos por promessa de rentabilidade e hoje querem sair. De outro, uma empresa que pretende reter metade do que foi pago. A liminar não resolve quem tem razão sobre esse percentual; apenas evita que as cobranças e a negativação se acumulem enquanto isso é discutido.",
+   "**Quem decide.** Quem decidiu foi a juíza de primeira instância, de forma provisória e a partir do que as partes apresentaram até aquele momento. A sentença ainda poderá reexaminar os pontos, inclusive a suspensão.",
+   "**Efeito prático.** A decisão indica que a notificação formal de desistência pode ser tratada como marco para suspender cobranças, com a retenção de valores discutida depois. Segundo a fonte, o ponto de partida foi a data da notificação extrajudicial, e a juíza apoiou-se na Súmula 543 do STJ.",
+   "**Limites.** É uma decisão liminar de uma vara, em um caso concreto, que não vincula outros juízes. Informação geral, não orientação para caso concreto."
+  ],
+  "sintese": "Em uma frase: **uma juíza do RS suspendeu, em liminar, parcelas e encargos de uma cota de hotel em multipropriedade depois do pedido de rescisão, mas deixou para o fim do processo definir quanto será devolvido aos compradores.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Tribunal de Justiça do Rio Grande do Sul · 2ª Vara Cível de Torres"
+   ],
+   [
+    "Natureza",
+    "Decisão liminar (provisória)"
+   ],
+   [
+    "Juíza",
+    "Rosane Ben Da Costa"
+   ],
+   [
+    "Processo",
+    "5011981-49.2026.8.21.0072"
+   ],
+   [
+    "Data da decisão",
+    "Não informada pela fonte"
+   ],
+   [
+    "Divulgação",
+    "22 de novembro de 2026 (Migalhas)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Migalhas ↗",
+    "url": "https://www.migalhas.com.br/quentes/468800/justica-suspende-parcelas-de-cota-em-hotel-apos-pedido-de-rescisao"
+   }
+  ]
  }
 ]
