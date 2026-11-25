@@ -1,17 +1,22 @@
-# Última rotina — 2026-11-23 10:07 (UTC)
+# Última rotina — 2026-11-25 10:08 (UTC)
 
-## Publicado (1)
-- **TJRS (liminar): comprador de cota de hotel em multipropriedade que pede rescisão tem parcelas e encargos suspensos** — `tjrs-torres-liminar-multipropriedade-cota-hotel-suspende-parcelas-pedido-rescisao-sumula-543` — Migalhas https://www.migalhas.com.br/quentes/468800/justica-suspende-parcelas-de-cota-em-hotel-apos-pedido-de-rescisao
+## Publicado (5)
+- **TJSC: apartamento hipotecado por dívida de empresa é impenhorável sem prova de benefício à família** — `tjsc-bem-de-familia-apartamento-hipoteca-divida-empresarial-prova-beneficio-familia-tema-1261` — IBDFAM https://ibdfam.org.br/noticias/tjsc-afasta-penhora-de-imovel-hipotecado-por-falta-de-prova-de-beneficio-a-familia
+- **TJDFT mantém penhora de direitos sobre herança a que o devedor renunciou** — `tjdft-penhora-direitos-heranca-renuncia-devedor-carater-preventivo-registro-imoveis-inventario` — IBDFAM https://ibdfam.org.br/noticias/tjdft-mantem-penhora-de-direitos-sobre-heranca-para-garantir-pagamento-de-divida
+- **TJPR: marido condenado por feminicídio perde meação de bens herdados pela esposa** — `tjpr-indignidade-feminicidio-marido-sem-meacao-bens-herdados-pela-esposa-art-1814` — IBDFAM https://ibdfam.org.br/noticias/tjpr-afasta-direito-sucessorio-de-homem-condenado-por-feminicidio
+- **STJ: certidão com comunhão universal não substitui pacto antenupcial** — `stj-terceira-turma-divorcio-sem-pacto-antenupcial-certidao-comunhao-universal-nao-basta-comunhao-parcial` — IRIB https://www.irib.org.br/divorcio-regime-de-bens-pacto-antenupcial-solenidade-legal-certidao-de-casamento-mencao-regime-da-comunhao-universal-insuficiencia/
+- **TJES: doação homologada sem registro não permite ao menor alienar fração com alvará** — `tjes-alvara-menor-fracao-ideal-doacao-sem-registro-continuidade-propriedade-nao-constituida` — IRIB https://www.irib.org.br/alienacao-fracao-ideal-menor-incapaz-autorizacao-judicial-titulo-translativo-registro-ausencia-qualificacao-registral-principio-da-continuidade/
 
 ## Descartados
-- ConJur 22/11 (testamento com divisão desigual, TJSC Porto União): mesmo caso já publicado em 18/11 (fonte IBDFAM).
-- ANOREG: guarda compartilhada de pets (publicada em abril/2026) e herança digital no novo Código Civil (sem data confiável): antigos/fora de janela.
-- IRIB: Caixa nova linha de financiamento (matéria de 2021), artigos de opinião, notas institucionais.
-- ConJur/Migalhas de 22–23/11: trabalhista, tributário geral, penal, institucional; fora das áreas.
+- STJ 19/11 (separação obrigatória, maior de 70 anos), taxa de lazer (Conjur 11/11), IPTU/registro/sobreposição de matrículas (Informativo 908): já publicados.
+- Informativo 909 (juros compensatórios em desapropriação): só resultado de busca, página não lida por completo.
+- IBDFAM 24/11 (paternidade pós-morte com DNA, violência processual de gênero), 19/11 (pets, inseminação caseira): fora das áreas ou sem leitura completa.
+- Migalhas/ConJur de 24–25/11: trabalhista, tributário geral, penal, institucional.
 
 ## Fontes consultadas
-Home/listagens de IRIB, ConJur, Migalhas, ANOREG, Registro de Imóveis do Brasil, IBDFAM (listagem exige JS, sem itens), STJ (buscas; Informativo 910 não pôde ser lido de forma estruturada). Buscas por STF/CNJ/TJPA/Jusbrasil não renderam item novo verificável. Meta de 5 NÃO atingida (1): poucas publicações novas no período desde a rodada anterior (21/11).
+Listagens de Migalhas, ConJur, IRIB, IBDFAM, ANOREG; buscas em STJ, CNJ, TJPA (sem item novo verificável).
 
 ## Atenção do dono
-- Decisão liminar de 1ª instância; a fonte (Migalhas) não informa a data da decisão. Omiti o nome do escritório dos compradores citado na matéria.
-- "Nas entrelinhas" é interpretação minha.
+- Notícias do IRIB (STJ e TJES) baseiam-se só na ementa; a data de divulgação vem da data de publicação da página do IRIB.
+- TJSC, TJDFT e TJPR: IBDFAM não informa data de julgamento/relator; omitidos. TJPR sem número de processo.
+- "Nas entrelinhas" é interpretação minha, em especial no caso TJPR (indignidade x meação).
