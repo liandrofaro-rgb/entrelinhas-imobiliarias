@@ -8123,5 +8123,179 @@
     "url": "https://www.irib.org.br/alienacao-fracao-ideal-menor-incapaz-autorizacao-judicial-titulo-translativo-registro-ausencia-qualificacao-registral-principio-da-continuidade/"
    }
   ]
+ },
+ {
+  "slug": "stj-segunda-turma-justica-estadual-usucapiao-estado-imovel-adjudicado-execucao-trabalhista-desapropriacao-indireta",
+  "titulo": "STJ: Justiça estadual pode julgar disputa por imóvel ocupado pelo Estado, mesmo adjudicado em execução trabalhista.",
+  "subtitulo": "A Segunda Turma afastou a extinção de uma ação de usucapião do Rio Grande do Norte e mandou o caso seguir na Justiça comum, sem decidir quem é o dono.",
+  "descricao": "A Segunda Turma do STJ decidiu que cabe à Justiça estadual examinar a posse ou a propriedade de imóvel ocupado pelo poder público, ainda que o bem tenha sido transferido a terceiros em execução trabalhista.",
+  "orgao": "STJ",
+  "area": "Moradia, desapropriação e regularização",
+  "data_publicacao": "2026-11-24",
+  "imagem": "ilustracao-desapropriacao.svg",
+  "imagem_alt": "Ilustração de uma faixa atravessando uma casa, simbolizando a ocupação de um imóvel pelo poder público",
+  "resumo": [
+   "A ==Justiça comum estadual é competente== para julgar ação que discute a propriedade ou a posse de imóvel ocupado pelo poder público.",
+   "Isso vale mesmo quando o imóvel foi transferido a terceiros em uma execução trabalhista.",
+   "Para a Segunda Turma, analisar o caso, inclusive uma eventual desapropriação indireta, não viola a coisa julgada trabalhista.",
+   "O STJ não reconheceu a propriedade do Estado nem determinou indenização: essas questões ficam para a Justiça estadual."
+  ],
+  "aconteceu": [
+   "O caso envolve um terreno no Rio Grande do Norte que pertencia a uma empresa estatal de processamento de dados e foi **desapropriado por decreto estadual**. Segundo o histórico descrito na notícia, o Estado pagou a indenização, mas o decreto foi revogado depois, quando o poder público já ocupava o imóvel e fazia obras de finalidade social.",
+   "Mais tarde, o terreno foi **transferido a um sindicato em execução trabalhista**. Diante disso, o Estado ajuizou **ação de usucapião**, alegando posse de décadas, desde os anos 1980. O Tribunal de Justiça potiguar extinguiu o processo sem julgar o mérito, por entender que uma decisão favorável ao Estado poderia contrariar a sentença trabalhista já transitada em julgado.",
+   "O Estado recorreu ao STJ. Sustentou que a Justiça comum tem competência para examinar a titularidade e a posse do imóvel, inclusive diante da possibilidade de **desapropriação indireta**, que ocorre quando o poder público se apossa de um bem sem o procedimento regular de desapropriação."
+  ],
+  "lei": [
+   "O **art. 31 do Decreto-Lei 3.365/1941** prevê que os ônus e direitos que recaem sobre o imóvel desapropriado se transferem para o valor da indenização. Foi essa regra que a Turma apontou para resolver o aparente conflito entre as decisões."
+  ],
+  "decisao": [
+   "A **Segunda Turma aceitou o recurso do Estado**. Seguiu o voto-vista do ministro Afrânio Vilela, depois adotado pelo relator, ministro Teodoro Silva Santos. Para o colegiado, julgar o caso na Justiça comum não desfaz a sentença trabalhista: pode haver contradição entre os efeitos práticos das decisões, mas isso, segundo a Turma, não viola a coisa julgada.",
+   "A Turma lembrou a jurisprudência do STJ de que o poder de império da administração pública não pode ser impedido pela adjudicação trabalhista. Também citou precedentes da Primeira Seção: quando um imóvel de execução trabalhista é desapropriado, o juízo do Trabalho informa o valor do crédito ao juízo estadual, para que se reserve quantia suficiente para pagá-lo.",
+   "Ao delimitar os efeitos, o voto-vista afirmou ser necessário que a Justiça comum decida se o Estado tem o domínio ou a posse do bem e se ela é reversível. ==A decisão do STJ não reconhece a propriedade do Estado nem manda pagar indenização==; isso será examinado no prosseguimento da ação. A notícia não informa a data do julgamento nem o número do processo."
+  ],
+  "destaque": "A decisão trata de **quem julga**, e não de quem tem razão sobre o imóvel.",
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**O conflito de fundo é entre duas decisões que não se falam.** De um lado, a Justiça do Trabalho transferiu o imóvel a um credor. De outro, o poder público ocupa o bem há décadas, com obras de interesse social. O STJ não escolheu um lado: determinou que a Justiça estadual olhe a situação atual do imóvel.",
+   "**Quem decide mudou, o resultado não.** Ao reconhecer a competência estadual, o tribunal abriu a possibilidade de que o caso termine em indenização, e não em reversão da ocupação. Segundo a notícia, a Justiça comum deve verificar se a ocupação é reversível ou se configura desapropriação indireta.",
+   "**O credor trabalhista não fica sem proteção.** A solução apontada pela Turma é que o crédito seja pago a partir do valor da indenização, em vez de o imóvel voltar ao particular. É a mesma lógica que a Primeira Seção já aplica a imóveis desapropriados que estavam em execução trabalhista.",
+   "**Limites da decisão.** Ela não diz que o Estado adquiriu o terreno, nem fixa valor algum. Cada caso depende do histórico do imóvel, do decreto e do que a Justiça estadual apurar nas provas."
+  ],
+  "sintese": "Em uma frase: **o STJ mandou a Justiça estadual analisar se o Estado é dono ou possuidor do imóvel, sem decidir ainda quem tem direito a ele.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Segunda Turma"
+   ],
+   [
+    "Relator",
+    "Ministro Teodoro Silva Santos (voto-vista do ministro Afrânio Vilela)"
+   ],
+   [
+    "Origem",
+    "Tribunal de Justiça do Rio Grande do Norte"
+   ],
+   [
+    "Processo",
+    "Número não informado na fonte"
+   ],
+   [
+    "Divulgação",
+    "24 de novembro de 2026 (Conjur, com informações da assessoria do STJ)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Conjur ↗",
+    "url": "https://conjur.com.br/2026-nov-24/justica-estadual-e-competente-para-julgar-disputa-de-imovel-adjudicado/"
+   }
+  ]
+ },
+ {
+  "slug": "tjsc-doacao-verbal-nao-impede-usucapiao-extraordinaria-blumenau-sentenca-anulada",
+  "titulo": "TJSC: doação verbal de imóvel não impede ação de usucapião extraordinária.",
+  "subtitulo": "A 8ª Câmara de Direito Civil anulou sentença de Blumenau e mandou reabrir a instrução do processo.",
+  "descricao": "O TJSC entendeu que uma doação feita só de palavra não é obstáculo para pedir usucapião, embora também não sirva como título para transferir a propriedade.",
+  "orgao": "TJSC",
+  "area": "Usucapião, posse e propriedade",
+  "data_publicacao": "2026-11-19",
+  "imagem": "ilustracao-usucapiao.svg",
+  "imagem_alt": "Ilustração de uma ampulheta sobre uma casa, simbolizando o tempo de posse necessário para a usucapião",
+  "resumo": [
+   "A ==doação verbal não impede== o pedido de usucapião extraordinária, segundo a 8ª Câmara de Direito Civil do TJSC.",
+   "Doação de imóvel exige escritura pública ou instrumento particular, conforme o Código Civil; a doação só verbal não vale como título.",
+   "A sentença que rejeitou o pedido foi anulada, e o processo volta à primeira instância para produção de provas.",
+   "O tribunal ==não reconheceu a propriedade==: ela depende de a autora provar os requisitos da usucapião."
+  ],
+  "aconteceu": [
+   "Uma mulher pediu **usucapião extraordinária** de um imóvel em Blumenau (SC). Ela afirmou ter recebido a área por doação de quem, antes, havia firmado compromisso particular de compra e venda com os proprietários registrados. O juízo da 2ª Vara da Fazenda Pública julgou o pedido improcedente, com resolução do mérito.",
+   "A autora recorreu. Alegou que a própria sentença reconheceu a inadequação da via escolhida, o que não justificaria negar o pedido. Disse também que não havia outro meio prático de regularizar o imóvel: não existe matrícula individualizada para a área, o município apontou restrições urbanísticas e o proprietário registral morreu.",
+   "A usucapião extraordinária, nas palavras da própria fonte, é a aquisição da propriedade pela **posse contínua, pacífica e sem oposição por 15 anos**, prazo reduzido a dez em certas condições, independentemente de título ou boa-fé."
+  ],
+  "decisao": [
+   "A **8ª Câmara de Direito Civil do TJSC anulou a sentença** e determinou o retorno do processo à primeira instância. A relatora, desembargadora Fernanda Sell de Souto Goulart Fernandes, explicou que a usucapião é forma originária de aquisição e exige posse com ânimo de dono, contínua, pública, mansa e pacífica pelo prazo legal.",
+   "Em regra, a jurisprudência afasta a usucapião quando a posse nasce de um negócio jurídico eficaz de aquisição derivada, como a doação registrada em escritura pública. Aqui, porém, a relatora viu uma particularidade: como a doação foi apenas verbal, não há documento, e a autora não teria meios de exigir a escritura de quem recebeu o bem do proprietário registral, já que a doação é uma liberalidade. Para a magistrada, isso não é impedimento ao processamento da ação.",
+   "O tribunal ==não julgou o mérito==. Afastou o julgamento imediato e mandou retomar a instrução, para que haja provas e manifestação dos interessados. A eventual aquisição da propriedade dependerá de comprovar os requisitos legais da usucapião."
+  ],
+  "destaque": "**Doação só verbal não é título válido, mas também não fecha a porta da usucapião.**",
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**A decisão separa duas perguntas.** Uma é se a doação verbal transfere a propriedade; segundo o TJSC, não transfere. A outra é se ela impede quem ocupa o imóvel de pedir usucapião; segundo o tribunal, também não impede.",
+   "**O ponto central é a falta de documento.** A regra geral afasta a usucapião quando existe um negócio válido de aquisição, porque quem tem título pode registrá-lo. Sem nenhum papel, o ocupante, segundo a relatora, não teria como obrigar o doador a formalizar a doação.",
+   "**A vitória é processual, não patrimonial.** A sentença caiu e o processo continua, mas a autora ainda precisa provar posse com ânimo de dono pelo prazo exigido. Nada garante que o pedido será aceito ao final.",
+   "**Limites do julgado.** É decisão de uma câmara estadual, sobre as circunstâncias do caso. A fonte destaca que o imóvel não tem matrícula individualizada e que o proprietário registral morreu, fatos que pesaram na análise."
+  ],
+  "sintese": "Em uma frase: **a doação feita só de palavra não impede o pedido de usucapião, mas a propriedade só virá se a posse for provada.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Tribunal de Justiça de Santa Catarina · 8ª Câmara de Direito Civil"
+   ],
+   [
+    "Relatora",
+    "Desembargadora Fernanda Sell de Souto Goulart Fernandes"
+   ],
+   [
+    "Origem",
+    "2ª Vara da Fazenda Pública da Comarca de Blumenau"
+   ],
+   [
+    "Processo",
+    "5029303-38.2022.8.24.0008"
+   ],
+   [
+    "Divulgação",
+    "19 de novembro de 2026 (Conjur, com informações da assessoria do TJSC)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Conjur ↗",
+    "url": "https://conjur.com.br/2026-nov-19/mera-doacao-verbal-sem-escritura-publica-nao-impede-acao-de-usucapiao/"
+   }
+  ]
+ },
+ {
+  "slug": "ibdfam-adpf-1375-stf-retroatividade-uniao-estavel-separacao-de-fato-casamentos-anteriores-1988",
+  "titulo": "IBDFAM aciona o STF contra uso retroativo das regras de união estável em casamentos anteriores a 1988 (ADPF 1.375).",
+  "subtitulo": "A ação pede, entre outras coisas, a suspensão de processos que anulam partilhas antigas; o STF ainda não decidiu.",
+  "descricao": "O IBDFAM ajuizou a ADPF 1.375 para questionar decisões que aplicam regras posteriores sobre união estável e separação de fato a casamentos celebrados e extintos antes da Constituição de 1988.",
+  "orgao": "IBDFAM",
+  "area": "Divórcio, união estável e partilha",
+  "data_publicacao": "2026-11-26",
+  "imagem": "ilustracao-balanca.svg",
+  "imagem_alt": "Ilustração de uma balança de dois pratos, simbolizando a discussão jurídica sobre a aplicação da lei no tempo",
+  "resumo": [
+   "O IBDFAM ajuizou no STF a ==ADPF 1.375== contra o uso retroativo de regras sobre união estável e separação de fato.",
+   "A ação trata de casamentos celebrados e extintos antes da Constituição de 1988, com partilhas e sucessões já concluídas.",
+   "Há pedido de ==medida cautelar== para suspender processos que anulam partilhas e petições de herança nesses casos.",
+   "É um ==pedido do instituto==: o STF ainda não decidiu, e a notícia não informa o relator."
+  ],
+  "aconteceu": [
+   "O Instituto Brasileiro de Direito das Famílias e Sucessões (IBDFAM) acionou o STF por meio de uma **ADPF**, a ação que questiona atos do poder público por violação de preceitos fundamentais. O alvo são entendimentos judiciais que reconhecem uniões estáveis anteriores à Constituição de 1988 e lhes dão efeitos sobre regimes de bens e sucessões já consolidados sob a Constituição de 1946, a de 1967 e o Código Civil de 1916.",
+   "Como exemplo, a petição cita um caso analisado pelo TJRS e pela Quarta Turma do STJ: um casamento de 1947, em comunhão universal de bens, e uma relação paralela iniciada em 1968. Após a morte da esposa, em 1988, a partilha foi contestada com base no reconhecimento judicial da união estável mantida pelo marido.",
+   "Segundo o instituto, antes de 1988 só o casamento civil formava família, a mera separação de fato não extinguia a comunhão de bens, e as uniões fora do casamento eram tratadas pelo Direito das Obrigações, conforme a **Súmula 380 do STF**, com prova de contribuição financeira direta. Para o IBDFAM, aplicar a Lei 9.278/1996 e o Código Civil de 2002 ao passado permitiria anular inventários, escrituras e partilhas com mais de 30 anos."
+  ],
+  "decisao_titulo": "O que foi pedido ao STF",
+  "decisao": [
+   "O IBDFAM pede, em **caráter cautelar**, a suspensão dos processos que aplicam essas regras retroativamente, em especial ações anulatórias de partilha, petições de herança e sobrepartilhas. Como pedido subsidiário, quer que tribunais se abstenham de determinar alienação, adjudicação, transferência registral ou levantamento de bens desses acervos até o julgamento final.",
+   "No mérito, pede que o STF declare inconstitucional, com efeito vinculante, qualquer interpretação que dê eficácia retroativa ao reconhecimento da união estável e à separação de fato para extinguir regimes de bens ou desfazer partilhas e sucessões já consumadas. Também pede parâmetros: aplicar a lei vigente na data de cada efeito patrimonial ou da abertura da sucessão, e preservar julgamentos cujo prazo de ação rescisória já acabou.",
+   "A petição ressalva que direitos de relações paralelas podem ser reconhecidos se houver prova de esforço comum e respeito ao cônjuge de boa-fé, pelas regras da época (sociedades de fato e Súmula 380), limitados à parte do parceiro, sem atingir a meação ou a sucessão do cônjuge. ==Até a publicação da notícia, não havia decisão do STF==; a fonte não informa o relator."
+  ],
+  "destaque": "**É um pedido de uma entidade, e não uma decisão do Supremo.**",
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**O conflito de fundo é a lei no tempo.** De um lado, a segurança de partilhas feitas há décadas sob outras regras. De outro, a proteção a quem viveu uma relação paralela e hoje reivindica direitos. O IBDFAM defende que a evolução da lei não reescreva o passado; a ação não diz que as regras atuais são inválidas.",
+   "**Quem decide é o STF, e ainda não decidiu.** A ADPF é a petição de uma entidade. Até o Supremo analisar o pedido de cautelar, os processos seguem pelas regras e entendimentos já aplicados pelos tribunais.",
+   "**O efeito prático, se o pedido fosse aceito, seria sobre imóveis e heranças antigas.** O instituto alerta que partilhas homologadas há mais de 30 anos podem ser desfeitas. Por isso pede que, no mínimo, não se transfiram ou vendam bens dos acervos enquanto a ação não for julgada.",
+   "**Limites.** A matéria reproduz a posição do IBDFAM, uma das partes interessadas. A outra visão, a de quem pede reconhecimento de direitos patrimoniais nessas relações, não aparece na fonte lida."
+  ],
+  "sintese": "Em uma frase: **o IBDFAM pediu ao STF que impeça o uso retroativo das regras de união estável para desfazer partilhas de casamentos anteriores a 1988, e o Supremo ainda não decidiu.**",
+  "fontes": [
+   {
+    "rotulo": "IBDFAM ↗",
+    "url": "https://ibdfam.org.br/noticias/ibdfam-questiona-no-stf-aplicacao-retroativa-de-regras-sobre-uniao-estavel-e-separacao-de-fato"
+   }
+  ]
  }
 ]
