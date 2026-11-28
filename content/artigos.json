@@ -1150,5 +1150,415 @@
    "**Código Civil**, arts. 544 e 549 (doação a descendente como adiantamento da herança; doação inoficiosa)",
    "**Código Civil**, arts. 1.846, 1.992 e 2.002 a 2.006 (legítima, sonegados e colação)"
   ]
+ },
+ {
+  "slug": "print-de-tela-vale-como-prova-no-processo-civil",
+  "titulo": "Print de conversa vale como prova no processo civil: a ata notarial dá mais segurança, mas não é obrigatória.",
+  "titulo_capa": "Print vale como prova no processo civil.",
+  "subtitulo": "O STJ decidiu que a captura de tela sem ata notarial não pode ser descartada de saída. Quem duvida dela precisa impugná-la e dizer por quê.",
+  "descricao": "Análise da decisão da Terceira Turma do STJ (Informativo 911) sobre capturas de tela de aplicativo de mensagens como prova no processo civil sem ata notarial: presunção relativa, impugnação específica, perícia e reflexos em negócios imobiliários.",
+  "area": "Provas e contratos",
+  "formato": "analise",
+  "data_publicacao": "2026-11-28",
+  "relacionadas": [
+   "fiador-chaves-locacao",
+   "corretor-nao-responde-atraso-construtora",
+   "tjsp-itaquera-vicio-estrutural-infiltracoes-rescisao-locacao-culpa-locador-despejo-negado"
+  ],
+  "abertura": [
+   "Boa parte dos negócios com imóveis hoje acontece no aplicativo de mensagens. A proposta do comprador, o aceite do vendedor, o aviso do inquilino de que vai sair, a promessa do corretor sobre a documentação: tudo fica registrado em conversas que, quando o negócio dá errado, viram capturas de tela anexadas a um processo.",
+   "A tese deste texto é que ==o print é prova documental válida no processo civil, e a ata notarial é uma garantia a mais, não uma condição==. Foi o que o Superior Tribunal de Justiça (STJ) afirmou em decisão de novembro. O efeito prático é deslocar a discussão: em vez de perguntar se o print \"vale\", o processo passa a perguntar se alguém demonstrou, de forma concreta, que ele não corresponde à conversa original."
+  ],
+  "secoes": [
+   {
+    "titulo": "O que o STJ decidiu",
+    "paragrafos": [
+     "Em 17.11.26, a Terceira Turma do STJ julgou recurso especial vindo do Rio Grande do Sul (REsp 2.277.583-RS, rel. Min. Nancy Andrighi), em que uma condenação por danos morais se apoiava em capturas de tela de um aplicativo de mensagens. O tribunal de origem havia tratado a ausência de **ata notarial** (o documento em que o tabelião atesta o que viu em uma tela ou em um aparelho) como problema da prova. O STJ discordou, anulou o acórdão e mandou reabrir a instrução para apurar se as capturas conferem com as conversas.",
+     "A tese foi registrada no Informativo de Jurisprudência n. 911, de 24.11.26. Em sessão, a relatora resumiu a lógica de forma direta, segundo relato do ConJur: quem quer certeza absoluta pode encomendar a ata ao cartório, mas a falta dela não derruba o print.",
+     "> “A ausência de acompanhamento de ata notarial aos registros por captura de tela (print screen) não pode conduzir, automaticamente, à sua inadmissibilidade como meio de prova documental no processo civil.” | STJ, Terceira Turma, REsp 2.277.583-RS (Informativo 911)",
+     "A ministra Daniela Teixeira, que apresentou voto-vista e acompanhou a relatora, explicou a divisão de tarefas entre as partes. Segundo o ConJur, ela afirmou que cabe a quem contesta impugnar a captura e dizer os seus motivos, e não ao juiz presumir a fraude."
+    ]
+   },
+   {
+    "titulo": "Por que o print é tratado como fotografia",
+    "paragrafos": [
+     "O ponto de partida é o Código de Processo Civil. O art. 369 permite provar os fatos por qualquer meio legal e moralmente legítimo, ainda que não previsto em lei. O art. 422 cuida das reproduções mecânicas, como a fotografia, e o STJ enquadrou a captura de tela nessa categoria: é uma **fotografia digital** da tela, com **presunção relativa** de veracidade, isto é, vale até que se demonstre o contrário.",
+     "> “Qualquer reprodução mecânica, como a fotográfica, a cinematográfica, a fonográfica ou de outra espécie, tem aptidão para fazer prova dos fatos ou das coisas representadas, se a sua conformidade com o documento original não for impugnada por aquele contra quem foi produzida.” | Código de Processo Civil, art. 422",
+     "A ata notarial está no art. 384 do mesmo código, e a redação deixa claro que ela é feita \"a requerimento do interessado\". É uma faculdade. Por isso o STJ não aceitou transformá-la em requisito de admissão da prova: exigir ata em toda conversa juntada encareceria o processo e, na prática, excluiria quem não tem como pagar o cartório antes de ir à Justiça."
+    ]
+   },
+   {
+    "titulo": "O que muda quando a outra parte impugna",
+    "paragrafos": [
+     "A presunção não é cega. Se a parte contrária faz uma **impugnação específica**, apontando por que a captura não confere com o original (uma mensagem cortada, um contato trocado, um horário incompatível), a força do documento cai, e o print passa a depender de autenticação eletrônica ou, se ela não for possível, de **perícia**, como prevê o §1º do art. 422. A impugnação genérica, do tipo \"não reconheço esse documento\", não basta.",
+     "Segundo o Informativo, o STJ também indicou o que é indispensável para a autenticação mínima: a integralidade das mensagens, a identificação dos usuários (números de telefone e nomes de perfil) e os registros de data e horário. Um print isolado, recortado no trecho favorável, tende a convencer menos do que a sequência completa da conversa.",
+     "A distinção com o processo penal ajuda a entender o recado. No crime, em que está em jogo a liberdade e o aparelho muitas vezes fica apreendido, o rigor com a cadeia de custódia é maior. No processo civil, as duas partes participaram da conversa e têm acesso a ela, o que torna mais simples confrontar a captura com o original."
+    ]
+   },
+   {
+    "titulo": "Onde isso aparece nos negócios com imóveis",
+    "paragrafos": [
+     "Nas locações, conversas por aplicativo costumam provar o aviso de desocupação, a entrega das chaves, a reclamação de infiltração ou o acordo verbal de desconto no aluguel. Na compra e venda, registram proposta, sinal, prazos combinados e promessas sobre a documentação. Em condomínio, guardam advertências do síndico e avisos sobre obras. Em todos esses casos, a decisão reduz o risco de que a prova seja descartada por uma formalidade.",
+     "Isso não dispensa cuidado. A conversa deve ser guardada inteira, com o número do interlocutor visível, sem cortes e com datas. Quando o valor em jogo é alto ou a outra parte já dá sinais de que vai negar o que escreveu, a ata notarial continua sendo o caminho mais seguro, justamente porque leva a fé pública do tabelião e afasta a discussão sobre montagem."
+    ]
+   },
+   {
+    "titulo": "Nas entrelinhas: a prova ficou mais acessível, e o ônus de quem nega ficou mais claro",
+    "paragrafos": [
+     "O melhor argumento contra a decisão é conhecido: capturas de tela são fáceis de editar, e uma regra mais flexível poderia estimular montagens. A objeção tem peso, mas o próprio julgamento a enfrenta. O print não ganhou valor absoluto; ganhou o mesmo tratamento de uma fotografia, que vale enquanto não for impugnada de forma séria e pode ser submetida a perícia. Quem falsifica prova responde por isso, e o CPC prevê sanções para a litigância de má-fé.",
+     "A leitura mais provável é que a decisão corrige um excesso de formalismo sem criar um atalho. A dúvida real que permanece é prática: até onde vai a exigência de \"integralidade\" em conversas longas, com mensagens apagadas ou áudios. Esse ponto ainda será definido caso a caso. Por ora, ==o recado do STJ é que a forma não substitui o exame do conteúdo==, e quem nega uma conversa precisa dizer, com precisão, o que nela não é verdadeiro."
+    ]
+   }
+  ],
+  "destaque": "A ata notarial dá certeza ao print, mas não é condição para que ele valha.",
+  "destaque_apos_secao": 2,
+  "decisoes": [
+   "Captura de tela sem ata notarial como prova documental no processo civil: STJ, Terceira Turma, REsp 2.277.583-RS, rel. Min. Nancy Andrighi, julgado em 17.11.26, voto-vista da Min. Daniela Teixeira (Informativo 911, de 24.11.26)."
+  ],
+  "fontes": [
+   {
+    "rotulo": "ConJur · print de tela é prova válida mesmo sem ata notarial, 18/11/2026 ↗",
+    "url": "https://conjur.com.br/2026-nov-18/em-acao-civil-print-de-tela-e-prova-valida-mesmo-sem-ata-notarial-diz-stj/"
+   },
+   {
+    "rotulo": "Damásio · Informativo 911, tese e fundamentos do julgado ↗",
+    "url": "https://juris.damasio.com.br/jurisprudencia/julgado/911/condenacao-por-danos-morais-fundamentada-em-capturas-de-tela-print-screen-de-aplicativo-de-mensagens"
+   },
+   {
+    "rotulo": "Portal Juristec · STJ e print sem ata notarial, 19/11/2026 ↗",
+    "url": "https://portaljuristec.com.br/2026/11/19/stj-print-de-tela-pode-ser-usado-como-prova-civil-sem-ata-notarial/"
+   }
+  ],
+  "base_legal": [
+   "**Código de Processo Civil**, art. 369 (meios de prova), art. 384 (ata notarial) e art. 422 (reproduções mecânicas e fotográficas; impugnação e perícia)",
+   "**Código de Processo Civil**, arts. 77, 80 e 81 (deveres das partes e litigância de má-fé)"
+  ]
+ },
+ {
+  "slug": "adpf-1375-casamentos-antes-de-1988-partilhas-antigas",
+  "titulo": "Casamentos anteriores a 1988 e partilhas antigas: a ADPF 1.375 leva ao STF o limite da retroatividade da união estável.",
+  "titulo_capa": "Partilhas antigas e a ADPF 1.375.",
+  "subtitulo": "O IBDFAM pede que o Supremo impeça a aplicação de regras de 1996 e 2002 a casamentos, separações de fato e heranças consolidados antes da Constituição.",
+  "descricao": "Análise da ADPF 1.375, proposta pelo IBDFAM no STF contra a aplicação retroativa das regras de união estável e separação de fato a casamentos anteriores a 1988: o que se pede, o regime do Código de 1916, a Súmula 380 e o efeito sobre inventários e imóveis.",
+  "area": "União estável e partilha",
+  "formato": "analise",
+  "data_publicacao": "2026-11-28",
+  "relacionadas": [
+   "ibdfam-adpf-1375-stf-retroatividade-uniao-estavel-separacao-de-fato-casamentos-anteriores-1988",
+   "stj-uniao-estavel-idoso-regime-bens-tema-1236-nao-retroage",
+   "stj-uniao-estavel-escritura-separacao-bens-nao-retroage",
+   "stj-procuracoes-renuncia-heranca-invalidas-novo-inventario"
+  ],
+  "abertura": [
+   "Um casal se casa em 1947, no regime da comunhão universal. Anos depois, o marido passa a viver com outra mulher, sem divórcio, porque o divórcio só chegaria ao Brasil em 1977. A esposa morre em 1988, o inventário é feito e os bens são partilhados. Décadas mais tarde, essa partilha é questionada com base em uma união estável reconhecida por regras que não existiam quando tudo aconteceu.",
+   "O exemplo foi usado pelo Instituto Brasileiro de Direito de Família (IBDFAM) ao propor no Supremo Tribunal Federal (STF) a ADPF 1.375. A tese deste texto é que ==o problema não está na proteção à união estável, e sim em aplicá-la para trás, sobre patrimônios que já mudaram de mãos==. Quando isso acontece, a pergunta deixa de ser de família e passa a ser de segurança dos registros de imóveis."
+  ],
+  "secoes": [
+   {
+    "titulo": "O que a ação pede ao Supremo",
+    "paragrafos": [
+     "Em 26.11.26, o IBDFAM divulgou que propôs a **arguição de descumprimento de preceito fundamental** (ADPF, ação que leva ao STF a violação de princípios da Constituição) contra interpretações judiciais que reconhecem uniões estáveis anteriores a 05.10.1988 e, a partir delas, consideram extinta a comunhão de bens do casamento pela simples separação de fato. A notícia não informa a data do protocolo nem o relator, e ainda não há decisão do Supremo.",
+     "O pedido principal é que o STF declare inconstitucional, com efeito vinculante, qualquer interpretação que dê eficácia retroativa à união estável e à separação de fato para extinguir regimes de bens, presumir esforço comum ou desfazer transmissões por herança já consumadas em casamentos regidos pelo Código Civil de 1916. Em caráter cautelar, o instituto pede a suspensão de ações anulatórias de partilha, petições de herança e sobrepartilhas fundadas nessa tese, ou, ao menos, que os bens desses acervos não sejam vendidos, adjudicados ou transferidos até o julgamento.",
+     "> “O IBDFAM não questiona a validade atual das leis sobre união estável nem os seus efeitos para o futuro.” | Vinícius Castro, advogado e membro do IBDFAM, em nota do instituto"
+    ]
+   },
+   {
+    "titulo": "Como era a regra antes de 1988",
+    "paragrafos": [
+     "Sob o Código de 1916, o casamento era indissolúvel até a Lei do Divórcio, e a separação de fato não encerrava a comunhão de bens. O patrimônio adquirido depois da separação continuava, em regra, a integrar a meação do casal. A relação fora do casamento era chamada de **concubinato** e não gerava, por si, direito de família.",
+     "A jurisprudência criou uma saída para não deixar a companheira desamparada: tratar a convivência como uma sociedade de fato e dividir o que os dois construíram juntos, desde que houvesse prova do esforço comum. É a orientação da Súmula 380 do STF, que a própria ADPF pede para ser aplicada às relações daquela época.",
+     "> “Comprovada a existência de sociedade de fato entre os concubinos, é cabível a sua dissolução judicial, com a partilha do patrimônio adquirido pelo esforço comum.” | Súmula 380 do STF",
+     "A Constituição de 1988 reconheceu a união estável como entidade familiar, a Lei 9.278/1996 presumiu o esforço comum, e o Código Civil de 2002 passou a admitir a união estável de pessoa casada separada de fato (art. 1.723, §1º). O que a ação questiona é a aplicação dessas regras a fatos ocorridos antes delas."
+    ]
+   },
+   {
+    "titulo": "Por que o tema chega aos imóveis",
+    "paragrafos": [
+     "Quando uma partilha antiga é desfeita, o efeito não fica na família. Imóveis partilhados há trinta ou quarenta anos podem ter sido vendidos, financiados, doados ou deixados em outra herança. Desfazer a primeira partilha significa colocar em dúvida toda a cadeia de registros que veio depois, inclusive para compradores que confiaram na matrícula.",
+     "Segundo o IBDFAM, a tese permite anular inventários, escrituras públicas e partilhas homologadas há mais de três décadas, com prejuízo à meação da viúva e aos herdeiros legítimos. A ação ressalva que a pessoa que viveu a relação paralela pode ter direitos, desde que prove o esforço comum, e que eles devem ser limitados à parte do parceiro que manteve a relação, sem atingir a meação do cônjuge de boa-fé.",
+     "> “A simples separação de fato não extinguia o casamento nem interrompia a comunhão patrimonial.” | Vinícius Castro, sobre o regime anterior a 1988, em nota do IBDFAM"
+    ]
+   },
+   {
+    "titulo": "Nas entrelinhas: proteger a família de hoje sem reescrever a de ontem",
+    "paragrafos": [
+     "O argumento a favor das decisões questionadas tem força moral. Muitas companheiras daquela época trabalharam lado a lado com o parceiro e ficaram sem nada, porque o direito só enxergava a esposa. Corrigir essa injustiça parece justo. O contra-argumento é constitucional: o art. 5º, XXXVI, da Constituição protege o direito adquirido, o ato jurídico perfeito e a coisa julgada, e a sucessão se rege pela lei vigente no dia da morte. O próprio STJ tem resistido a efeitos retroativos em temas próximos, como na escolha de regime de bens por maiores de 70 anos (Tema 1.236) e na escritura de união estável que tenta impor separação total para o passado.",
+     "A leitura mais provável é que o caminho do meio, já sugerido na ação, seja o mais defensável: reconhecer direitos da companheira pela via da sociedade de fato, com prova do esforço comum, sem extinguir retroativamente a comunhão do casamento nem desfazer heranças já transmitidas. A dúvida real é como o STF tratará os processos em curso e as partilhas homologadas cujo prazo de rescisória já passou. Até lá, ==quem compra imóvel com origem em inventário antigo deve olhar a cadeia de títulos com atenção redobrada==, e quem discute uma partilha antiga deve considerar que a regra pode mudar no meio do caminho."
+    ]
+   }
+  ],
+  "destaque": "A proteção à união estável não autoriza reescrever heranças já transmitidas.",
+  "destaque_apos_secao": 2,
+  "decisoes": [
+   "ADPF 1.375, proposta pelo IBDFAM no STF contra a aplicação retroativa das regras de união estável e separação de fato a casamentos anteriores a 1988; divulgada em 26.11.26, sem decisão até a data deste texto.",
+   "Regime de bens e maiores de 70 anos sem efeito retroativo para união estável encerrada antes do julgamento do STF (Tema 1.236), conforme notícia relacionada.",
+   "Escritura de união estável não pode impor separação total de bens com efeito retroativo, conforme notícia relacionada."
+  ],
+  "fontes": [
+   {
+    "rotulo": "IBDFAM · instituto questiona no STF aplicação retroativa de regras sobre união estável, 26/11/2026 ↗",
+    "url": "https://ibdfam.org.br/noticias/ibdfam-questiona-no-stf-aplicacao-retroativa-de-regras-sobre-uniao-estavel-e-separacao-de-fato"
+   },
+   {
+    "rotulo": "Planalto · Código Civil, art. 1.723 ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei 9.278/1996 (união estável) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9278.htm"
+   }
+  ],
+  "base_legal": [
+   "**Constituição Federal**, art. 5º, XXXVI (direito adquirido, ato jurídico perfeito e coisa julgada) e art. 226, §3º (união estável)",
+   "**Código Civil**, arts. 1.723, §1º, e 1.787 (união estável de pessoa separada de fato; lei aplicável à sucessão)",
+   "**Lei 9.278/1996** (presunção de esforço comum) e **Súmula 380 do STF** (sociedade de fato entre concubinos)"
+  ]
+ },
+ {
+  "slug": "imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor",
+  "titulo": "Imóvel adjudicado e ocupado pelo Estado: quem recebeu o bem em execução pode acabar com o valor, e não com o imóvel.",
+  "titulo_capa": "Imóvel adjudicado e ocupado pelo Estado.",
+  "subtitulo": "O STJ mandou a Justiça estadual decidir a disputa entre o Estado e um sindicato que recebeu o terreno em execução trabalhista. Se houver desapropriação indireta, o crédito passa para a indenização.",
+  "descricao": "Análise da decisão da Segunda Turma do STJ sobre imóvel adjudicado em execução trabalhista e ocupado pelo Estado: competência da Justiça estadual, desapropriação indireta, sub-rogação no preço e cuidados para quem compra em leilão.",
+  "area": "Desapropriação",
+  "formato": "analise",
+  "data_publicacao": "2026-11-28",
+  "relacionadas": [
+   "stj-segunda-turma-justica-estadual-usucapiao-estado-imovel-adjudicado-execucao-trabalhista-desapropriacao-indireta",
+   "stj-primeira-secao-tema-1432-desapropriacao-momento-avaliacao-indenizacao",
+   "tjsc-desapropriacao-indireta-complementacao-pericia-memorial-descritivo",
+   "tjsp-cgj-cancelamento-hipoteca-arrematacao-exige-intimacao-credor-hipotecario"
+  ],
+  "abertura": [
+   "Arrematar ou adjudicar um imóvel em execução parece encerrar a história: o juiz expede a carta, o registro é feito e o novo dono assume o bem. Mas há uma situação em que o papel e a realidade não coincidem. O imóvel está ocupado pelo poder público, com escola, posto de saúde ou repartição funcionando ali há anos.",
+   "A tese deste texto é que ==contra a ocupação consolidada pelo Estado, a adjudicação garante o valor do imóvel, e não necessariamente o imóvel==. É o que se extrai de decisão recente do Superior Tribunal de Justiça (STJ), que mandou a Justiça estadual examinar se houve **desapropriação indireta**, isto é, a tomada do bem pelo poder público sem o processo regular de desapropriação."
+  ],
+  "secoes": [
+   {
+    "titulo": "O caso do Rio Grande do Norte",
+    "paragrafos": [
+     "O terreno pertencia a uma companhia estadual de processamento de dados. O Estado do Rio Grande do Norte editou decreto de desapropriação, pagou a indenização e passou a ocupar a área desde a década de 1980, com escolas técnicas e planos para um hospital. Depois, o decreto foi revogado. Em uma execução trabalhista contra a companhia, o terreno foi adjudicado a um sindicato de servidores.",
+     "O Estado propôs ação de usucapião na Justiça estadual. O Tribunal de Justiça do Rio Grande do Norte extinguiu o processo sem examinar o mérito, por entender que um resultado favorável ao Estado contrariaria a sentença trabalhista transitada em julgado. Em 10.11.26, a Segunda Turma do STJ deu provimento ao recurso do Estado (REsp 1.735.024, rel. Min. Teodoro Silva Santos, que adotou o voto-vista do Min. Afrânio Vilela), conforme noticiado em 24.11.26.",
+     "> “O que entendo incontornável é a necessidade de que a Justiça comum decida se o Estado tem o domínio ou posse do bem, e, ao menos, se ela é reversível no plano fático-jurídico.” | Ministro Afrânio Vilela, voto-vista, conforme o ConJur"
+    ]
+   },
+   {
+    "titulo": "Por que a coisa julgada trabalhista não impede a discussão",
+    "paragrafos": [
+     "A Justiça do Trabalho decidiu quem é credor e autorizou que o imóvel fosse usado para pagar a dívida. Ela não decidiu se o Estado tem posse ou domínio sobre a área. Por isso, segundo a Turma, examinar a situação do imóvel, inclusive a hipótese de desapropriação indireta, não desrespeita a coisa julgada trabalhista. São perguntas diferentes, e a segunda é da competência da Justiça comum estadual.",
+     "A chave está na regra antiga da Lei de Desapropriações. Quando um bem com ônus é desapropriado, os direitos de terceiros não desaparecem: mudam de lugar e passam a recair sobre o valor pago. É a chamada **sub-rogação no preço**, que a Turma usou para conciliar o crédito trabalhista com a ocupação pública.",
+     "> “Ficam subrogados no preço quaisquer ônus ou direitos que recaiam sobre o bem expropriado.” | Decreto-Lei 3.365/1941, art. 31",
+     "Precedentes da Primeira Seção já indicavam o caminho: se o imóvel penhorado na execução trabalhista for desapropriado, o juízo do Trabalho informa o valor do crédito ao juízo estadual, que reserva a quantia na indenização. O STJ não reconheceu a propriedade do Estado nem fixou indenização; apenas devolveu o caso para que a Justiça estadual decida."
+    ]
+   },
+   {
+    "titulo": "O que isso significa para quem compra em leilão",
+    "paragrafos": [
+     "A lição vale para qualquer arrematação, não só para a trabalhista. Bem ocupado por órgão público, com obra pública em funcionamento, dificilmente será devolvido ao particular. A própria Lei de Desapropriações, no art. 35, afirma que bens incorporados à Fazenda Pública não podem ser reivindicados e que a ação procedente se resolve em perdas e danos. Na prática, quem recebe esse imóvel tende a trocar a expectativa de posse por uma ação de indenização, com o tempo e a fila de precatórios que isso implica.",
+     "Antes de lançar em leilão, vale conferir quem ocupa o imóvel e a que título, se há decreto de utilidade pública, mesmo revogado, e se existe ação possessória, de usucapião ou de desapropriação envolvendo a área. O edital e a matrícula nem sempre contam essa história. Uma visita ao local e uma pesquisa nos tribunais podem evitar a compra de um litígio."
+    ]
+   },
+   {
+    "titulo": "Nas entrelinhas: o crédito sobrevive, mas muda de forma",
+    "paragrafos": [
+     "O melhor argumento do sindicato é a segurança das decisões judiciais: se a Justiça do Trabalho adjudicou o bem, rediscutir a situação do imóvel em outro ramo do Judiciário pareceria esvaziar a sentença. A resposta da Turma é que o poder público não pode ser impedido de afetar um bem a uma finalidade pública por uma adjudicação entre particulares, e que o credor não fica sem nada, porque o valor do imóvel continua respondendo pela dívida.",
+     "A posição deste texto é que a solução é coerente com o direito das desapropriações e protege o essencial, que é o crédito. A dúvida real é o tempo: a indenização por desapropriação indireta depende de perícia, de discussão sobre o valor (inclusive a data da avaliação, tema do Tema 1.432 do STJ) e, ao final, de precatório. Para o credor, ==a vitória jurídica pode vir anos depois da vitória no papel==, e é isso que precisa entrar na conta de quem arremata."
+    ]
+   }
+  ],
+  "destaque": "Contra a ocupação pública consolidada, a adjudicação garante o valor, não o imóvel.",
+  "destaque_apos_secao": 2,
+  "decisoes": [
+   "Competência da Justiça estadual para julgar disputa sobre imóvel ocupado pelo poder público, mesmo após adjudicação em execução trabalhista: STJ, Segunda Turma, REsp 1.735.024, rel. Min. Teodoro Silva Santos, voto-vista do Min. Afrânio Vilela, julgado em 10.11.26 e divulgado em 24.11.26 (número do processo conforme o portal Juristas).",
+   "Momento da avaliação do imóvel e desconto da valorização da obra pública na indenização: STJ, Primeira Seção, Tema 1.432, conforme notícia relacionada."
+  ],
+  "fontes": [
+   {
+    "rotulo": "ConJur · Justiça estadual é competente para julgar disputa de imóvel adjudicado, 24/11/2026 ↗",
+    "url": "https://conjur.com.br/2026-nov-24/justica-estadual-e-competente-para-julgar-disputa-de-imovel-adjudicado/"
+   },
+   {
+    "rotulo": "Juristas · STJ define competência da Justiça estadual, 24/11/2026 ↗",
+    "url": "https://juristas.com.br/noticias/stj-define-competencia-da-justica-estadual-para-julgar-disputa-sobre-imovel-ocupado-pelo-poder-publico/"
+   },
+   {
+    "rotulo": "Planalto · Decreto-Lei 3.365/1941 (desapropriações) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm"
+   }
+  ],
+  "base_legal": [
+   "**Decreto-Lei 3.365/1941**, art. 31 (sub-rogação de ônus e direitos no preço) e art. 35 (bens incorporados à Fazenda Pública não podem ser reivindicados)",
+   "**Constituição Federal**, art. 5º, XXIV (desapropriação mediante justa e prévia indenização)"
+  ]
+ },
+ {
+  "slug": "aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs",
+  "titulo": "Aluguel na reforma tributária: a maioria dos locadores pessoa física fica de fora, mas as regras já mudam em 2027.",
+  "titulo_capa": "Aluguel na reforma tributária.",
+  "subtitulo": "O IBS e a CBS atingem a pessoa física com mais de três imóveis e receita alta de aluguéis. Para os demais, o que muda é a atenção ao contrato e ao repasse.",
+  "descricao": "Explicação da tributação da locação de imóveis pelo IBS e pela CBS na Lei Complementar 214/2025: quem é contribuinte, redução de 70%, redutor social de R$ 600, regime de 3,65% para contratos antigos, nota fiscal a partir de 1º.1.2027 e o que pode ser cobrado do inquilino.",
+  "area": "Locação",
+  "formato": "explicativo",
+  "data_publicacao": "2026-11-28",
+  "relacionadas": [
+   "fiador-chaves-locacao",
+   "fianca-penhor-legal-locacao",
+   "airbnb-aprovacao-condominio-dois-tercos",
+   "stf-itbi-imunidade-integralizacao-capital-imobiliarias-tema-1348-conclusao"
+  ],
+  "abertura": [
+   "A reforma tributária do consumo chegou ao aluguel. Desde que a Lei Complementar 214/2025 foi publicada, multiplicaram-se as mensagens alarmadas de que todo inquilino passará a pagar um novo imposto e de que todo proprietário terá de emitir nota fiscal. As duas afirmações estão erradas na forma como circulam.",
+   "A tese deste texto é que ==o novo imposto sobre o aluguel atinge um grupo restrito de locadores pessoa física, mas obriga todos a revisar os contratos agora==. Para a maior parte dos proprietários com um ou dois imóveis alugados, nada muda no imposto. Para quem vive de renda de aluguéis, para empresas e holdings, a conta muda a partir de 2027, e o contrato decide quem a paga."
+  ],
+  "secoes": [
+   {
+    "titulo": "Quem passa a pagar IBS e CBS sobre o aluguel",
+    "paragrafos": [
+     "O **IBS** (imposto estadual e municipal) e a **CBS** (contribuição federal) substituem gradualmente ICMS, ISS, PIS e Cofins. A locação de imóveis entrou no campo desses tributos, mas a pessoa física só se torna contribuinte quando preenche, ao mesmo tempo, dois critérios previstos no art. 251 da Lei Complementar 214/2025: receita de aluguéis acima de R$ 240 mil no ano anterior e mais de três imóveis distintos alugados. O valor é corrigido pela inflação.",
+     "Quem aluga um, dois ou três imóveis, ou tem receita abaixo desse limite, continua apenas no Imposto de Renda, como hoje. Para pessoas jurídicas no regime regular, como imobiliárias e holdings patrimoniais, não há esse piso, segundo análise publicada no ConJur em 11.11.26: a empresa que aluga um único imóvel já está no novo sistema."
+    ]
+   },
+   {
+    "titulo": "Quanto pesa: redução de 70% e redutor social",
+    "paragrafos": [
+     "A lei reduz em 70% as alíquotas de IBS e CBS na locação de imóveis. Na locação residencial, há ainda o **redutor social**: R$ 600 por imóvel, por mês, abatidos da base de cálculo antes da incidência. IPTU e condomínio, quando repassados ao inquilino, ficam fora da base. Locação por temporada de até 90 dias é tratada como hospedagem, com redução menor.",
+     "As alíquotas cheias ainda dependem de fixação, e a transição é gradual: em 2026 há uma fase de teste, a CBS entra em 2027, e o IBS cresce entre 2029 e 2033. Estimativas publicadas no ConJur, que o próprio autor diz não serem oficiais, indicam carga efetiva em torno de 3,4% sobre o aluguel em 2027 e 2028 e perto de 8,4% em 2033, antes do redutor social e de créditos.",
+     "Para contratos assinados até 16.01.2025, a lei criou um regime de transição opcional: pagar 3,65% sobre a receita bruta, sem créditos e sem redutor social. Na locação residencial, ele vale até o fim do prazo original ou até 31.12.2028, o que vier primeiro; na não residencial, exige prazo determinado e prova da data, como registro do contrato. A escolha é irretratável."
+    ]
+   },
+   {
+    "titulo": "Nota fiscal de aluguel a partir de janeiro",
+    "paragrafos": [
+     "O locador que for contribuinte terá de emitir a **NFS-e** com os campos de IBS e CBS. O prazo inicial era 1º.12.2026, mas o Ato Conjunto RFB/CGIBS n. 7, de 11.11.26, adiou essa obrigação para as locações de imóveis.",
+     "> “nas locações, cessões onerosas e arrendamentos de bens imóveis, ressalvados os fornecimentos referidos na alínea “d”: 1º de janeiro de 2027” | Ato Conjunto RFB/CGIBS n. 7/2026, art. 1º, III, “g”",
+     "Emitir nota, porém, não é o primeiro passo. Antes, é preciso saber se o locador é contribuinte. O proprietário pessoa física que não preenche os dois critérios do art. 251 não precisa emitir nota de IBS e CBS sobre o aluguel residencial."
+    ]
+   },
+   {
+    "titulo": "O inquilino paga? Depende do contrato",
+    "paragrafos": [
+     "O contribuinte é o locador. Não existe repasse automático ao inquilino, nem autorização legal para reajustar contratos em curso por causa da reforma. Muitos contratos transferem ao locatário os \"impostos e taxas\" do imóvel, com base na Lei do Inquilinato, e a dúvida é se essa cláusula alcança tributos que incidem sobre a operação de locação, e não sobre o imóvel.",
+     "> “pagar os impostos e taxas, e ainda o prêmio de seguro complementar contra fogo, que incidam ou venham a incidir sobre o imóvel, salvo disposição expressa em contrário no contrato” | Lei 8.245/1991, art. 22, VIII (dever do locador)",
+     "A leitura mais segura é que a cláusula genérica não basta para cobrar IBS e CBS do inquilino. Para contratos novos, a solução é escrever com clareza quem arca com o tributo e como ele aparece no valor. Para o inquilino empresa no regime regular, o imposto tende a virar crédito e pesar pouco; para a família que aluga para morar, é custo."
+    ]
+   },
+   {
+    "titulo": "Nas entrelinhas: o tributo é do locador, a negociação é de todos",
+    "paragrafos": [
+     "O argumento de quem minimiza a mudança é que a pessoa física comum está fora e que a redução de 70% torna a carga moderada. É verdade para a maioria. O argumento contrário é que o mercado não é feito só de pequenos proprietários: fundos, holdings e investidores com muitas unidades concentram parte relevante da oferta, e para eles o custo novo tende a aparecer no preço dos novos contratos, ainda que não possa ser lançado unilateralmente nos antigos.",
+     "A posição deste texto é que o efeito maior da reforma, no curto prazo, é contratual. A dúvida real está no repasse: cláusulas genéricas vão gerar disputas, e a regulamentação ainda está sendo ajustada, como mostra o adiamento da nota fiscal. ==Contrato bem escrito agora evita discussão sobre imposto depois==, e quem tem holding ou mais de três imóveis alugados precisa fazer as contas antes de 2027."
+    ]
+   }
+  ],
+  "destaque": "O imposto novo é do locador; quem paga no fim é o que o contrato disser.",
+  "destaque_apos_secao": 2,
+  "decisoes": [
+   "Ato Conjunto RFB/CGIBS n. 7, de 11.11.26 (DOU de 13.11.26): obrigatoriedade da NFS-e com IBS e CBS nas locações de imóveis a partir de 1º.1.2027.",
+   "Lei Complementar 214/2025, arts. 251 (contribuinte pessoa física), 260 (redutor social), 261 (redução de 70%) e 487 (regime de 3,65% para contratos anteriores), conforme as fontes citadas."
+  ],
+  "fontes": [
+   {
+    "rotulo": "CGIBS · Ato Conjunto RFB/CGIBS n. 7/2026 (PDF oficial) ↗",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
+   },
+   {
+    "rotulo": "ConJur · aluguel de imóveis com nota fiscal, 11/11/2026 ↗",
+    "url": "https://conjur.com.br/2026-nov-11/aluguel-de-imoveis-com-nota-fiscal-o-que-muda-na-reforma-tributaria/"
+   },
+   {
+    "rotulo": "Radar da Reforma Tributária · aluguel em 2027, 22/11/2026 ↗",
+    "url": "https://radardareformatributaria.com/alugar-imovel-2027-inquilino-proprietario-reforma-tributaria/"
+   },
+   {
+    "rotulo": "Planalto · Lei Complementar 214/2025 ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   }
+  ],
+  "base_legal": [
+   "**Lei Complementar 214/2025**, arts. 251, 252, 253, 255, 260, 261 e 487 (locação de imóveis no IBS e na CBS)",
+   "**Lei 8.245/1991**, art. 22, VIII (impostos e taxas do imóvel)"
+  ]
+ },
+ {
+  "slug": "aluguel-acima-da-inflacao-reajuste-segue-o-contrato",
+  "titulo": "Aluguel sobe acima da inflação: o reajuste segue o índice do contrato, e o preço de mercado só entra pela revisional.",
+  "titulo_capa": "Aluguel acima da inflação.",
+  "subtitulo": "Os anúncios de novos aluguéis subiram 9% em 12 meses, mas quem já tem contrato tem o reajuste limitado ao índice combinado. A diferença só aparece na renovação ou na ação revisional.",
+  "descricao": "Explicação sobre a alta dos aluguéis em 2026 (FipeZap e IGP-M) e as regras da Lei do Inquilinato: índice livremente pactuado, reajuste anual, ação revisional após três anos e o caso de Belém.",
+  "area": "Locação",
+  "formato": "explicativo",
+  "data_publicacao": "2026-11-28",
+  "relacionadas": [
+   "fiador-chaves-locacao",
+   "fianca-penhor-legal-locacao",
+   "tjsp-itaquera-vicio-estrutural-infiltracoes-rescisao-locacao-culpa-locador-despejo-negado",
+   "pl-3367-2024-caucao-locaticia-direito-real-registro-imoveis"
+  ],
+  "abertura": [
+   "O preço do aluguel residencial voltou a subir mais do que a inflação. Pelo Índice FipeZap, os valores anunciados acumularam alta de 9,01% nos 12 meses até outubro de 2026, contra 4,63% do IPCA no mesmo período. Ao mesmo tempo, o IGP-M acumulado que reajusta os contratos com aniversário em novembro ficou em 5,24%.",
+   "Os números assustam inquilinos e animam proprietários, mas medem coisas diferentes. A tese deste texto é que ==quem já tem contrato não é reajustado pelo mercado, e sim pelo índice que assinou==. A alta dos anúncios só chega ao contrato em curso por dois caminhos: um acordo entre as partes ou a ação revisional, que a lei só permite depois de três anos."
+  ],
+  "secoes": [
+   {
+    "titulo": "O que os números medem",
+    "paragrafos": [
+     "O FipeZap acompanha o preço dos **novos aluguéis** anunciados na internet, e não os contratos em vigor. Em 17.11.26, o Portas divulgou que o índice subiu 0,49% em outubro e acumulou 7,63% de janeiro a outubro, acima do IPCA (4,10%) e do IGP-M (4,97%) no mesmo intervalo. Em 26.11.26, o Condomínio Interativo divulgou o dado de 12 meses: 9,01%, com alta em todas as 22 capitais acompanhadas, lideradas por Fortaleza (16,69%) e Rio de Janeiro (14,10%).",
+     "Belém está no extremo oposto. No acumulado de janeiro a outubro, a capital paraense teve a menor variação entre as capitais da lista do FipeZap, de 0,41%. Para quem aluga em Belém, a pressão de preço é bem menor do que as manchetes nacionais sugerem, o que pesa em qualquer negociação de renovação."
+    ]
+   },
+   {
+    "titulo": "O reajuste do contrato segue o índice combinado",
+    "paragrafos": [
+     "A Lei do Inquilinato deixa as partes livres para fixar o aluguel e escolher o índice de reajuste, com poucas proibições: não pode ser em moeda estrangeira, nem atrelado ao câmbio ou ao salário mínimo. Por isso convivem no mercado contratos corrigidos pelo IGP-M, pelo IPCA ou pelo IVAR. O índice escrito no contrato é o que vale.",
+     "> “É livre a convenção do aluguel, vedada a sua estipulação em moeda estrangeira e a sua vinculação à variação cambial ou ao salário mínimo.” | Lei 8.245/1991, art. 17",
+     "A periodicidade também é limitada. O reajuste é anual, contado do aniversário do contrato, e cláusula que preveja correção em prazo menor é nula. Isso significa que o inquilino com contrato pelo IGP-M e aniversário em novembro terá o aluguel corrigido em 5,24%, ainda que imóveis parecidos estejam sendo anunciados por valores bem mais altos.",
+     "> “É nula de pleno direito qualquer estipulação de reajuste ou correção monetária de periodicidade inferior a um ano.” | Lei 10.192/2001, art. 2º, §1º"
+    ]
+   },
+   {
+    "titulo": "Quando o preço de mercado entra: acordo e revisional",
+    "paragrafos": [
+     "A lei permite que as partes, a qualquer tempo, combinem novo valor ou troquem o índice. É a via da negociação, comum quando o índice escolhido dispara, como ocorreu com o IGP-M em anos anteriores, ou quando o aluguel ficou muito abaixo do mercado. O acordo deve ser escrito, assinado por ambos e, se houver fiador, comunicado a ele, para não extinguir a garantia.",
+     "Sem acordo, resta a **ação revisional**, que ajusta o aluguel ao preço de mercado, para cima ou para baixo, por meio de perícia. Ela só cabe depois de três anos de vigência do contrato ou do último acordo de valor.",
+     "> “Não havendo acordo, o locador ou locatário, após três anos de vigência do contrato ou do acordo anteriormente realizado, poderão pedir revisão judicial do aluguel, a fim de ajustá-lo ao preço de mercado.” | Lei 8.245/1991, art. 19",
+     "Antes disso, o locador que quer acompanhar o mercado tem, em regra, a renovação ao fim do prazo. E o inquilino com contrato acima do mercado, como pode acontecer em Belém, também pode usar a revisional para reduzir o valor."
+    ]
+   },
+   {
+    "titulo": "Nas entrelinhas: o índice protege o contrato, e o mercado aparece na renovação",
+    "paragrafos": [
+     "Do lado do proprietário, o argumento é que um aluguel preso a um índice baixo durante anos perde valor real e desestimula a oferta de imóveis. Do lado do inquilino, a previsibilidade é a principal proteção contra aumentos bruscos, e o FipeZap mede anúncios, não o que de fato se paga. As duas preocupações são legítimas, e a lei as equilibra: estabilidade durante o contrato, ajuste ao mercado depois de três anos ou na renovação.",
+     "A posição deste texto é que a escolha do índice é a decisão mais importante do contrato, e costuma ser feita sem atenção. A dúvida real, para 2027, é como a alta dos novos aluguéis vai se combinar com os custos da reforma tributária para locadores profissionais. Por ora, ==ler o índice e a data de aniversário do contrato vale mais do que ler a manchete==, e o reajuste acima do índice só é exigível se houver acordo ou decisão judicial."
+    ]
+   }
+  ],
+  "destaque": "O contrato em curso é reajustado pelo índice combinado, e não pelo preço dos anúncios.",
+  "destaque_apos_secao": 2,
+  "decisoes": [
+   "Índice FipeZap de locação residencial: +0,49% em outubro de 2026, +7,63% de janeiro a outubro (Portas, 17.11.26) e +9,01% em 12 meses (Condomínio Interativo, 26.11.26); Belém com +0,41% de janeiro a outubro.",
+   "IGP-M (FGV): +1,47% em outubro de 2026 e 5,24% em 12 meses (Correio Braziliense, 16.11.26)."
+  ],
+  "fontes": [
+   {
+    "rotulo": "Portas · aluguel residencial acumula alta de 7,63% em 2026, 17/11/2026 ↗",
+    "url": "https://portas.com.br/noticias/aluguel-residencial-acumula-alta-de-763-em-2026-e-supera-indices-de-inflacao/"
+   },
+   {
+    "rotulo": "Condomínio Interativo · aluguel sobe 9% em 12 meses, 26/11/2026 ↗",
+    "url": "https://condominiointerativo.com.br/gestao/aluguel-residencial-sobe-9-por-cento-em-12-meses-e-amplia-procura-por-garantias-digitais"
+   },
+   {
+    "rotulo": "Correio Braziliense · reajuste do aluguel em novembro e IGP-M, 16/11/2026 ↗",
+    "url": "https://www.correiobraziliense.com.br/economia/2026/11/7539357-reajuste-do-aluguel-em-novembro-entenda-o-igp-m-e-saiba-como-negociar.html"
+   },
+   {
+    "rotulo": "Planalto · Lei 8.245/1991 (Lei do Inquilinato) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm"
+   }
+  ],
+  "base_legal": [
+   "**Lei 8.245/1991**, arts. 17, 18 e 19 (livre convenção do aluguel, acordo de novo valor e ação revisional)",
+   "**Lei 10.192/2001**, art. 2º, §1º (reajuste com periodicidade mínima anual)"
+  ]
  }
 ]
