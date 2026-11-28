@@ -235,7 +235,55 @@ def cena_colacao():
             + '<path d="M944 282 a26 14 0 0 0 52 0 z M1084 282 a26 14 0 0 0 52 0 z" fill="#c8a154" stroke="#07172f" stroke-width="3"/>')
 
 
-CENAS = {'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
+def cena_print_prova():
+    # celular (azul) com balões de conversa e um selo dourado: a captura de tela como prova
+    return (f'<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(880, 420, 110, 40, *BLUE)
+            + '<rect x="800" y="150" width="170" height="300" rx="22" fill="#1e5e91" stroke="#07172f" stroke-width="3"/>'
+            + '<rect x="815" y="180" width="140" height="240" rx="6" fill="#bcd3e6"/>'
+            + '<rect x="828" y="198" width="90" height="34" rx="12" fill="#5f8fb8"/>'
+            + '<rect x="852" y="246" width="90" height="34" rx="12" fill="#ffffff"/>'
+            + '<rect x="828" y="294" width="100" height="34" rx="12" fill="#5f8fb8"/>'
+            + '<circle cx="1040" cy="330" r="58" fill="#c8a154" stroke="#07172f" stroke-width="3"/>'
+            + '<path d="M1012 330 l20 20 l38 -42" fill="none" stroke="#07172f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def cena_adpf_1375():
+    # casa antiga (azul) e duas alianças douradas: casamentos anteriores a 1988 e a partilha consolidada
+    return (f'<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(830, 420, 110, 130, *BLUE) + janelas('e', 830, 420, 110, 130, 3, 3, '#bcd3e6') + janelas('d', 830, 420, 110, 130, 3, 3, '#5f8fb8')
+            + '<circle cx="1010" cy="250" r="44" fill="none" stroke="#c8a154" stroke-width="14"/>'
+            + '<circle cx="1068" cy="282" r="44" fill="none" stroke="#c8a154" stroke-width="14"/>'
+            + '<text x="1040" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="34" fill="#c8a154" stroke="none">1988</text>')
+
+
+def cena_adjudicado_estado():
+    # edifício público com colunas (azul) e moeda dourada: o crédito passa do imóvel para a indenização
+    return (f'<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(850, 420, 120, 120, *BLUE)
+            + ''.join(f'<polygon points="{face("e", 850, 420, 120, 120, [(u, 0.15), (u + 0.08, 0.15), (u + 0.08, 0.95), (u, 0.95)])}" fill="#bcd3e6"/>' for u in (0.12, 0.34, 0.56, 0.78))
+            + '<polygon points="730,420 850,330 970,420" fill="#8fb8dc" stroke="#07172f" stroke-width="3"/>'
+            + '<circle cx="1040" cy="230" r="52" fill="#c8a154" stroke="#07172f" stroke-width="3"/>'
+            + '<text x="1040" y="246" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="44" fill="#07172f" stroke="none">R$</text>')
+
+
+def cena_aluguel_tributo():
+    # prédio de apartamentos (azul) e recibo dourado: a nota fiscal do aluguel
+    return (f'<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(840, 360, 110, 200, *BLUE) + janelas('e', 840, 360, 110, 200, 3, 4, '#bcd3e6') + janelas('d', 840, 360, 110, 200, 3, 4, '#5f8fb8')
+            + '<path d="M985 180 h110 v190 l-18 -12 l-18 12 l-18 -12 l-18 12 l-18 -12 l-20 12 z" fill="#c8a154" stroke="#07172f" stroke-width="3"/>'
+            + '<path d="M1005 220 h70 M1005 250 h70 M1005 280 h45" stroke="#07172f" stroke-width="6" stroke-linecap="round"/>')
+
+
+def cena_aluguel_reajuste():
+    # prédio (azul) e seta dourada para cima: o reajuste do aluguel
+    return (f'<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(840, 380, 110, 180, *BLUE) + janelas('e', 840, 380, 110, 180, 3, 4, '#bcd3e6') + janelas('d', 840, 380, 110, 180, 3, 4, '#5f8fb8', ouro=(1, 1))
+            + cube(1010, 400, 50, 40, *PALE) + cube(1010, 330, 50, 40, *PALE)
+            + '<path d="M1010 300 V170 M970 210 L1010 165 L1050 210" fill="none" stroke="#c8a154" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+CENAS = {'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
 
 def quebra(titulo, limite=17):
     linhas, atual = [], ''
