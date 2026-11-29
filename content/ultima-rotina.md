@@ -1,22 +1,23 @@
-# Última rotina — 2026-11-27 10:08 (UTC)
+# Última rotina — 2026-11-29 10:08 (UTC)
 
-## Publicado (3)
-- **STJ: Justiça estadual pode julgar disputa por imóvel ocupado pelo Estado, mesmo adjudicado em execução trabalhista** — `stj-segunda-turma-justica-estadual-usucapiao-estado-imovel-adjudicado-execucao-trabalhista-desapropriacao-indireta` — Conjur https://conjur.com.br/2026-nov-24/justica-estadual-e-competente-para-julgar-disputa-de-imovel-adjudicado/
-- **TJSC: doação verbal de imóvel não impede ação de usucapião extraordinária** — `tjsc-doacao-verbal-nao-impede-usucapiao-extraordinaria-blumenau-sentenca-anulada` — Conjur https://conjur.com.br/2026-nov-19/mera-doacao-verbal-sem-escritura-publica-nao-impede-acao-de-usucapiao/
-- **IBDFAM aciona o STF contra uso retroativo das regras de união estável em casamentos anteriores a 1988 (ADPF 1.375)** — `ibdfam-adpf-1375-stf-retroatividade-uniao-estavel-separacao-de-fato-casamentos-anteriores-1988` — IBDFAM https://ibdfam.org.br/noticias/ibdfam-questiona-no-stf-aplicacao-retroativa-de-regras-sobre-uniao-estavel-e-separacao-de-fato
+## Publicado (5)
+- **TJSC homologa partilha: terreno anterior à união estável fica com a filha, casa dividida** — `tjsc-joinville-partilha-terreno-anterior-uniao-estavel-casa-dividida-companheiro-filha` — IBDFAM https://ibdfam.org.br/noticias/justica-de-santa-catarina-homologa-partilha-de-imovel-construido-em-terreno-particular-durante-uniao-estavel
+- **STJ: sobrepartilha não serve para incluir bem conhecido** — `stj-terceira-turma-sobrepartilha-nao-revisa-acordo-bem-conhecido-imovel-uniao-estavel` — IBDFAM https://ibdfam.org.br/noticias/stj-decide-que-sobrepartilha-nao-pode-ser-usada-para-revisar-acordo-consensual-de-separacao
+- **STJ: ocupação parcial não inicia prescrição na desapropriação indireta (Fazenda Sarandy)** — `stj-segunda-turma-desapropriacao-indireta-ocupacao-parcial-nao-inicia-prescricao-fazenda-sarandy` — Conjur https://conjur.com.br/2026-nov-28/stj-decide-que-ocupacao-parcial-do-imovel-nao-inicia-prescricao/
+- **Justiça de Campinas manda restituir ITBI calculado sobre valor venal** — `tjsp-campinas-itbi-valor-declarado-compra-presuncao-veracidade-municipio-restituir` — Conjur https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/
+- **TJSP: empresa deve demolir e recuperar APP da Billings usada como estacionamento** — `tjsp-camara-ambiental-app-billings-ribeirao-pires-estacionamento-demolir-recuperar-area` — Conjur https://conjur.com.br/2026-nov-28/asfaltar-zona-de-preservacao-gera-dever-de-recuperar-area-e-indenizar/
 
 ## Descartados
-- Conjur 23/11 (usucapião de área inundada), ITBI/Tema 1.348, IPTU/sobreposição de matrículas, taxa de lazer, IRIB 13–19/11: já publicados.
-- IBDFAM jurisprudência TJPR (Tema 1.200, petição de herança): resumo público de poucas linhas, ementa restrita a associados.
-- Informativo STJ 911: página dinâmica, texto não acessível por completo.
-- Conjur 11/11 (nota fiscal de aluguel), notícias de 26–27/11 de Migalhas/Conjur/IBDFAM: opinião, fora das áreas ou sem relação com imóveis.
-- TJPA/CNJ/ANOREG: sem item novo verificável de novembro.
+- Conjur Tema 1.391 (débito condominial x recuperação judicial): artigo de opinião sobre julgamento de maio.
+- IBDFAM paternidade post mortem (Joinville): sem relação patrimonial/imobiliária; segredo de justiça.
+- STJ Rádio Decidendi (IPTU/alienação fiduciária, Tema 1.158): site do STJ bloqueou (verificação anti-bot), página não lida.
+- Informativo STJ 909–911: páginas dinâmicas, texto inacessível.
+- TJPA/IRIB/ANOREG/CNJ: nada novo verificável.
 
 ## Fontes consultadas
-Conjur, Migalhas, IBDFAM, IRIB, ANOREG, STJ (informativos), TJPA (DJe), CNJ.
+Conjur, Migalhas, IBDFAM, IRIB, ANOREG, STJ, TJPA (DJe), CNJ.
 
 ## Atenção do dono
-- Meta de 5 não atingida (3 publicadas): poucos itens novos e verificáveis dos últimos dias.
-- STJ/RN: a fonte não informa data do julgamento nem número do processo; omitidos. "Nas entrelinhas" (efeito de indenização, pagamento do crédito trabalhista) é interpretação minha com base na fonte.
-- ADPF 1.375: é pedido do IBDFAM, não decisão; relator não informado. Só a visão do instituto aparece na fonte.
-- TJSC: a fonte é o Conjur; o acórdão não foi lido diretamente.
+- Notícia da APP (Billings) é ambiental com reflexo imobiliário; avalie se cabe na linha editorial.
+- Notícia do ITBI é sentença de 1ª instância; a fonte não cita o número do tema/processo.
+- Fontes não informam número de processo (STJ sobrepartilha, Sarandy, Billings): marcado como "não informado".

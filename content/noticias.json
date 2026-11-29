@@ -8297,5 +8297,306 @@
     "url": "https://ibdfam.org.br/noticias/ibdfam-questiona-no-stf-aplicacao-retroativa-de-regras-sobre-uniao-estavel-e-separacao-de-fato"
    }
   ]
+ },
+ {
+  "slug": "tjsc-joinville-partilha-terreno-anterior-uniao-estavel-casa-dividida-companheiro-filha",
+  "titulo": "TJSC homologa partilha: terreno anterior à união estável fica com a filha, e a casa construída na convivência é dividida.",
+  "subtitulo": "A Vara de Sucessões de Joinville entendeu que a discussão sobre quem pagou a obra exige ação própria e não trava o inventário.",
+  "descricao": "Em Joinville (SC), a Justiça deu o terreno à filha da falecida e dividiu a casa, construída durante a união estável, com o companheiro.",
+  "orgao": "TJSC",
+  "area": "Inventário e herança",
+  "data_publicacao": "2026-11-27",
+  "imagem": "ilustracao-heranca.svg",
+  "imagem_alt": "Ilustração de uma árvore com raízes e uma casa, símbolo de herança de imóvel",
+  "resumo": [
+   "O ==terreno era da falecida antes da união estável== e vai inteiro para a filha.",
+   "A ==casa construída durante a convivência== foi dividida em partes iguais entre a filha e o companheiro.",
+   "Quem pagou a obra e quanto ela vale ==exigem provas e ação própria==, não o inventário.",
+   "Os valores bancários também serão repartidos igualmente.",
+   "A união estável foi reconhecida sob o regime da separação obrigatória de bens."
+  ],
+  "aconteceu": [
+   "A Vara de Sucessões e Registros Públicos da comarca de Joinville (SC) homologou a partilha dos bens de uma mulher **falecida em 2017**. A divergência era entre a **filha** e o **companheiro** da falecida sobre um imóvel: um terreno com uma casa.",
+   "O terreno já pertencia à falecida **antes do início da união estável, em janeiro de 2008**. Durante a convivência, foi construída a casa. Em ação anterior, a Justiça já havia reconhecido a união estável e mandado partilhar a construção.",
+   "No inventário, a filha propôs ficar com todo o terreno e dividir a casa meio a meio com o companheiro. Ele discordou: disse ter pago a obra sozinho e questionou a avaliação do imóvel. A inventariante respondeu que apurar quem financiou a construção e quanto ela vale dependeria de perícia e testemunhas, o que não cabe no inventário."
+  ],
+  "decisao": [
+   "O juízo mandou o companheiro **comprovar que havia ajuizado ação própria** para discutir suas alegações. Intimado, ele não apresentou essa comprovação no prazo.",
+   "Ao homologar a partilha, o magistrado afirmou que discutir o financiamento e o valor da obra exige **produção de provas em ação autônoma** e não é motivo para impedir o fim do inventário. Considerou ainda que o terreno era **patrimônio particular da falecida**, por ter sido adquirido antes da união estável, reconhecida sob o regime da **separação obrigatória de bens**.",
+   "Também foram encontrados valores em contas da falecida: parte informada pelo banco e parte enviada ao Banco Central, no sistema Valores a Receber. A divisão em partes iguais proposta pela inventariante foi considerada. Com isso, a filha fica com o terreno todo e metade da casa; o companheiro, com a outra metade, e os valores bancários são repartidos igualmente."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**Bem anterior à união segue sendo particular.** O caso mostra uma lógica comum: o que a pessoa já tinha antes da convivência não entra, em regra, na divisão feita entre os dois. Aqui, o terreno ficou com a filha.",
+   "**A construção é outra história.** Como a casa foi levantada durante a união e a Justiça já havia reconhecido o direito à partilha da obra, ela foi dividida. O terreno e o que foi construído sobre ele podem, portanto, ter destinos diferentes.",
+   "**Inventário não é lugar para toda discussão.** Quando o ponto depende de prova, como saber quem pagou a obra, a Justiça pode exigir ação própria. Quem não toma essa iniciativa no prazo corre o risco de ver a partilha concluída sem o seu pedido.",
+   "**Limites do que se sabe.** A notícia do IBDFAM não detalha os artigos aplicados nem a eventual existência de recurso. A decisão vale para esse inventário e não define regra geral para outros casos."
+  ],
+  "sintese": "Em uma frase: **terreno anterior à união estável ficou com a filha, a casa construída na convivência foi dividida e a briga sobre quem pagou a obra ficou para ação própria.**",
+  "dados": [
+   [
+    "Tribunal",
+    "TJSC · Vara de Sucessões e Registros Públicos de Joinville"
+   ],
+   [
+    "Processo",
+    "0321625-64.2017.8.24.0038"
+   ],
+   [
+    "Divulgação pela fonte (IBDFAM)",
+    "27 de novembro de 2026"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "IBDFAM ↗",
+    "url": "https://ibdfam.org.br/noticias/justica-de-santa-catarina-homologa-partilha-de-imovel-construido-em-terreno-particular-durante-uniao-estavel"
+   }
+  ]
+ },
+ {
+  "slug": "stj-terceira-turma-sobrepartilha-nao-revisa-acordo-bem-conhecido-imovel-uniao-estavel",
+  "titulo": "STJ: sobrepartilha não serve para incluir bem que as partes já conheciam e deixaram fora do acordo de separação.",
+  "subtitulo": "A Terceira Turma afastou o pedido de ex-companheira sobre imóvel em que o casal morou por dez anos.",
+  "descricao": "O STJ decidiu que a sobrepartilha só cabe para bens sonegados, ocultados ou desconhecidos, e não para corrigir omissão de bem conhecido.",
+  "orgao": "STJ",
+  "area": "União estável e partilha",
+  "data_publicacao": "2026-11-27",
+  "imagem": "ilustracao-divorcio.svg",
+  "imagem_alt": "Ilustração de duas alianças entrelaçadas com uma casa ao centro",
+  "resumo": [
+   "A ==sobrepartilha não pode incluir bens conhecidos== das partes na época da divisão.",
+   "O imóvel em questão ==ficou fora do acordo consensual== de dissolução da união estável.",
+   "O casal havia ==morado no imóvel por dez anos==, o que mostrava que ela o conhecia.",
+   "O rol do art. 669 do CPC é exemplificativo, mas não autoriza incluir qualquer bem.",
+   "O STJ deu provimento ao recurso e julgou o pedido improcedente."
+  ],
+  "aconteceu": [
+   "O caso envolve um **imóvel em que o casal residiu durante a união estável**, mas que não foi incluído no acordo consensual de dissolução. Depois, a ex-companheira pediu a sobrepartilha desse bem.",
+   "O **Tribunal de Justiça do Paraná** admitiu o pedido. Entendeu que deixar o imóvel de fora poderia gerar **enriquecimento sem causa** de um dos ex-companheiros. O ex-companheiro recorreu ao STJ."
+  ],
+  "lei": [
+   "Código de Processo Civil, art. 669 (hipóteses de sobrepartilha)."
+  ],
+  "decisao": [
+   "A **Terceira Turma deu provimento ao recurso especial** e julgou improcedente o pedido. O relator, ministro Humberto Martins, explicou que o art. 669 do CPC traz um rol **exemplificativo**, mas isso não permite usar a sobrepartilha para incluir qualquer bem que tenha ficado fora da divisão original.",
+   "Segundo o relator, a sobrepartilha serve para dividir bens, direitos ou dívidas **sonegados, ocultados ou desconhecidos** das partes no momento da partilha. A vedação ao enriquecimento sem causa não dispensa esses requisitos.",
+   "No caso concreto, a ex-companheira conhecia o imóvel, pois o casal morou nele por dez anos até a separação. Assim, a ausência do bem no acordo não autoriza a sobrepartilha, e os limites do acordo foram mantidos. A notícia não informa o número do processo nem se a votação foi unânime."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**Acordo é para ser lido com atenção.** Quando o casal faz um acordo de dissolução, o que ficou de fora pode continuar fora. O STJ tratou a omissão de um bem conhecido como parte do que as partes aceitaram, e não como erro a corrigir depois.",
+   "**Sobrepartilha tem função específica.** Ela existe para o bem que apareceu depois ou que foi escondido. Não é uma segunda chance de rediscutir a divisão.",
+   "**O argumento do enriquecimento sem causa não bastou.** O tribunal paranaense via risco de um dos lados ficar com vantagem indevida. Para o STJ, esse princípio não elimina as exigências próprias da sobrepartilha.",
+   "**Limites da decisão.** Ela se baseia nos fatos desse caso, em que havia conhecimento do imóvel por dez anos de moradia. Outras situações, como bem realmente desconhecido, seguem outra lógica."
+  ],
+  "sintese": "Em uma frase: **a sobrepartilha é para bem sonegado ou desconhecido, e não para incluir imóvel que as partes conheciam e deixaram fora do acordo.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Terceira Turma"
+   ],
+   [
+    "Relator",
+    "Ministro Humberto Martins"
+   ],
+   [
+    "Processo",
+    "Não informado na fonte"
+   ],
+   [
+    "Divulgação pela fonte (IBDFAM)",
+    "27 de novembro de 2026"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "IBDFAM ↗",
+    "url": "https://ibdfam.org.br/noticias/stj-decide-que-sobrepartilha-nao-pode-ser-usada-para-revisar-acordo-consensual-de-separacao"
+   }
+  ]
+ },
+ {
+  "slug": "stj-segunda-turma-desapropriacao-indireta-ocupacao-parcial-nao-inicia-prescricao-fazenda-sarandy",
+  "titulo": "STJ: ocupação de pequena parte do terreno pelo poder público não inicia a prescrição sobre toda a área na desapropriação indireta.",
+  "subtitulo": "Por maioria, a Segunda Turma devolveu à origem o pedido de indenização de cerca de R$ 141 milhões pela Fazenda Sarandy (DF).",
+  "descricao": "A Segunda Turma do STJ decidiu que a ocupação localizada de um imóvel não faz correr a prescrição para toda a propriedade.",
+  "orgao": "STJ",
+  "area": "Moradia e desapropriação",
+  "data_publicacao": "2026-11-28",
+  "data_julgamento": "2026-11-10",
+  "imagem": "ilustracao-desapropriacao.svg",
+  "imagem_alt": "Ilustração de uma faixa que corta um terreno, representando intervenção do poder público sobre a propriedade",
+  "resumo": [
+   "Na desapropriação indireta, a prescrição ==começa com o efetivo apossamento== do imóvel pelo poder público.",
+   "Ocupar ==cerca de 0,35 hectare== não significa apossar-se de uma fazenda de cerca de 565 hectares.",
+   "A decisão foi ==por maioria==, com base no voto-vista do ministro Marco Aurélio Bellizze.",
+   "O processo ==volta à Justiça de origem== para continuar o julgamento dos pedidos.",
+   "O pedido de indenização reconhecido pelas instâncias ordinárias era de R$ 141,15 milhões."
+  ],
+  "aconteceu": [
+   "Proprietários de uma área da **Fazenda Sarandy**, em Planaltina (Distrito Federal), ajuizaram em maio de 1996 ação contra a **Terracap** e a **Caesb** pedindo indenização por **desapropriação indireta** de aproximadamente **565 hectares**.",
+   "Parte do imóvel foi ocupada pela Caesb na **década de 1960** para captar água no Córrego Corguinho. Em **dezembro de 1994**, o Governo do Distrito Federal declarou de utilidade e necessidade pública, para fins de desapropriação, uma área muito maior, destinada a proteger essa captação.",
+   "O processo foi extinto em primeira instância e o **TJDFT** manteve a decisão, tomando a ocupação da década de 1960 como início da contagem do prazo. Como a ação veio em 1996, considerou ultrapassado o prazo de 20 anos da jurisprudência anterior ao Código Civil de 2002. Os autores recorreram ao STJ, alegando que a estrutura de captação ocupava cerca de 0,35 hectare e não representava o apossamento de toda a propriedade."
+  ],
+  "decisao": [
+   "Por maioria, a **Segunda Turma** deu razão aos autores em parte. Prevaleceu o voto-vista do ministro **Marco Aurélio Bellizze**, para quem o prazo prescricional na desapropriação indireta começa com o **efetivo apossamento** do bem, quando o proprietário toma conhecimento da lesão e de sua extensão.",
+   "Bellizze observou que a Caesb só abriu, em 1992, procedimento para delimitar a área de proteção, após identificar loteamentos próximos, e que o terreno continuava sendo parcelado e ocupado por particulares, sinal de que os donos seguiam exercendo poderes sobre ele. Para o ministro, atribuir efeito expropriatório sobre centenas de hectares a uma ocupação pontual seria incoerente com o próprio comportamento da Administração.",
+   "A prescrição relativa à pequena área ocupada desde os anos 1960 fica restrita a essa parcela. O processo retorna à Justiça de origem para continuar a análise dos pedidos, inclusive quanto a essa parcela. O julgamento foi em **10 de novembro de 2026**. O valor da indenização ainda não foi decidido no STJ."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**O ponto central é a extensão do dano.** Para o STJ, o prazo só corre quando o dono sabe que perdeu o imóvel e até onde vai essa perda. Uma obra pequena, no canto da propriedade, não diz isso sobre o terreno todo.",
+   "**A conduta do poder público pesou.** O fato de a Administração ter feito procedimento de delimitação e depois um decreto para a área maior foi usado como indício de que ela mesma não tratava a área inteira como já ocupada.",
+   "**Não é vitória final.** A decisão afasta a prescrição sobre a área maior, mas devolve o caso para a origem. Falta decidir os pedidos e o valor, e a parcela ocupada desde os anos 1960 segue em discussão.",
+   "**Limites.** O julgamento foi dividido e depende dos fatos desse caso. Cada situação de ocupação pública de imóvel exige análise própria de prova."
+  ],
+  "sintese": "Em uma frase: **ocupar uma pequena parte do terreno não faz correr a prescrição sobre toda a propriedade, e o caso volta à origem.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Segunda Turma"
+   ],
+   [
+    "Julgamento",
+    "10 de novembro de 2026"
+   ],
+   [
+    "Voto prevalecente",
+    "Ministro Marco Aurélio Bellizze (voto-vista); decisão por maioria"
+   ],
+   [
+    "Processo",
+    "Não informado na fonte"
+   ],
+   [
+    "Divulgação pela fonte (Conjur)",
+    "28 de novembro de 2026"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Conjur ↗",
+    "url": "https://conjur.com.br/2026-nov-28/stj-decide-que-ocupacao-parcial-do-imovel-nao-inicia-prescricao/"
+   }
+  ]
+ },
+ {
+  "slug": "tjsp-campinas-itbi-valor-declarado-compra-presuncao-veracidade-municipio-restituir",
+  "titulo": "Justiça de Campinas manda restituir ITBI cobrado sobre valor venal quando o contribuinte declarou o preço pago na compra.",
+  "subtitulo": "Sentença de primeira instância aplicou a tese do STJ: o valor declarado é presumido verdadeiro e só um procedimento próprio do Fisco pode afastá-lo.",
+  "descricao": "Juiz da Fazenda Pública de Campinas condenou o município a devolver diferença de ITBI calculada sobre o valor venal, e não sobre o preço pago.",
+  "orgao": "TJSP",
+  "area": "Tributação imobiliária",
+  "data_publicacao": "2026-11-27",
+  "imagem": "ilustracao-tributo.svg",
+  "imagem_alt": "Ilustração de uma casa ao lado de uma moeda, representando o imposto sobre o imóvel",
+  "resumo": [
+   "O valor declarado na compra tem ==presunção de veracidade== para o cálculo do ITBI.",
+   "O município usou o valor venal de IPTU/referência: ==R$ 419.997,44 contra R$ 250 mil pagos==.",
+   "A diferença cobrada a mais foi de ==R$ 4.589,93==, que deverá ser restituída.",
+   "Se o Fisco duvida do preço, deve abrir ==procedimento administrativo próprio==, com defesa.",
+   "Trata-se de ==sentença de primeira instância==; a notícia não informa se há recurso."
+  ],
+  "aconteceu": [
+   "Um contribuinte comprou um imóvel por **R$ 250 mil**. Ao apurar o ITBI, o município de Campinas (SP) usou o **valor venal de IPTU/referência, de R$ 419.997,44**, e fixou o imposto em R$ 11.339,93, ou seja, **R$ 4.589,93 a mais** do que o cálculo sobre o preço pago.",
+   "O contribuinte entrou com ação de repetição de indébito, pedindo a devolução da diferença. O município defendeu-se citando a lei municipal 12.391/2005, que define o valor venal como base de cálculo do ITBI."
+  ],
+  "decisao": [
+   "O juiz **Cláudio Campos da Silva**, da 3ª Vara da Fazenda Pública de Campinas, condenou o município a restituir **R$ 4.589,93**. Segundo ele, o valor declarado na compra e venda tem presunção de veracidade e deve ser usado na apuração do imposto.",
+   "A sentença seguiu a tese vinculante do STJ, que, conforme a notícia, tem três pontos: a base de cálculo do ITBI não é vinculada à do IPTU; o valor declarado é presumido verdadeiro e só pode ser afastado em procedimento próprio do Fisco; e o município não pode arbitrar um valor de referência unilateral.",
+   "O juiz afirmou que a lei municipal não dispensa a apuração individual e que, se o município via preço incompatível, deveria abrir procedimento administrativo com contraditório e ampla defesa. Ele ressalvou que o município pode instaurar esse procedimento e apurar eventual incompatibilidade."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**O conflito de fundo é o preço do imóvel.** Prefeituras querem evitar subdeclaração de valores; contribuintes não querem pagar sobre um número de tabela que pode ser maior que o negócio real.",
+   "**Quem decide como provar.** A decisão não impede o município de fiscalizar. Ela exige que a dúvida seja tratada em procedimento com defesa, e não resolvida por uma tabela aplicada automaticamente.",
+   "**Efeito prático.** Para quem comprou e declarou o preço real, a sentença indica o caminho de pedir a diferença. Mas a notícia trata de um caso individual de primeira instância.",
+   "**Limites.** A decisão pode ser objeto de recurso, e a fonte não informa o número do processo. Cada município e cada caso têm particularidades, como a existência de procedimento prévio do Fisco."
+  ],
+  "sintese": "Em uma frase: **o valor pago na compra tem presunção de veracidade para o ITBI, e o município que quiser outro valor precisa provar em procedimento próprio.**",
+  "dados": [
+   [
+    "Tribunal",
+    "TJSP · 3ª Vara da Fazenda Pública de Campinas (primeira instância)"
+   ],
+   [
+    "Juiz",
+    "Cláudio Campos da Silva"
+   ],
+   [
+    "Processo",
+    "Não informado na fonte"
+   ],
+   [
+    "Divulgação pela fonte (Conjur)",
+    "27 de novembro de 2026"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Conjur ↗",
+    "url": "https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/"
+   }
+  ]
+ },
+ {
+  "slug": "tjsp-camara-ambiental-app-billings-ribeirao-pires-estacionamento-demolir-recuperar-area",
+  "titulo": "TJSP manda empresa demolir construções e recuperar área de preservação da Billings usada como estacionamento.",
+  "subtitulo": "A 1ª Câmara Reservada ao Meio Ambiente afastou a tese de que a degradação antiga teria feito a área perder a proteção legal.",
+  "descricao": "O TJSP manteve sentença que obriga empresa a demolir, desimpermeabilizar e recuperar APP às margens da Represa Billings.",
+  "orgao": "TJSP",
+  "area": "Direito imobiliário",
+  "data_publicacao": "2026-11-28",
+  "imagem": "ilustracao-floresta.svg",
+  "imagem_alt": "Ilustração de árvores ao lado de um curso de água, representando área de preservação",
+  "resumo": [
+   "A empresa usava ==faixa de APP à margem da Billings== como estacionamento comercial.",
+   "Houve ==supressão de mata ciliar, canalização do córrego e asfalto==, segundo os autos.",
+   "O TJSP anulou autorizações municipais e ==manteve a sentença== da 3ª Vara de Ribeirão Pires.",
+   "A empresa deve demolir, desimpermeabilizar o solo e apresentar projeto de recuperação.",
+   "Também deve ==indenizar danos irreversíveis==, em valor a apurar em liquidação."
+  ],
+  "aconteceu": [
+   "Segundo os autos, uma empresa ocupava de forma irregular uma **faixa marginal de curso d’água** da Represa Billings, na Região Metropolitana de São Paulo. Para usar o local como **estacionamento comercial**, ela suprimiu a mata ciliar, canalizou o córrego e impermeabilizou a área com asfalto.",
+   "A 3ª Vara de Ribeirão Pires havia decidido contra a empresa. Ela recorreu ao Tribunal de Justiça, alegando que não poderia responder por intervenções iniciadas por terceiros e que a urbanização teria feito o curso d’água perder a função ecológica."
+  ],
+  "decisao": [
+   "A **1ª Câmara Reservada ao Meio Ambiente** do TJSP anulou as autorizações municipais para as construções e para a impermeabilização do solo e **manteve a sentença**. A empresa deverá **demolir as construções, desimpermeabilizar o solo e apresentar projeto de recuperação**, além de se abster de novas intervenções e de depositar resíduos no local, sob pena de multa.",
+   "A relatora, desembargadora **Isabel Cogan**, afirmou que a controvérsia tratava da faixa de APP do imóvel explorado, e não da degradação de toda a microbacia. Segundo ela, a degradação acumulada e o passar dos anos não convalidam o ilícito nem tiram a proteção legal da APP, e não existe direito adquirido a degradar.",
+   "A empresa também deverá indenizar os danos irreversíveis, em valor a ser apurado em liquidação de sentença. A notícia não informa o número do processo, a data do julgamento nem se houve unanimidade."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**Autorização do município não resolve tudo.** O tribunal anulou autorizações municipais. Quem usa ou compra imóvel perto de represa ou córrego precisa conferir se há área de preservação e quais são os limites legais.",
+   "**Passar do tempo não regulariza.** A Justiça disse que a degradação antiga não faz a APP deixar de ser protegida. Isso reforça o peso do regime ambiental sobre o uso do imóvel.",
+   "**Há impacto patrimonial.** Demolição, recuperação da área e indenização são custos diretos para quem ocupa ou explora o terreno, e o valor da indenização ainda será apurado.",
+   "**Limites.** A decisão trata de um caso concreto, narrado por uma notícia, e cabe recurso. Os detalhes técnicos da área e o conteúdo completo do acórdão não foram divulgados."
+  ],
+  "sintese": "Em uma frase: **área de preservação ocupada e asfaltada continua protegida pela lei, e quem a ocupa pode ter de demolir, recuperar e indenizar.**",
+  "dados": [
+   [
+    "Tribunal",
+    "TJSP · 1ª Câmara Reservada ao Meio Ambiente"
+   ],
+   [
+    "Relatora",
+    "Desembargadora Isabel Cogan"
+   ],
+   [
+    "Processo",
+    "Não informado na fonte"
+   ],
+   [
+    "Divulgação pela fonte (Conjur)",
+    "28 de novembro de 2026"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Conjur ↗",
+    "url": "https://conjur.com.br/2026-nov-28/asfaltar-zona-de-preservacao-gera-dever-de-recuperar-area-e-indenizar/"
+   }
+  ]
  }
 ]
