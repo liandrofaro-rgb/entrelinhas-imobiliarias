@@ -314,7 +314,12 @@ def capa(a, hero=False):
     y0 = 560 - (len(linhas) - 1) * (tam + 13)
     ts = ''.join(f'<tspan x="70" y="{y0 + i * (tam + 13)}">{html.escape(l)}</tspan>' for i, l in enumerate(linhas))
     rotulo = html.escape(f'{FORMATOS[a["formato"]]} · {a["area"]}'.upper())
-    if hero:
+    if hero and a.get('hero_local'):
+        texto = (f'<text x="70" y="250" font-family="Arial,sans-serif" font-weight="700" font-size="30" letter-spacing="5" fill="#c8a154">{html.escape(a["hero_local"].upper())}</text>'
+                 f'<text x="70" y="335" font-family="Arial,sans-serif" font-weight="700" font-size="76" fill="#fff">{html.escape(a["hero_titulo"])}</text>'
+                 f'<text x="70" y="410" font-family="Arial,sans-serif" font-weight="700" font-size="40" letter-spacing="5" fill="#c8a154">{html.escape(FORMATOS[a["formato"]])}</text>'
+                 '<rect x="70" y="440" width="90" height="5" fill="#c8a154"/>')
+    elif hero:
         texto = (f'<text x="70" y="300" font-family="Arial,sans-serif" font-weight="700" font-size="54" letter-spacing="6" fill="#c8a154">{html.escape(FORMATOS[a["formato"]])}</text>'
                  f'<text x="70" y="360" font-family="Arial,sans-serif" font-weight="700" font-size="34" fill="#fff">{html.escape(a["area"])}</text>'
                  '<rect x="70" y="392" width="90" height="5" fill="#c8a154"/>')
@@ -439,7 +444,7 @@ def main():
                   meta='USUCAPIÃO · GUIA PRÁTICO', titulo='Usucapião: quando cabe, quando não cabe e como pedir.',
                   data='2026-10-17'),
              dict(arq='artigo-cohab-belem-ananindeua-regularizacao.html', capa='capa-cohab-belem-ananindeua-regularizacao-hero.svg', cat='registro de imóveis',
-                  gerar=dict(slug='cohab-belem-ananindeua-regularizacao', formato='guia', area='Regularização de imóveis', titulo_capa='Casa da COHAB: já é sua no papel?', titulo=''),
+                  gerar=dict(slug='cohab-belem-ananindeua-regularizacao', formato='guia', area='Regularização de imóveis', titulo_capa='Casa da COHAB: já é sua no papel?', titulo='', hero_local='Belém e Ananindeua', hero_titulo='Casa da COHAB'),
                   meta='REGISTRO DE IMÓVEIS · GUIA', titulo='Casa da COHAB em Belém e Ananindeua: como saber se ela já é sua no papel.',
                   data='2026-11-29')]
     gerados = set(x['arq'] for x in FIXOS)
