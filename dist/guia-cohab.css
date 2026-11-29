@@ -1,0 +1,87 @@
+/* Guia da COHAB: fotos, linha do tempo, mapa e caminhos. Complementa cartilha.css; sem estilos inline (CSP). */
+
+/* Fotos com crédito */
+.gc-photo { margin: 26px 0 30px; }
+.gc-photo img { display: block; width: 100%; height: auto; border-radius: 10px; background: #eef4f8; }
+.gc-photo figcaption { display: grid; gap: 4px; margin-top: 10px; color: #24313f; font: 400 15px/1.5 "DM Sans", Arial, sans-serif; }
+.gc-photo figcaption strong { color: #07172f; font-weight: 700; }
+.gc-credit { color: #5d6c7a; font: 400 12px/1.5 "DM Sans", Arial, sans-serif; }
+.cv-article .gc-credit a { color: #5d6c7a; }
+.gc-photo-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 26px 0 30px; }
+.gc-photo-pair .gc-photo { margin: 0; }
+.gc-photo-pair img { aspect-ratio: 4 / 3; object-fit: cover; }
+.art-hero figcaption .gc-credit { display: block; }
+
+/* Trechos de fontes */
+.gc-quote { margin: 24px 0; padding: 18px 20px 16px; background: #f7fafc; border-left: 5px solid #1e5e91; border-radius: 0 10px 10px 0; }
+.gc-quote p { margin: 0; color: #07172f; font: 500 18px/1.55 "DM Sans", Arial, sans-serif; }
+.cv-article .gc-quote p { margin: 0; }
+.gc-quote cite { display: block; margin-top: 8px; color: #5d6c7a; font: 700 13px/1.4 "Manrope", Arial, sans-serif; font-style: normal; letter-spacing: .02em; }
+
+/* Linha do tempo */
+.gc-timeline { position: relative; margin: 24px 0 30px; padding: 0 0 0 28px; list-style: none; }
+.gc-timeline::before { content: ""; position: absolute; top: 6px; bottom: 6px; left: 8px; width: 3px; border-radius: 3px; background: #d6e2ec; }
+.gc-timeline li { position: relative; margin: 0 0 18px; padding: 14px 16px; background: #fff; border: 1px solid #d6e2ec; border-radius: 10px; }
+.gc-timeline li::before { content: ""; position: absolute; top: 18px; left: -26px; width: 15px; height: 15px; border-radius: 50%; background: #c8a154; border: 3px solid #07172f; }
+.gc-timeline li.gc-now::before { background: #2f7d5b; }
+.gc-year { display: block; color: #1e5e91; font: 800 14px/1.3 "Manrope", Arial, sans-serif; letter-spacing: .06em; }
+.gc-timeline strong { display: block; margin: 2px 0 4px; color: #07172f; font: 800 17px/1.35 "Manrope", Arial, sans-serif; }
+.gc-timeline span.gc-txt { display: block; color: #24313f; font: 400 15px/1.55 "DM Sans", Arial, sans-serif; }
+.gc-timeline em { display: block; margin-top: 6px; color: #5d6c7a; font: 400 12px/1.45 "DM Sans", Arial, sans-serif; font-style: normal; }
+
+/* Mapa */
+.gc-map { margin: 24px 0 30px; padding: 16px; background: #fff; border: 1px solid #d6e2ec; border-radius: 12px; }
+.gc-map img { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto; border-radius: 8px; }
+.gc-map-legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px 16px; margin: 16px 0 0; padding: 0; list-style: none; }
+.gc-map-legend li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; color: #24313f; font: 400 14px/1.45 "DM Sans", Arial, sans-serif; }
+.gc-map-legend b { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #07172f; color: #fff; font: 800 13px/1 "Manrope", Arial, sans-serif; }
+.gc-map-legend strong { color: #07172f; }
+.gc-map figcaption { margin-top: 12px; color: #5d6c7a; font: 400 12px/1.5 "DM Sans", Arial, sans-serif; }
+
+/* Do contrato ao registro */
+.gc-path { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 22px 0 26px; padding: 0; list-style: none; counter-reset: gc; }
+.gc-path li { counter-increment: gc; position: relative; display: grid; gap: 6px; align-content: start; padding: 16px 14px; background: #f7fafc; border: 1px solid #d6e2ec; border-radius: 10px; }
+.gc-path li::before { content: counter(gc); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #07172f; color: #fff; font: 800 14px/1 "Manrope", Arial, sans-serif; }
+.gc-path li:last-child { background: #dcefe4; border-color: #9fcdb3; }
+.gc-path strong { color: #07172f; font: 800 16px/1.3 "Manrope", Arial, sans-serif; }
+.gc-path span { color: #24313f; font: 400 14px/1.45 "DM Sans", Arial, sans-serif; }
+@media (max-width: 760px) { .gc-path { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .gc-path { grid-template-columns: minmax(0, 1fr); } }
+
+/* As três situações */
+.gc-cases { display: grid; gap: 18px; margin: 22px 0 28px; }
+.gc-case { padding: 22px 22px 18px; background: #fff; border: 1px solid #d6e2ec; border-top: 6px solid #1e5e91; border-radius: 12px; }
+.gc-case.gc-b { border-top-color: #c8a154; }
+.gc-case.gc-c { border-top-color: #2f7d5b; }
+.gc-case-head { display: flex; gap: 14px; align-items: center; margin-bottom: 10px; }
+.gc-letter { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: #1e5e91; color: #fff; font: 800 20px/1 "Manrope", Arial, sans-serif; }
+.gc-b .gc-letter { background: #c8a154; color: #07172f; }
+.gc-c .gc-letter { background: #2f7d5b; }
+.gc-case h3 { margin: 0; }
+.gc-case-head small { display: block; color: #5d6c7a; font: 700 12px/1.3 "Manrope", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.gc-case dl { display: grid; gap: 4px; margin: 12px 0 0; }
+.gc-case dt { margin-top: 8px; color: #1e5e91; font: 800 12px/1.3 "Manrope", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.gc-case dd { margin: 0; color: #24313f; font: 400 16px/1.55 "DM Sans", Arial, sans-serif; }
+.gc-case .gc-quote { margin: 14px 0 4px; }
+.gc-case .gc-quote p { font-size: 16px; }
+
+/* Qual é o seu caso */
+.gc-finder { display: grid; gap: 10px; margin: 20px 0 26px; padding: 0; list-style: none; }
+.gc-finder li { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center; padding: 14px 16px; background: #fff; border: 1px solid #d6e2ec; border-radius: 10px; color: #24313f; font: 400 16px/1.45 "DM Sans", Arial, sans-serif; }
+.gc-finder b { display: grid; place-items: center; min-width: 108px; padding: 6px 10px; border-radius: 99px; background: #eef4f8; color: #07172f; font: 800 13px/1.2 "Manrope", Arial, sans-serif; text-align: center; }
+@media (max-width: 520px) { .gc-finder li { grid-template-columns: minmax(0, 1fr); } .gc-finder b { justify-self: start; } }
+
+/* Por que regularizar */
+.gc-why { margin: 2.6em 0 1em; padding: 26px; background: #07172f; border-radius: 12px; color: #fff; }
+.gc-why .cv-kicker { margin-top: 0; color: #c8a154; }
+.gc-why h2 { margin: .3em 0 .5em; color: #fff; }
+.gc-why-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 14px 0 6px; padding: 0; list-style: none; }
+.gc-why-grid li { padding: 14px 16px; background: #0f2747; border-radius: 10px; }
+.gc-why-grid strong { display: block; color: #c8a154; font: 800 16px/1.3 "Manrope", Arial, sans-serif; }
+.gc-why-grid span { display: block; margin-top: 4px; color: #d3e1ec; font: 400 15px/1.5 "DM Sans", Arial, sans-serif; }
+.cv-article .gc-why p { color: #e6eef5; }
+
+.gc-cta-lead { margin: 2em 0 0; color: #07172f; font: 600 19px/1.5 "DM Sans", Arial, sans-serif; }
+.cv-article .gc-cta-lead { margin-bottom: 0; }
+.gc-credits li { font-size: 13px; }
+@media (max-width: 560px) { .gc-why-grid { grid-template-columns: minmax(0, 1fr); } }
