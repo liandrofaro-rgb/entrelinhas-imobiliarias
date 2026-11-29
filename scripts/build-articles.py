@@ -427,7 +427,10 @@ def main():
     # junto com os demais. Não há destaque fixo: o artigo mais novo aparece primeiro.
     FIXOS = [dict(arq='artigo-usucapiao-quando-cabe.html', capa='capa-usucapiao-quando-cabe-hero.svg', cat='usucapião',
                   meta='USUCAPIÃO · GUIA PRÁTICO', titulo='Usucapião: quando cabe, quando não cabe e como pedir.',
-                  data='2026-10-17')]
+                  data='2026-10-17'),
+             dict(arq='artigo-cohab-belem-ananindeua-regularizacao.html', capa='capa-cohab-belem-ananindeua-regularizacao-hero.jpg', cat='registro de imóveis',
+                  meta='REGISTRO DE IMÓVEIS · GUIA', titulo='Casa da COHAB em Belém e Ananindeua: como saber se ela já é sua no papel.',
+                  data='2026-11-29')]
     gerados = set(x['arq'] for x in FIXOS)
     for a in items:
         arq = f'artigo-{a["slug"]}.html'

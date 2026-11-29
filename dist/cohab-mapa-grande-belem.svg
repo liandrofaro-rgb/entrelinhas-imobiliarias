@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 756" role="img" aria-labelledby="t d">
+<title id="t">Mapa esquemático da Grande Belém</title><desc id="d">Esquema sem escala com Belém, Ananindeua, a Avenida Augusto Montenegro, a BR-316 e a localização aproximada dos conjuntos Marambaia, Icoaraci, Cidade Nova, Guajará e PAAR.</desc>
+<rect width="756" height="756" fill="#f4efe2"/>
+<path d="M0.0,0.0 L241.2,0.0 L219.6,90.0 L194.4,198.0 L172.8,306.0 L154.8,414.0 L136.8,522.0 L118.8,604.8 L108.0,658.8 L162.0,691.2 L234.0,702.0 L306.0,716.4 L414.0,702.0 L522.0,687.6 L756.0,687.6 L756.0,756.0 L0.0,756.0 Z" fill="#bcd3e6"/>
+<path d="M115.2,637.2 L216.0,558.0 L316.8,460.8" fill="none" stroke="#9fb4c7" stroke-width="5" stroke-linecap="round"/>
+<path d="M316.8,460.8 L298.8,396.0 L280.8,306.0 L262.8,216.0 L248.4,126.0" fill="none" stroke="#c8a154" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.8,460.8 L378.0,432.0 L450.0,388.8 L522.0,349.2 L630.0,324.0 L756.0,306.0" fill="none" stroke="#c8a154" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68.0" y="306.0" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="16" font-weight="600" fill="#1e5e91" text-anchor="middle" font-style="italic" transform="rotate(-80 68.0 306.0)">Baía do Guajará</text>
+<text x="378.0" y="727.6" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#1e5e91" text-anchor="middle" font-style="italic">Rio Guamá</text>
+<text x="175.2" y="601.2" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#24313f" text-anchor="start" >Centro de Belém</text>
+<circle cx="115.2" cy="637.2" r="5" fill="#24313f"/>
+<text x="243.60000000000002" y="288.0" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#8a6a22" text-anchor="middle" transform="rotate(-78 243.60000000000002 288.0)">Av. Augusto Montenegro</text>
+<text x="604.0" y="350.0" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="14" font-weight="800" fill="#8a6a22" text-anchor="middle" >BR-316</text>
+<text x="334.0" y="490.0" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#5d6c7a" text-anchor="start" >Entroncamento</text>
+<text x="222.0" y="108.0" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="22" font-weight="800" fill="#07172f" text-anchor="middle" letter-spacing="3">BELÉM</text>
+<text x="630.0" y="432.0" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#07172f" text-anchor="middle" letter-spacing="3">ANANINDEUA</text>
+<circle cx="298.8" cy="421.2" r="15" fill="#07172f" stroke="#fff" stroke-width="3"/>
+<text x="298.8" y="426.7" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" >1</text>
+<text x="319.8" y="426.2" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#07172f" stroke="#f4efe2" stroke-width="4" paint-order="stroke">Marambaia</text>
+<circle cx="248.4" cy="133.2" r="15" fill="#07172f" stroke="#fff" stroke-width="3"/>
+<text x="248.4" y="138.7" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" >2</text>
+<text x="269.4" y="138.2" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#07172f" stroke="#f4efe2" stroke-width="4" paint-order="stroke">Icoaraci</text>
+<circle cx="478.8" cy="277.2" r="15" fill="#07172f" stroke="#fff" stroke-width="3"/>
+<text x="478.8" y="282.7" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" >3</text>
+<text x="499.8" y="282.2" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#07172f" stroke="#f4efe2" stroke-width="4" paint-order="stroke">Cidade Nova</text>
+<circle cx="543.6" cy="234.0" r="15" fill="#07172f" stroke="#fff" stroke-width="3"/>
+<text x="543.6" y="239.5" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" >4</text>
+<text x="564.6" y="239.0" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#07172f" stroke="#f4efe2" stroke-width="4" paint-order="stroke">Guajará</text>
+<circle cx="435.6" cy="190.8" r="15" fill="#07172f" stroke="#fff" stroke-width="3"/>
+<text x="435.6" y="196.3" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" >5</text>
+<text x="456.6" y="195.8" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#07172f" stroke="#f4efe2" stroke-width="4" paint-order="stroke">PAAR</text>
+<text x="744" y="744" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#5d6c7a" text-anchor="end" >Esquema sem escala · posições aproximadas</text>
+<g transform="translate(712 26)"><path d="M14 0 L24 30 L14 24 L4 30 Z" fill="#07172f"/><text x="14" y="46" font-family="Manrope,Arial,Helvetica,sans-serif" font-size="14" font-weight="800" fill="#07172f" text-anchor="middle" >N</text></g>
+</svg>
