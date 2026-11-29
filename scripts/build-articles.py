@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / 'dist'
 ORIGIN = 'https://liandrofaro.adv.br'
 MESES = ['JAN', 'FEV', 'MAR', 'ABR', 'MAI', 'JUN', 'JUL', 'AGO', 'SET', 'OUT', 'NOV', 'DEZ']
-FORMATOS = {'analise': 'ANÁLISE', 'explicativo': 'EXPLICANDO', 'debate': 'EM DEBATE', 'caso': 'CASO PRÁTICO', 'roteiro': 'ROTEIRO'}
+FORMATOS = {'analise': 'ANÁLISE', 'explicativo': 'EXPLICANDO', 'debate': 'EM DEBATE', 'caso': 'CASO PRÁTICO', 'roteiro': 'ROTEIRO', 'guia': 'GUIA PRÁTICO'}
 
 
 def curta(iso):
@@ -283,7 +283,17 @@ def cena_aluguel_reajuste():
             + '<path d="M1010 300 V170 M970 210 L1010 165 L1050 210" fill="none" stroke="#c8a154" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>')
 
 
-CENAS = {'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
+def cena_cohab():
+    # conjunto habitacional: três casas iguais (azuis) e um título dourado com sinal de conferido
+    return (f'<polygon points="620,580 900,440 1180,580 900,720" fill="#12375b" fill-opacity=".55"/>'
+            + cube(760, 470, 80, 90, *BLUE) + janelas('e', 760, 470, 80, 90, 2, 2, '#bcd3e6') + janelas('d', 760, 470, 80, 90, 2, 2, '#5f8fb8')
+            + cube(900, 400, 80, 90, *BLUE) + janelas('e', 900, 400, 80, 90, 2, 2, '#bcd3e6') + janelas('d', 900, 400, 80, 90, 2, 2, '#5f8fb8')
+            + cube(1040, 470, 80, 90, *PALE) + janelas('e', 1040, 470, 80, 90, 2, 2, '#5f8fb8') + janelas('d', 1040, 470, 80, 90, 2, 2, '#bcd3e6')
+            + '<polygon points="960,150 1080,120 1120,230 1000,260" fill="#c8a154" stroke="#07172f" stroke-width="3"/>'
+            + '<path d="M1012 196 l20 22 l46 -56" fill="none" stroke="#07172f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+CENAS = {'cohab-belem-ananindeua-regularizacao': cena_cohab, 'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
 
 def quebra(titulo, limite=17):
     linhas, atual = [], ''
@@ -428,10 +438,16 @@ def main():
     FIXOS = [dict(arq='artigo-usucapiao-quando-cabe.html', capa='capa-usucapiao-quando-cabe-hero.svg', cat='usucapião',
                   meta='USUCAPIÃO · GUIA PRÁTICO', titulo='Usucapião: quando cabe, quando não cabe e como pedir.',
                   data='2026-10-17'),
-             dict(arq='artigo-cohab-belem-ananindeua-regularizacao.html', capa='capa-cohab-belem-ananindeua-regularizacao-hero.jpg', cat='registro de imóveis',
+             dict(arq='artigo-cohab-belem-ananindeua-regularizacao.html', capa='capa-cohab-belem-ananindeua-regularizacao-hero.svg', cat='registro de imóveis',
+                  gerar=dict(slug='cohab-belem-ananindeua-regularizacao', formato='guia', area='Regularização de imóveis', titulo_capa='Casa da COHAB: já é sua no papel?', titulo=''),
                   meta='REGISTRO DE IMÓVEIS · GUIA', titulo='Casa da COHAB em Belém e Ananindeua: como saber se ela já é sua no papel.',
                   data='2026-11-29')]
     gerados = set(x['arq'] for x in FIXOS)
+    for x in FIXOS:
+        if 'gerar' in x:
+            g = x['gerar']
+            (DIST / f'capa-{g["slug"]}.svg').write_text(capa(g), encoding='utf-8')
+            (DIST / f'capa-{g["slug"]}-hero.svg').write_text(capa(g, hero=True), encoding='utf-8')
     for a in items:
         arq = f'artigo-{a["slug"]}.html'
         pag = (modelo.replace('{{MAIN}}', pagina_main(a, noticias)).replace('{{TITULO}}', html.escape(a['titulo']))
