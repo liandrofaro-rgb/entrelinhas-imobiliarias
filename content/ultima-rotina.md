@@ -1,23 +1,22 @@
-# Última rotina — 2026-11-29 10:08 (UTC)
+# Última rotina — 2026-12-01 10:07 (UTC)
 
 ## Publicado (5)
-- **TJSC homologa partilha: terreno anterior à união estável fica com a filha, casa dividida** — `tjsc-joinville-partilha-terreno-anterior-uniao-estavel-casa-dividida-companheiro-filha` — IBDFAM https://ibdfam.org.br/noticias/justica-de-santa-catarina-homologa-partilha-de-imovel-construido-em-terreno-particular-durante-uniao-estavel
-- **STJ: sobrepartilha não serve para incluir bem conhecido** — `stj-terceira-turma-sobrepartilha-nao-revisa-acordo-bem-conhecido-imovel-uniao-estavel` — IBDFAM https://ibdfam.org.br/noticias/stj-decide-que-sobrepartilha-nao-pode-ser-usada-para-revisar-acordo-consensual-de-separacao
-- **STJ: ocupação parcial não inicia prescrição na desapropriação indireta (Fazenda Sarandy)** — `stj-segunda-turma-desapropriacao-indireta-ocupacao-parcial-nao-inicia-prescricao-fazenda-sarandy` — Conjur https://conjur.com.br/2026-nov-28/stj-decide-que-ocupacao-parcial-do-imovel-nao-inicia-prescricao/
-- **Justiça de Campinas manda restituir ITBI calculado sobre valor venal** — `tjsp-campinas-itbi-valor-declarado-compra-presuncao-veracidade-municipio-restituir` — Conjur https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/
-- **TJSP: empresa deve demolir e recuperar APP da Billings usada como estacionamento** — `tjsp-camara-ambiental-app-billings-ribeirao-pires-estacionamento-demolir-recuperar-area` — Conjur https://conjur.com.br/2026-nov-28/asfaltar-zona-de-preservacao-gera-dever-de-recuperar-area-e-indenizar/
+- **TJSC: neto não toma o lugar do pai desaparecido no inventário** — `tjsc-palhoca-neto-nao-substitui-pai-desaparecido-inventario-sem-declaracao-ausencia-quinhao-reservado` — IBDFAM https://ibdfam.org.br/noticias/neto-nao-pode-ocupar-lugar-de-pai-desaparecido-em-inventario-sem-declaracao-judicial-de-ausencia-decide-tjsc
+- **Câmara aprova PL 464/2026 (perda da herança por interdição abusiva de idoso)** — `camara-aprova-pl-464-2026-perda-heranca-interdicao-abusiva-idosos-segue-senado` — IBDFAM https://ibdfam.org.br/noticias/camara-aprova-projeto-que-preve-perda-da-heranca-em-caso-de-interdicao-abusiva-de-idosos
+- **CCJ do Senado aprova PL 3.595/2021 (fiador x bem de família do locatário)** — `ccj-senado-pl-3595-2021-fiador-penhora-bem-de-familia-locatario-segue-plenario` — IRIB https://www.irib.org.br/pl-que-preve-ressarcimento-de-fiador-com-imovel-de-inquilino-inadimplente-segue-para-plenario-do-senado-federal/
+- **CGJ-SP: distrato de promessa de compra e venda não exige ITBI** — `cgj-sp-distrato-promessa-compra-venda-nao-exige-itbi-averbacao-cancelamento-sorocaba` — IRIB https://www.irib.org.br/compromisso-de-compra-e-venda-promessa-distrato-itbi-exigencia/
+- **TJPI: usucapião individual não vale em área de Reurb transferida ao município** — `tjpi-usucapiao-individual-area-reurb-transferida-municipio-parnaiba-bem-publico` — IRIB https://www.irib.org.br/usucapiao-individual-area-inserida-em-reurb-bem-publico-impossibilidade-vedacao-constitucional-e-legal/
 
 ## Descartados
-- Conjur Tema 1.391 (débito condominial x recuperação judicial): artigo de opinião sobre julgamento de maio.
-- IBDFAM paternidade post mortem (Joinville): sem relação patrimonial/imobiliária; segredo de justiça.
-- STJ Rádio Decidendi (IPTU/alienação fiduciária, Tema 1.158): site do STJ bloqueou (verificação anti-bot), página não lida.
-- Informativo STJ 909–911: páginas dinâmicas, texto inacessível.
-- TJPA/IRIB/ANOREG/CNJ: nada novo verificável.
+- IRIB/TRF4 SFI (purga da mora após consolidação, 18/11): mesma tese de notícia já publicada (TRF4, 12/11).
+- IRIB/Migalhas CSMSP (indisponibilidade x divisão amigável): fonte é artigo de opinião; reserva para próxima rodada.
+- Notícias do IBDFAM sem relação patrimonial/imobiliária (guarda, stalking, violência doméstica).
+- STJ (site/informativos) e Conjur (listagem): sem texto acessível nesta rodada.
 
 ## Fontes consultadas
-Conjur, Migalhas, IBDFAM, IRIB, ANOREG, STJ, TJPA (DJe), CNJ.
+IBDFAM, IRIB, Migalhas, Conjur, STJ (via busca).
 
 ## Atenção do dono
-- Notícia da APP (Billings) é ambiental com reflexo imobiliário; avalie se cabe na linha editorial.
-- Notícia do ITBI é sentença de 1ª instância; a fonte não cita o número do tema/processo.
-- Fontes não informam número de processo (STJ sobrepartilha, Sarandy, Billings): marcado como "não informado".
+- Duas notícias são de projetos de lei (ainda não são lei); conferir tom em "Nas entrelinhas".
+- Distrato/ITBI e TJPI: só a ementa foi divulgada; datas de julgamento/publicação do órgão (09/10 e 07/07/2026) são anteriores à divulgação pelo IRIB, usada como data_publicacao.
+- TJSC (neto): fonte não informa processo, relatora nem data do julgamento.
