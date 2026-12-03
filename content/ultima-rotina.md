@@ -1,22 +1,20 @@
-# Última rotina — 2026-12-01 10:07 (UTC)
+# Última rotina — 2026-12-03 10:07 (UTC)
 
-## Publicado (5)
-- **TJSC: neto não toma o lugar do pai desaparecido no inventário** — `tjsc-palhoca-neto-nao-substitui-pai-desaparecido-inventario-sem-declaracao-ausencia-quinhao-reservado` — IBDFAM https://ibdfam.org.br/noticias/neto-nao-pode-ocupar-lugar-de-pai-desaparecido-em-inventario-sem-declaracao-judicial-de-ausencia-decide-tjsc
-- **Câmara aprova PL 464/2026 (perda da herança por interdição abusiva de idoso)** — `camara-aprova-pl-464-2026-perda-heranca-interdicao-abusiva-idosos-segue-senado` — IBDFAM https://ibdfam.org.br/noticias/camara-aprova-projeto-que-preve-perda-da-heranca-em-caso-de-interdicao-abusiva-de-idosos
-- **CCJ do Senado aprova PL 3.595/2021 (fiador x bem de família do locatário)** — `ccj-senado-pl-3595-2021-fiador-penhora-bem-de-familia-locatario-segue-plenario` — IRIB https://www.irib.org.br/pl-que-preve-ressarcimento-de-fiador-com-imovel-de-inquilino-inadimplente-segue-para-plenario-do-senado-federal/
-- **CGJ-SP: distrato de promessa de compra e venda não exige ITBI** — `cgj-sp-distrato-promessa-compra-venda-nao-exige-itbi-averbacao-cancelamento-sorocaba` — IRIB https://www.irib.org.br/compromisso-de-compra-e-venda-promessa-distrato-itbi-exigencia/
-- **TJPI: usucapião individual não vale em área de Reurb transferida ao município** — `tjpi-usucapiao-individual-area-reurb-transferida-municipio-parnaiba-bem-publico` — IRIB https://www.irib.org.br/usucapiao-individual-area-inserida-em-reurb-bem-publico-impossibilidade-vedacao-constitucional-e-legal/
+## Publicado (4)
+- **STJ afasta usucapião em área de inflamáveis no DF** — `stj-terceira-turma-usucapiao-afastada-setor-inflamaveis-sul-df-area-risco-resp-2102586` — Migalhas https://www.migalhas.com.br/quentes/469634/stj-autoriza-retomada-de-area-de-risco-ocupada-por-familias-ha-20-anos-no-df
+- **STJ admite rescisória contra imissão em fazenda errada (REsp 2.270.619)** — `stj-terceira-turma-acao-rescisoria-decisao-interlocutoria-imissao-posse-fazenda-errada-resp-2270619` — Migalhas https://www.migalhas.com.br/quentes/469627/stj-mantem-devolucao-de-fazenda-tomada-apos-erro-em-pericia-judicial
+- **Cotia reconhece usucapião extraordinária de terreno** — `tjsp-cotia-usucapiao-extraordinaria-terreno-irmao-falecido-compromisso-compra-venda-1992` — ConJur https://conjur.com.br/2026-dez-02/juiza-concede-usucapiao-extraordinaria-sobre-imovel-de-irmao-falecido/
+- **Praia Grande: condomínio x FIDC, sem multa e gratuidade revogada** — `tjsp-praia-grande-condominio-fidc-promessa-cessao-taxas-resilicao-sem-multa-gratuidade-revogada` — ConJur https://conjur.com.br/2026-dez-02/juiz-nega-pedido-de-multa-de-condominio-contra-fidc/
 
 ## Descartados
-- IRIB/TRF4 SFI (purga da mora após consolidação, 18/11): mesma tese de notícia já publicada (TRF4, 12/11).
-- IRIB/Migalhas CSMSP (indisponibilidade x divisão amigável): fonte é artigo de opinião; reserva para próxima rodada.
-- Notícias do IBDFAM sem relação patrimonial/imobiliária (guarda, stalking, violência doméstica).
-- STJ (site/informativos) e Conjur (listagem): sem texto acessível nesta rodada.
+- STJ Tema 1.158 (IPTU x credor fiduciário): site do STJ bloqueado (403/desafio); só resultado de busca, sem leitura da fonte.
+- ITBI/STF Tema 1.348: já publicado. Hidrelétrica/usucapião e TJ: já publicados ou artigos de opinião (Conjur 1/12 e 2/12 sobre usucapião pais/filhos e chaves).
+- Meta de 5 não atingida: faltaram fontes lidas por completo e inéditas.
 
 ## Fontes consultadas
-IBDFAM, IRIB, Migalhas, Conjur, STJ (via busca).
+Migalhas, ConJur, IBDFAM, IRIB (via busca), STJ (bloqueado).
 
 ## Atenção do dono
-- Duas notícias são de projetos de lei (ainda não são lei); conferir tom em "Nas entrelinhas".
-- Distrato/ITBI e TJPI: só a ementa foi divulgada; datas de julgamento/publicação do órgão (09/10 e 07/07/2026) são anteriores à divulgação pelo IRIB, usada como data_publicacao.
-- TJSC (neto): fonte não informa processo, relatora nem data do julgamento.
+- Texto do ConJur sobre o FIDC foi lido só até o trecho final da sentença; número do processo não informado.
+- Datas de julgamento/divulgação do STJ vêm do Migalhas (1º/12), não do site oficial.
+- Duas notícias são sentenças de 1ª instância, sujeitas a recurso.
