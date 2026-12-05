@@ -1,20 +1,23 @@
-# Última rotina — 2026-12-03 10:07 (UTC)
+# Última rotina — 2026-12-05 10:07 (UTC)
 
-## Publicado (4)
-- **STJ afasta usucapião em área de inflamáveis no DF** — `stj-terceira-turma-usucapiao-afastada-setor-inflamaveis-sul-df-area-risco-resp-2102586` — Migalhas https://www.migalhas.com.br/quentes/469634/stj-autoriza-retomada-de-area-de-risco-ocupada-por-familias-ha-20-anos-no-df
-- **STJ admite rescisória contra imissão em fazenda errada (REsp 2.270.619)** — `stj-terceira-turma-acao-rescisoria-decisao-interlocutoria-imissao-posse-fazenda-errada-resp-2270619` — Migalhas https://www.migalhas.com.br/quentes/469627/stj-mantem-devolucao-de-fazenda-tomada-apos-erro-em-pericia-judicial
-- **Cotia reconhece usucapião extraordinária de terreno** — `tjsp-cotia-usucapiao-extraordinaria-terreno-irmao-falecido-compromisso-compra-venda-1992` — ConJur https://conjur.com.br/2026-dez-02/juiza-concede-usucapiao-extraordinaria-sobre-imovel-de-irmao-falecido/
-- **Praia Grande: condomínio x FIDC, sem multa e gratuidade revogada** — `tjsp-praia-grande-condominio-fidc-promessa-cessao-taxas-resilicao-sem-multa-gratuidade-revogada` — ConJur https://conjur.com.br/2026-dez-02/juiz-nega-pedido-de-multa-de-condominio-contra-fidc/
+## Publicado (5)
+- **STJ: milhas aéreas são transmissíveis aos herdeiros** — `stj-terceira-turma-milhas-aereas-transmissao-herdeiros-smiles-resp-2106293` — IBDFAM https://ibdfam.org.br/noticias/stj-decide-que-milhas-aereas-podem-ser-transmitidas-aos-herdeiros
+- **TJRS: registro parcial de inventário com indisponibilidade de um herdeiro** — `tjrs-vigesima-camara-indisponibilidade-cnib-herdeiro-registro-parcial-escritura-inventario` — IRIB https://www.irib.org.br/inventario-e-partilha-extrajudicial-herdeiro-indisponibilidade-de-bens-fracao-ideal-restricao-averbacao-registro-parcial-possibilidade/
+- **TJMT: edital em alienação fiduciária (liminar cassada)** — `tjmt-terceira-camara-direito-privado-alienacao-fiduciaria-edital-leilao-endereco-desatualizado` — IRIB https://www.irib.org.br/alienacao-fiduciaria-leilao-extrajudicial-intimacao-pessoal-infrutifera-notificacao-por-edital-fe-publica-registral/
+- **PL 2.103/2026: limite de 60 salários mínimos para dispensar escritura** — `pl-2103-2026-camara-art-108-codigo-civil-escritura-publica-limite-60-salarios-minimos` — IRIB https://www.irib.org.br/pl-altera-codigo-civil-para-permitir-instrumento-particular-na-transmissao-de-imoveis-com-valor-igual-ou-inferior-a-60-salarios-minimos/
+- **STJ Tema 1.254 (vista): prazo para habilitação de herdeiros** — `stj-corte-especial-tema-1254-prescricao-habilitacao-herdeiros-vista-herman-benjamin` — IBDFAM https://ibdfam.org.br/noticias/stj-discute-prazo-de-prescricao-para-habilitacao-de-herdeiros-em-processos-judiciais
 
 ## Descartados
-- STJ Tema 1.158 (IPTU x credor fiduciário): site do STJ bloqueado (403/desafio); só resultado de busca, sem leitura da fonte.
-- ITBI/STF Tema 1.348: já publicado. Hidrelétrica/usucapião e TJ: já publicados ou artigos de opinião (Conjur 1/12 e 2/12 sobre usucapião pais/filhos e chaves).
-- Meta de 5 não atingida: faltaram fontes lidas por completo e inéditas.
+- Usucapião Cotia (IBDFAM 4/12): já publicado via ConJur (mesmo processo).
+- STJ REsp 1.735.024 (competência, imóvel adjudicado): já publicado.
+- STJ REsp 2.217.405 (separação obrigatória, união estável): só resumo do IRIB; fonte oficial não lida.
+- IRIB loteamento/área verde: conteúdo restrito a associados.
 
 ## Fontes consultadas
-Migalhas, ConJur, IBDFAM, IRIB (via busca), STJ (bloqueado).
+IBDFAM, IRIB, ANOREG, Migalhas (listagem), ConJur (listagem). STJ não acessado.
 
 ## Atenção do dono
-- Texto do ConJur sobre o FIDC foi lido só até o trecho final da sentença; número do processo não informado.
-- Datas de julgamento/divulgação do STJ vêm do Migalhas (1º/12), não do site oficial.
-- Duas notícias são sentenças de 1ª instância, sujeitas a recurso.
+- Datas de julgamento do STJ (milhas) não informadas pela fonte.
+- Tema 1.254 e TJMT são decisões não definitivas (vista / cognição sumária); PL 2.103 é só projeto.
+- Os textos de 'Nas entrelinhas' contêm interpretação; revise.
+- Fontes são IBDFAM/IRIB, sem link oficial do STJ/TJs.
