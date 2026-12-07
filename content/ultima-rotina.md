@@ -1,23 +1,24 @@
-# Última rotina — 2026-12-05 10:07 (UTC)
+# Última rotina — 2026-12-07 10:08 (UTC)
 
-## Publicado (5)
-- **STJ: milhas aéreas são transmissíveis aos herdeiros** — `stj-terceira-turma-milhas-aereas-transmissao-herdeiros-smiles-resp-2106293` — IBDFAM https://ibdfam.org.br/noticias/stj-decide-que-milhas-aereas-podem-ser-transmitidas-aos-herdeiros
-- **TJRS: registro parcial de inventário com indisponibilidade de um herdeiro** — `tjrs-vigesima-camara-indisponibilidade-cnib-herdeiro-registro-parcial-escritura-inventario` — IRIB https://www.irib.org.br/inventario-e-partilha-extrajudicial-herdeiro-indisponibilidade-de-bens-fracao-ideal-restricao-averbacao-registro-parcial-possibilidade/
-- **TJMT: edital em alienação fiduciária (liminar cassada)** — `tjmt-terceira-camara-direito-privado-alienacao-fiduciaria-edital-leilao-endereco-desatualizado` — IRIB https://www.irib.org.br/alienacao-fiduciaria-leilao-extrajudicial-intimacao-pessoal-infrutifera-notificacao-por-edital-fe-publica-registral/
-- **PL 2.103/2026: limite de 60 salários mínimos para dispensar escritura** — `pl-2103-2026-camara-art-108-codigo-civil-escritura-publica-limite-60-salarios-minimos` — IRIB https://www.irib.org.br/pl-altera-codigo-civil-para-permitir-instrumento-particular-na-transmissao-de-imoveis-com-valor-igual-ou-inferior-a-60-salarios-minimos/
-- **STJ Tema 1.254 (vista): prazo para habilitação de herdeiros** — `stj-corte-especial-tema-1254-prescricao-habilitacao-herdeiros-vista-herman-benjamin` — IBDFAM https://ibdfam.org.br/noticias/stj-discute-prazo-de-prescricao-para-habilitacao-de-herdeiros-em-processos-judiciais
+## Publicado (4)
+- **STJ: bem de família legal não exige residência ou locação anterior à penhora** — `stj-segunda-turma-bem-de-familia-sem-residencia-previa-penhora-resp-2295147` — STJ Informativo 912 https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=023116
+- **STJ: lucros cessantes por atraso contam do depósito judicial do preço** — `stj-quarta-turma-lucros-cessantes-atraso-entrega-imovel-deposito-judicial-aresp-2838845` — STJ Informativo 912 https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=022816
+- **STJ: taxa de fruição em lote não edificado (Quarta Turma, por maioria)** — `stj-quarta-turma-taxa-fruicao-lote-nao-edificado-lei-13786-aresp-2653658` — STJ Informativo 911 https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=023128
+- **TJ-RJ suspende multas por locação de temporada (decisão provisória, Tema 1.443)** — `tjrj-sexta-camara-direito-privado-locacao-temporada-idosa-multa-suspensa-tema-1443` — ConJur https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/
 
 ## Descartados
-- Usucapião Cotia (IBDFAM 4/12): já publicado via ConJur (mesmo processo).
-- STJ REsp 1.735.024 (competência, imóvel adjudicado): já publicado.
-- STJ REsp 2.217.405 (separação obrigatória, união estável): só resumo do IRIB; fonte oficial não lida.
-- IRIB loteamento/área verde: conteúdo restrito a associados.
+- STJ usucapião de área submersa (Lajeado, REsp 2.230.789): já publicado.
+- STJ notificação eletrônica na alienação fiduciária (Tema de Relevância 1488): já publicado.
+- STF ITBI integralização de capital / IPTU alíquota por área: já publicados.
+- TJSC herdeiro desaparecido (ConJur 2/12): já publicado via IBDFAM.
+- Cinzas em inventário (Joinville, ConJur 4/12): sem relação patrimonial clara com as áreas.
+- Migalhas herdeiros x dívida condominial: resultado de busca era de 2024; não confirmado como notícia de dezembro.
 
 ## Fontes consultadas
-IBDFAM, IRIB, ANOREG, Migalhas (listagem), ConJur (listagem). STJ não acessado.
+STJ (Informativos 909–912 e notícias), ConJur, Migalhas, IBDFAM, IRIB, STF (notícias). Buscas por TJPA/ANOREG sem itens de dezembro.
 
 ## Atenção do dono
-- Datas de julgamento do STJ (milhas) não informadas pela fonte.
-- Tema 1.254 e TJMT são decisões não definitivas (vista / cognição sumária); PL 2.103 é só projeto.
-- Os textos de 'Nas entrelinhas' contêm interpretação; revise.
-- Fontes são IBDFAM/IRIB, sem link oficial do STJ/TJs.
+- Meta de 5 não atingida (4): poucos itens novos verificáveis.
+- Taxa de fruição (Quarta Turma): o Informativo não detalha os votos divergentes; existe outro item no site (Segunda Seção, vista) sobre o mesmo tema, mas é julgamento distinto. Os 0,75% aparecem como teto sobre o valor atualizado do contrato, sem "ao mês" (a fonte não diz).
+- TJ-RJ: decisão provisória; data da decisão não informada; a ConJur descreve a decisão de forma levemente ambígua (direito de continuar locando x suspensão das multas). Fonte única (ConJur), sem o voto lido.
+- Textos de 'Nas entrelinhas' contêm interpretação; revise.

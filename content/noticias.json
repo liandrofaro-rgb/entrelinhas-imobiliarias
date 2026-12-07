@@ -9427,5 +9427,270 @@
    }
   ],
   "entrelinhas_titulo": "Nas entrelinhas"
+ },
+ {
+  "slug": "stj-segunda-turma-bem-de-familia-sem-residencia-previa-penhora-resp-2295147",
+  "titulo": "STJ: bem de família legal não exige residência ou locação anterior à penhora, decide a Segunda Turma.",
+  "subtitulo": "Em embargos à execução fiscal, o colegiado afastou um requisito que a lei não prevê, ressalvadas as hipóteses de má-fé, fraude ou abuso.",
+  "descricao": "A Segunda Turma do STJ entendeu que a impenhorabilidade do bem de família legal não depende de o devedor morar ou alugar o imóvel antes da penhora.",
+  "orgao": "STJ",
+  "area": "Moradia e propriedade",
+  "data_publicacao": "2026-12-01",
+  "data_julgamento": "2026-11-17",
+  "imagem": "ilustracao-familia.svg",
+  "imagem_alt": "Ilustração de uma família diante de uma casa",
+  "resumo": [
+   "A ==Segunda Turma do STJ== decidiu, por unanimidade, que o bem de família legal ==não exige residência ou locação prévias== à penhora.",
+   "A proteção deve ser interpretada ==de acordo com sua finalidade==: garantir a moradia da entidade familiar.",
+   "A impenhorabilidade alcança dívidas anteriores e posteriores e pode ser invocada mesmo se a moradia for fixada durante a execução.",
+   "Ficam ressalvadas as hipóteses de **má-fé, fraude ou abuso de direito** e os arts. 4º e 5º da Lei 8.009/1990.",
+   "A decisão está no Informativo de Jurisprudência n. 912, de 1º de dezembro de 2026."
+  ],
+  "aconteceu": [
+   "O caso chegou ao **Superior Tribunal de Justiça (STJ)** em **embargos à execução fiscal**. Havia uma penhora sobre um imóvel, e a instância de origem exigiu, para reconhecer a proteção de bem de família, que a devedora morasse no imóvel ou o alugasse a terceiros na data da penhora.",
+   "O recurso especial foi julgado pela Segunda Turma, sob relatoria do ministro **Marco Aurélio Bellizze**. A questão central era saber se a residência ou a locação anteriores à intimação da penhora são condição para a **impenhorabilidade** prevista na Lei 8.009/1990."
+  ],
+  "lei": [
+   "O **art. 1º da Lei 8.009/1990** protege o imóvel residencial próprio do casal ou da entidade familiar contra dívidas de natureza civil, comercial, fiscal, previdenciária ou outra, salvo as exceções legais. Os **arts. 4º e 5º** tratam, respectivamente, da fraude e do caso de mais de um imóvel usado como moradia, em que a proteção recai sobre o de menor valor."
+  ],
+  "decisao": [
+   "A Turma entendeu que ==não cabe ao julgador criar um requisito que a lei não prevê==: exigir residência pessoal ou locação anteriores à penhora. Para o colegiado, a Lei 8.009/1990 protege, em sua finalidade, o **direito à moradia da entidade familiar**, e as exceções são taxativas e interpretadas de forma restrita.",
+   "O acórdão também fixou que a proteção do bem de família legal **alcança obrigações anteriores e posteriores** e, ressalvada a preclusão, pode ser alegada enquanto o bem integra o patrimônio do devedor, inclusive quando a moradia for estabelecida no curso da execução.",
+   "A ressalva é para os casos de **má-fé, fraude ou abuso de direito** e para as hipóteses dos arts. 4º e 5º da lei. O Informativo afirma que essas situações não foram evidenciadas no caso."
+  ],
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Segunda Turma"
+   ],
+   [
+    "Julgamento",
+    "17 de novembro de 2026, por unanimidade (DJEN de 24/11/2026)"
+   ],
+   [
+    "Relator",
+    "Ministro Marco Aurélio Bellizze"
+   ],
+   [
+    "Processo",
+    "REsp 2.295.147-MG"
+   ],
+   [
+    "Divulgação pelo tribunal",
+    "1º de dezembro de 2026 (Informativo n. 912)"
+   ]
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**O conflito de fundo.** De um lado, o interesse do credor, aqui na esfera fiscal, em alcançar bens do devedor; de outro, a proteção da moradia da família. A decisão reforça o segundo lado ao dizer que a lei não pede prova de uso anterior à penhora.",
+   "**Finalidade, não formalidade.** O STJ olhou para o que a lei quer proteger, e não para um roteiro de provas criado pela instância de origem. Isso é coerente com precedentes citados no próprio Informativo, que admitem proteção até para terreno não edificado quando a finalidade de moradia é demonstrada caso a caso.",
+   "**Os limites continuam.** A decisão não transforma qualquer imóvel em bem de família. Ficam de fora a fraude, a má-fé e o abuso de direito, as exceções legais da Lei 8.009/1990 e a regra de que, havendo mais de um imóvel de moradia, a proteção recai sobre o de menor valor.",
+   "**Alcance da decisão.** Trata-se de julgamento de uma turma, em um caso de execução fiscal. Cada situação concreta depende dos fatos e das provas, e o resultado em outro processo pode ser diferente."
+  ],
+  "sintese": "Em uma frase: **para o STJ, a proteção do bem de família legal não depende de a pessoa já morar ou alugar o imóvel quando ele é penhorado, salvo má-fé, fraude ou abuso.**",
+  "fontes": [
+   {
+    "rotulo": "STJ · Informativo de Jurisprudência n. 912 ↗",
+    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=023116"
+   }
+  ]
+ },
+ {
+  "slug": "stj-quarta-turma-lucros-cessantes-atraso-entrega-imovel-deposito-judicial-aresp-2838845",
+  "titulo": "STJ: lucros cessantes por atraso na entrega do imóvel contam do depósito judicial do preço, decide a Quarta Turma.",
+  "subtitulo": "Se a entrega dependia só da quitação e o comprador a fez por depósito judicial, a construtora está em mora desde essa data.",
+  "descricao": "A Quarta Turma do STJ fixou o depósito judicial das parcelas devidas como termo inicial dos lucros cessantes por atraso na entrega de imóvel.",
+  "orgao": "STJ",
+  "area": "Imóvel na planta",
+  "data_publicacao": "2026-12-01",
+  "data_julgamento": "2026-11-10",
+  "imagem": "ilustracao-calendario.svg",
+  "imagem_alt": "Ilustração de um calendário com datas marcadas",
+  "resumo": [
+   "A ==Quarta Turma do STJ== decidiu, por unanimidade, o ==termo inicial dos lucros cessantes== por atraso na entrega de imóvel.",
+   "Quando o contrato condiciona a entrega ao pagamento integral, o prazo conta do ==depósito judicial do preço devido==.",
+   "A instância de origem havia fixado o termo no trânsito em julgado da ação revisional dos compradores.",
+   "Como o aditivo contratual foi declarado nulo, ele não pode justificar adiar a mora da construtora.",
+   "O julgamento consta do Informativo de Jurisprudência n. 912."
+  ],
+  "aconteceu": [
+   "Compradores de um imóvel discutiram na Justiça o contrato e depositaram judicialmente as prestações que entendiam devidas, em **ação cautelar julgada procedente** junto com uma **ação revisional**. O contrato previa que a **entrega do imóvel** dependia do **pagamento integral do preço**.",
+   "O tribunal de origem fixou o início dos **lucros cessantes** (o que o comprador deixou de ganhar, por exemplo com aluguel, enquanto não pôde usar o imóvel) na data do trânsito em julgado da ação revisional. O caso chegou ao STJ por meio de agravo em recurso especial."
+  ],
+  "decisao": [
+   "A Quarta Turma, sob relatoria do desembargador convocado **Luís Carlos Gambogi**, reformou esse ponto. O acórdão lembra que a jurisprudência do STJ reconhece a indenização por lucros cessantes durante a mora do promitente vendedor, com **prejuízo presumido** do comprador.",
+   "Segundo o colegiado, a construtora entra em mora quando o comprador cumpre sua parte e não é imitido na posse. Como a entrega dependia só da quitação, e ela ocorreu pelo depósito judicial, ==o termo inicial dos lucros cessantes é a data desse depósito==.",
+   "A Turma acrescentou que o **aditivo contratual** foi considerado nulo e que a nulidade tem efeitos retroativos, restituindo as partes ao estado anterior. Assim, o aditivo nunca produziu efeitos e não pode servir de justificativa para postergar a constituição da construtora em mora."
+  ],
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Quarta Turma"
+   ],
+   [
+    "Julgamento",
+    "10 de novembro de 2026, por unanimidade"
+   ],
+   [
+    "Relator",
+    "Desembargador convocado Luís Carlos Gambogi (TJMG)"
+   ],
+   [
+    "Processo",
+    "AREsp 2.838.845-MG"
+   ],
+   [
+    "Divulgação pelo tribunal",
+    "1º de dezembro de 2026 (Informativo n. 912)"
+   ]
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**A data de início importa.** Em atrasos de entrega, o valor da indenização depende de quando a contagem começa. A decisão antecipa esse marco, do fim do processo revisional para o dia em que o preço foi efetivamente depositado.",
+   "**Quem cumpriu sua parte.** O raciocínio do STJ é simples: se o comprador fez o que o contrato exigia, a demora na entrega passa a ser da construtora, e a discussão judicial paralela sobre o contrato não adia essa mora.",
+   "**O peso da nulidade.** Como o aditivo foi declarado nulo, a Turma tratou a cláusula como se nunca tivesse produzido efeitos. Sem ele, não havia fundamento contratual para a demora.",
+   "**Limites.** A tese vale para a hipótese descrita: entrega condicionada ao pagamento integral, quitação por depósito judicial em cautelar procedente e aditivo nulo. Outros contratos dependem do que foi pactuado e provado."
+  ],
+  "sintese": "Em uma frase: **para o STJ, quando a entrega do imóvel só dependia da quitação, os lucros cessantes por atraso contam do dia do depósito judicial do preço.**",
+  "fontes": [
+   {
+    "rotulo": "STJ · Informativo de Jurisprudência n. 912 ↗",
+    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=022816"
+   }
+  ]
+ },
+ {
+  "slug": "stj-quarta-turma-taxa-fruicao-lote-nao-edificado-lei-13786-aresp-2653658",
+  "titulo": "STJ: taxa de fruição pode ser deduzida na desistência de lote sem construção, com teto de 0,75%, decide a Quarta Turma.",
+  "subtitulo": "Julgado por maioria, o caso envolve contrato regido pela Lei 13.786/2018 e dispensa prova de exploração econômica do lote.",
+  "descricao": "A Quarta Turma do STJ admitiu a dedução da taxa de fruição na restituição ao comprador desistente de lote urbano não edificado, observado o teto legal.",
+  "orgao": "STJ",
+  "area": "Compra e venda e loteamento",
+  "data_publicacao": "2026-11-24",
+  "data_julgamento": "2026-11-17",
+  "imagem": "ilustracao-terra.svg",
+  "imagem_alt": "Ilustração de um terreno demarcado",
+  "resumo": [
+   "A ==Quarta Turma do STJ== admitiu, ==por maioria==, a dedução da taxa de fruição na desistência de lote urbano ==não edificado==.",
+   "O contrato precisa ser regido pela ==Lei 13.786/2018== e respeitar os requisitos legais e contratuais.",
+   "O teto é de 0,75% do valor atualizado do contrato, sem exigir prova de exploração econômica.",
+   "O período vai da transmissão da posse até a restituição do lote ao loteador.",
+   "O tema também está em análise na Segunda Seção, em outro processo, com julgamento suspenso por vista."
+  ],
+  "aconteceu": [
+   "Um adquirente desistiu da compra de um **lote urbano** e pediu a devolução dos valores pagos. O tribunal estadual concluiu que a **taxa de fruição** era indevida, porque o lote não tinha construção e não havia demonstração de proveito econômico.",
+   "O caso chegou ao STJ por agravo em recurso especial e foi julgado pela Quarta Turma. A dúvida era se, em contrato firmado sob a **Lei 13.786/2018** (a lei do distrato), a taxa de fruição prevista no contrato pode ser descontada do que será devolvido ao comprador desistente de lote sem edificação."
+  ],
+  "lei": [
+   "A Lei 13.786/2018 introduziu o **art. 32-A na Lei 6.766/1979** (Lei do Parcelamento do Solo), que lista as deduções admitidas na resolução do contrato por fato imputado ao adquirente, entre elas os valores correspondentes à **fruição do imóvel**. O **art. 26-A** exige quadro-resumo com destaque das penalidades e anuência prévia e específica do adquirente. O **art. 53 do CDC** veda a perda total das prestações pagas."
+  ],
+  "decisao": [
+   "A Turma, sob relatoria do ministro **João Otávio de Noronha**, concluiu que o art. 32-A fixa o período da taxa entre a **transmissão da posse e a restituição do imóvel** ao loteador, sem distinguir lotes edificados de não edificados. O critério legal, segundo o acórdão, é a **disponibilidade do lote** ao adquirente.",
+   "Para o colegiado, o termo \"eventual\" na lei não condiciona a dedução à prova de exploração econômica: refere-se à fruição que a posse torna possível. A dedução vai até o ==limite de 0,75% sobre o valor atualizado do contrato==, e depende de os requisitos legais e contratuais terem sido respeitados.",
+   "A Turma considerou essa leitura compatível com o Código de Defesa do Consumidor, porque a lei especial exige quadro-resumo e anuência específica, e, observados esses requisitos e o teto, não há desvantagem exagerada nem perda total das prestações. O julgamento foi por maioria; o Informativo não detalha os votos divergentes."
+  ],
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Quarta Turma"
+   ],
+   [
+    "Julgamento",
+    "17 de novembro de 2026, por maioria"
+   ],
+   [
+    "Relator",
+    "Ministro João Otávio de Noronha"
+   ],
+   [
+    "Processo",
+    "AREsp 2.653.658-MS"
+   ],
+   [
+    "Divulgação pelo tribunal",
+    "24 de novembro de 2026 (Informativo n. 911)"
+   ]
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**Uma conta que muda o valor devolvido.** Quem desiste de um lote costuma receber de volta só parte do que pagou. A taxa de fruição é uma das deduções possíveis, e a decisão diz que ela não cai só porque o terreno está vazio.",
+   "**Disponibilidade versus uso.** O foco do STJ foi o fato de o lote ter ficado à disposição do comprador, e não o uso efetivo. A tese não depende de o comprador ter construído ou lucrado com o terreno.",
+   "**Requisitos e teto.** A dedução não é automática. Exige contrato sob a Lei 13.786/2018, quadro-resumo com destaque das penalidades, anuência específica do adquirente e respeito ao limite de 0,75%.",
+   "**Tema ainda em movimento.** A decisão é de uma turma e foi por maioria. Em outro processo, a Segunda Seção começou a analisar a mesma matéria, mas o julgamento está suspenso por vista; não há tese uniformizada para todo o tribunal."
+  ],
+  "sintese": "Em uma frase: **a Quarta Turma do STJ admitiu descontar a taxa de fruição, até 0,75% do contrato, mesmo em lote sem construção, desde que cumpridos os requisitos da Lei 13.786/2018.**",
+  "fontes": [
+   {
+    "rotulo": "STJ · Informativo de Jurisprudência n. 911 ↗",
+    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=023128"
+   }
+  ]
+ },
+ {
+  "slug": "tjrj-sexta-camara-direito-privado-locacao-temporada-idosa-multa-suspensa-tema-1443",
+  "titulo": "TJ-RJ suspende multas contra idosa que aluga apartamento por temporada até o STJ julgar o Tema 1.443 (decisão provisória).",
+  "subtitulo": "Em agravo de instrumento, a relatora considerou que proibir a prática exige deliberação do condomínio por quórum qualificado.",
+  "descricao": "A 6ª Câmara de Direito Privado do TJ-RJ determinou a suspensão de multas por locação de curta temporada, enquanto o STJ não define o Tema 1.443.",
+  "orgao": "TJRJ",
+  "area": "Condomínio",
+  "data_publicacao": "2026-12-05",
+  "imagem": "ilustracao-hospedagem.svg",
+  "imagem_alt": "Ilustração de uma mala de viagem ao lado de uma pequena casa",
+  "resumo": [
+   "A ==6ª Câmara de Direito Privado do TJ-RJ== deu provimento a um agravo de instrumento e ==suspendeu multas== aplicadas por locação de curta temporada.",
+   "A decisão é ==provisória==: vale até o julgamento do mérito do recurso, do Tema 1.443 do STJ ou de assembleia do condomínio.",
+   "A relatora afirmou que restringir uma faculdade do direito de propriedade exige ==debate e quórum qualificado==.",
+   "O Tema 1.443 discute se o condomínio ser \"residencial\" basta para vedar a locação de curta temporada.",
+   "A convenção prevê edifício residencial, mas não trata expressamente de hospedagens rotativas."
+  ],
+  "aconteceu": [
+   "O síndico de um condomínio no Rio de Janeiro determinou que uma **idosa** não poderia mais alugar parte do apartamento por curtas temporadas. Segundo a notícia, a convenção não prevê hospedagens rotativas de terceiros nem locações inferiores a 90 dias. A moradora permanece no imóvel durante a locação.",
+   "O juízo da 4ª Vara Cível da Regional da Barra da Tijuca negou o pedido de urgência e fixou multa diária de R$ 300 em caso de descumprimento. A moradora recorreu por **agravo de instrumento**, alegando que os aluguéis correspondem a 75% de sua renda e que a proibição deveria ser votada em assembleia ou aguardar o **Tema 1.443** do STJ."
+  ],
+  "lei": [
+   "O texto da decisão, conforme a notícia, cita o **art. 1.228 do Código Civil** (uso e fruição da propriedade) e o **art. 48 da Lei 8.245/1991** (Lei do Inquilinato), que trata da locação por temporada."
+  ],
+  "decisao_titulo": "O que o tribunal decidiu (decisão provisória)",
+  "decisao": [
+   "A relatora, desembargadora **Valéria Dacheux Nascimento**, deu provimento ao agravo. Ela anotou que a convenção define o prédio como residencial e veda uso comercial, mas que o STJ está discutindo, no **Tema 1.443**, se essa definição basta para proibir a locação de curta temporada por plataformas, mesmo sem vedação expressa. Por isso, afirmou ser necessária cautela.",
+   "No voto, escreveu que a retirada de uma faculdade ligada ao direito de propriedade ==exige debate e aprovação do corpo condominial por quórum qualificado==, e que, sem proibição expressa votada pela coletividade, prevalece provisoriamente a liberdade de contratar. Destacou ainda o caráter alimentar dos aluguéis para a idosa.",
+   "A decisão determinou a suspensão das multas até o julgamento definitivo do mérito do recurso, do Tema 1.443 ou até assembleia geral dos condôminos. A data da decisão não foi informada pela fonte."
+  ],
+  "dados": [
+   [
+    "Tribunal",
+    "Tribunal de Justiça do Rio de Janeiro · 6ª Câmara de Direito Privado"
+   ],
+   [
+    "Relatora",
+    "Desembargadora Valéria Dacheux Nascimento"
+   ],
+   [
+    "Processo",
+    "3024452-13.2026.8.19.0000 (agravo de instrumento)"
+   ],
+   [
+    "Data da decisão",
+    "Não informada pela fonte"
+   ],
+   [
+    "Divulgação pela fonte",
+    "5 de dezembro de 2026 (ConJur)"
+   ]
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**É uma decisão provisória.** O tribunal não julgou a questão de fundo. Ele suspendeu as multas e deixou o tema para quando o STJ definir o Tema 1.443 ou o condomínio votar a matéria.",
+   "**O conflito de fundo.** De um lado, o direito do proprietário de usar e locar seu imóvel; de outro, a destinação residencial e o sossego do prédio. A relatora deu peso à necessidade de decisão coletiva com quórum qualificado antes de restringir o uso.",
+   "**O STJ ainda não fixou a tese.** O Tema 1.443 está pendente. Em outro caso noticiado neste site, a Segunda Seção entendeu que autorizar esse uso exige dois terços dos condôminos, mas sem efeito vinculante. Até a tese ser fixada, tribunais estaduais podem decidir de forma diferente.",
+   "**Limites.** A decisão trata de um caso específico, com convenção sem proibição expressa e com a moradora residindo no imóvel durante a locação. Convenções e fatos diferentes podem levar a resultados diferentes."
+  ],
+  "sintese": "Em uma frase: **o TJ-RJ suspendeu, de forma provisória, multas por aluguel de temporada em condomínio residencial até que o STJ defina o Tema 1.443 ou os condôminos votem o assunto.**",
+  "fontes": [
+   {
+    "rotulo": "ConJur ↗",
+    "url": "https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/"
+   }
+  ]
  }
 ]
