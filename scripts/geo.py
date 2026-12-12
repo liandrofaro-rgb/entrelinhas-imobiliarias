@@ -110,7 +110,13 @@ def llms():
         f'- [Área de atuação]({ORIGIN}/atuacao.html): imóveis, regularização, inventário, divórcio e planejamento patrimonial',
         f'- [Usucapião: quando cabe e como pedir]({ORIGIN}/artigo-usucapiao-quando-cabe.html): guia prático',
         f'- [Casa da COHAB em Belém e Ananindeua]({ORIGIN}/artigo-cohab-belem-ananindeua-regularizacao.html): guia de regularização',
-        f'- [Regularização de imóvel]({ORIGIN}/regularizacao-imovel.html)', '',
+        f'- [Regularização de imóvel]({ORIGIN}/regularizacao-imovel.html)', '']
+    arq_areas = ROOT / 'content' / 'areas.json'
+    if arq_areas.is_file():
+        linhas += ['## Áreas de atuação', '']
+        linhas += [f'- [{texto(x["titulo_seo"])}]({ORIGIN}/{x["slug"]}.html): {texto(x["descricao"])}' for x in json.loads(arq_areas.read_text(encoding='utf-8'))]
+        linhas += ['']
+    linhas += [
         '## Artigos e análises', '']
     linhas += [f'- [{texto(a["titulo"])}]({ORIGIN}/artigo-{a["slug"]}.html) ({a["data_publicacao"]}, {a["area"]}): {texto(a["descricao"])}' for a in artigos]
     linhas += ['', '## Notícias recentes', '']
