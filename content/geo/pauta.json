@@ -1,3 +1,68 @@
 {
- "itens": []
+ "itens": [
+  {
+   "pergunta": "Casa da COHAB pode ser vendida?",
+   "area": "COHAB",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  },
+  {
+   "pergunta": "Casa da COHAB tem escritura? Termo de quitação não é escritura",
+   "area": "COHAB",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  },
+  {
+   "pergunta": "COHAB: quitação por morte do mutuário e como fica a casa",
+   "area": "COHAB",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  },
+  {
+   "pergunta": "Terreno de marinha pode ser vendido? Laudêmio, CAT e quem paga",
+   "area": "Terrenos de marinha",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  },
+  {
+   "pergunta": "Regularização fundiária é o mesmo que escritura?",
+   "area": "REURB",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  },
+  {
+   "pergunta": "Imóvel sem escritura pode fazer inventário?",
+   "area": "Inventário",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  },
+  {
+   "pergunta": "Usucapião em cartório: quanto tempo demora e quanto custa",
+   "area": "Usucapião",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  },
+  {
+   "pergunta": "Contrato de gaveta de imóvel financiado pela Caixa: riscos e saída",
+   "area": "Contrato de gaveta",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-11"
+  }
+ ]
 }
