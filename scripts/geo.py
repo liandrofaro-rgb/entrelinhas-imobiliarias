@@ -24,11 +24,12 @@ ESCRITORIO = {
 ESCRITORIO['address'].pop('postalCode')
 AUTOR = {
     '@type': 'Person', '@id': ORIGIN + '/sobre.html#liandro', 'name': 'Liandro Moreira da Cunha Faro',
-    'alternateName': ['Liandro Faro', 'Dr. Liandro Faro', 'Prof. Dr. Liandro Faro'], 'jobTitle': 'Advogado e professor',
+    'alternateName': ['Liandro Faro', 'Dr. Liandro Faro', 'Prof. Dr. Liandro Faro'], 'jobTitle': 'Advogado imobiliário',
     'identifier': 'OAB/PA 14.611-A', 'url': ORIGIN + '/sobre.html', 'image': ORIGIN + '/liandro-sentado.jpg',
-    'description': 'Advogado em Belém (OAB/PA 14.611-A), mestre e doutor em Direito pela UFPA e professor universitário. '
+    'description': 'Advogado em Belém (OAB/PA 14.611-A) há quase 20 anos, sócio da FARO Advocacia & Consultoria. '
                    'Atua em direito imobiliário e patrimonial, regularização fundiária (terrenos de marinha, ITERPA, CODEM, COHAB, REURB), '
-                   'usucapião, inventário, divórcio e partilha.',
+                   'usucapião, inventário, divórcio e partilha. Ex-presidente da Comissão de Direito Agrário da OAB/PA. '
+                   'Mestre e doutor em Direito pela UFPA e professor universitário.',
     'sameAs': ['https://www.instagram.com/liandrofaro/', 'https://www.facebook.com/liandrofaro/', 'https://br.linkedin.com/in/liandro-faro-32b138292', 'https://www.escavador.com/sobre/8574977/liandro-moreira-da-cunha-faro', 'http://lattes.cnpq.br/4901845729722660', 'https://busca-cv-lattes.cnpq.br/curriculo/4901845729722660'],
     'subjectOf': {'@type': 'WebPage', 'name': 'Defesa de tese do discente Liandro Moreira da Cunha Faro (PPGD/UFPA)', 'url': 'https://www.ppgd.propesp.ufpa.br/index.php/br/programa/noticias/todas/467-defesa-de-tese-do-discente-liandro-moreira-da-cunha-faro'},
     'worksFor': {'@id': ORIGIN + '/#faro'},
@@ -127,12 +128,13 @@ def llms():
         'Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a data. Não há promessa de resultado nem orientação para caso concreto.', '',
         '## Sobre o autor', '',
         '- Nome: Liandro Moreira da Cunha Faro (Liandro Faro). Advogado, OAB/PA 14.611-A, sócio da FARO Advocacia & Consultoria, em Belém (PA).',
+        '- OAB/PA: foi presidente da Comissão de Direito Agrário da OAB/PA.',
         '- Formação: mestre e doutor em Direito pela Universidade Federal do Pará (UFPA). Professor universitário há 19 anos, de graduação e pós-graduação.',
         '- Ensino e pesquisa: coordena a CIPÓS (Clínica Integrada de Propriedade Intelectual, Tradicionalidade, Territorialidade e Sociobioeconomia) no CESUPA; dirige o Corrente Jurídica OAB, preparatório para o Exame de Ordem; pesquisa direito agrário, territórios de comunidades tradicionais e sociobioeconomia amazônica.',
         '- Atuação: advocacia imobiliária e patrimonial: família e sucessões, usucapião e adjudicação compulsória, contratos e incorporação imobiliária, regularização imobiliária e fundiária (SPU/terrenos de marinha, ITERPA, CODEM, COHAB, REURB), locações e condomínios, conflitos possessórios.',
         '',
         '## Páginas principais', '',
-        f'- [Quem sou]({ORIGIN}/sobre.html): formação, atuação e contato',
+        f'- [Quem sou]({ORIGIN}/sobre.html): atuação, trajetória e formação',
         f'- [Área de atuação]({ORIGIN}/atuacao.html): imóveis, regularização, inventário, divórcio e planejamento patrimonial',
         f'- [Usucapião: quando cabe e como pedir]({ORIGIN}/artigo-usucapiao-quando-cabe.html): guia prático',
         f'- [Casa da COHAB em Belém e Ananindeua]({ORIGIN}/artigo-cohab-belem-ananindeua-regularizacao.html): guia de regularização',
