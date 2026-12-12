@@ -472,7 +472,7 @@ def main():
             (DIST / f'capa-{g["slug"]}-hero.svg').write_text(capa(g, hero=True), encoding='utf-8')
     for a in items:
         arq = f'artigo-{a["slug"]}.html'
-        pag = (modelo.replace('{{MAIN}}', pagina_main(a, noticias)).replace('{{TITULO}}', html.escape(a['titulo']))
+        pag = (modelo.replace('<title>{{TITULO}}', '<title>' + html.escape(geo.titulo_busca(a))).replace('{{MAIN}}', pagina_main(a, noticias)).replace('{{TITULO}}', html.escape(a['titulo']))
                .replace('{{DESCRICAO}}', html.escape(a['descricao'])).replace('{{ARQUIVO}}', arq)
                .replace('{{IMAGEM}}', f'capa-{a["slug"]}.svg')
                .replace('{{IMAGEM_OG}}', f'og-capa-{a["slug"]}.png').replace('{{DESCRICAO_OG}}', html.escape(a['subtitulo'])))
@@ -534,8 +534,12 @@ def main():
                  f'<strong>{html.escape(x["titulo"])}</strong></a></li>\n')
     trocar(DIST / 'newsletter.html', '<!-- NLART:START -->', '<!-- NLART:END -->', f'<ul class="nl-feed">\n{feed}</ul>\n')
     mapa = DIST / 'sitemap.xml'
-    t = re.sub(r'[ \t]*<url><loc>' + re.escape(ORIGIN) + r'/artigo-[^<]*</loc></url>\n', '', mapa.read_text(encoding='utf-8'))
-    t = t.replace('</urlset>', ''.join(f'  <url><loc>{ORIGIN}/{x}</loc></url>\n' for x in sorted(gerados)) + '</urlset>')
+    t = re.sub(r'[ \t]*<url><loc>' + re.escape(ORIGIN) + r'/artigo-[^<]*</loc>(?:<lastmod>[^<]*</lastmod>)?</url>\n', '', mapa.read_text(encoding='utf-8'))
+    datas = {f'artigo-{x["slug"]}.html': x.get('data_atualizacao', x['data_publicacao']) for x in items}
+    datas.update({x['arq']: x['data'] for x in FIXOS})
+    t = t.replace('</urlset>', ''.join(f'  <url><loc>{ORIGIN}/{x}</loc>' + (f'<lastmod>{datas[x]}</lastmod>' if x in datas else '') + '</url>\n' for x in sorted(gerados)) + '</urlset>')
+    longos = [x['slug'] for x in items if len(geo.titulo_busca(x)) > 55]
+    if longos: print('Aviso: crie "titulo_seo" (até 50 caracteres) para: ' + ', '.join(longos))
     mapa.write_text(t, encoding='utf-8')
     geo.llms()
     print(f'{len(items)} artigos; {len(gerados)} páginas geradas.')

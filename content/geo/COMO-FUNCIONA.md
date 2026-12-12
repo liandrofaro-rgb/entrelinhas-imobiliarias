@@ -20,3 +20,6 @@ Versão própria do que ferramentas como o ClickHunt fazem, rodando dentro deste
 ## O que ficou de fora de propósito
 - Rede de backlinks automáticos entre blogs: o Google trata como esquema de links e pode punir o site.
 - Publicação de artigo sem revisão: artigos são assinados pelo Liandro e seguem as regras de publicidade da OAB.
+
+## Título para o Google (`titulo_seo`)
+Todo artigo e toda notícia levam, além do `titulo`, um `titulo_seo` de até 50 caracteres: é o que aparece na aba e no resultado do Google (seguido de "| Liandro Faro"). O `titulo` longo continua no topo da página e no compartilhamento. Sem `titulo_seo`, o build usa o trecho antes dos dois-pontos, se couber, e avisa quais itens precisam de um.

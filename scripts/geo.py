@@ -16,12 +16,24 @@ ORIGIN = 'https://liandrofaro.adv.br'
 INDEXNOW_KEY = 'e19222f55e4d9ac98d2175c8c22e7633'
 
 ESCRITORIO = {
-    '@type': 'LegalService', '@id': ORIGIN + '/#faro', 'name': 'FARO Advocacia',
+    '@type': ['LegalService', 'Attorney'], '@id': ORIGIN + '/#faro', 'name': 'FARO Advocacia', 'alternateName': 'Liandro Faro Advogado',
+    'url': ORIGIN + '/', 'image': ORIGIN + '/og-liandro-faro.jpg', 'logo': ORIGIN + '/liandro-faro.png',
+    'description': 'Advocacia imobiliária e patrimonial em Belém e no Pará: regularização de imóveis urbanos e rurais, usucapião, '
+                   'inventário, divórcio e partilha, contratos imobiliários, condomínio, locação e planejamento patrimonial.',
+    'telephone': '+55-91-98452-9721', 'email': 'liandro@faroadvocacia.adv.br',
     'address': {'@type': 'PostalAddress', 'streetAddress': 'Rua Antônio Barreto, 130, Edifício Village Office, sala 907',
-                'addressLocality': 'Belém', 'addressRegion': 'PA', 'addressCountry': 'BR', 'postalCode': ''},
-    'areaServed': ['Belém', 'Ananindeua', 'Marituba', 'Benevides', 'Castanhal', 'Pará', 'Brasil'],
-    'telephone': '+55 91 98452-9721', 'url': ORIGIN + '/'}
-ESCRITORIO['address'].pop('postalCode')
+                'addressLocality': 'Belém', 'addressRegion': 'PA', 'addressCountry': 'BR'},
+    'areaServed': [{'@type': 'City', 'name': 'Belém'}, {'@type': 'City', 'name': 'Ananindeua'},
+                   {'@type': 'AdministrativeArea', 'name': 'Região Metropolitana de Belém'}, {'@type': 'State', 'name': 'Pará'}],
+    'founder': {'@id': ORIGIN + '/sobre.html#liandro'}, 'employee': {'@id': ORIGIN + '/sobre.html#liandro'},
+    'sameAs': ['https://www.instagram.com/liandrofaro/'],
+    'contactPoint': {'@type': 'ContactPoint', 'contactType': 'atendimento', 'telephone': '+55-91-98452-9721',
+                     'url': 'https://wa.me/5591984529721', 'availableLanguage': 'pt-BR', 'areaServed': 'BR'}}
+_areas = ROOT / 'content' / 'areas.json'
+if _areas.is_file():
+    ESCRITORIO['hasOfferCatalog'] = {'@type': 'OfferCatalog', 'name': 'Áreas de atuação', 'itemListElement': [
+        {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': x['titulo_seo'], 'url': f"{ORIGIN}/{x['slug']}.html"}}
+        for x in json.loads(_areas.read_text(encoding='utf-8'))]}
 AUTOR = {
     '@type': 'Person', '@id': ORIGIN + '/sobre.html#liandro', 'name': 'Liandro Moreira da Cunha Faro',
     'alternateName': ['Liandro Faro', 'Dr. Liandro Faro', 'Prof. Dr. Liandro Faro'], 'jobTitle': 'Advogado imobiliário',
@@ -47,6 +59,15 @@ AUTOR = {
 }
 SITE = {'@type': 'WebSite', '@id': ORIGIN + '/#site', 'name': 'Liandro Faro', 'url': ORIGIN + '/', 'inLanguage': 'pt-BR',
         'publisher': {'@id': AUTOR['@id']}}
+
+
+def titulo_busca(x):
+    """Título curto da aba e do Google (<title>). Usa 'titulo_seo' (até 50 caracteres); sem ele,
+    o trecho antes dos dois-pontos, se couber; senão o título inteiro (e o build avisa)."""
+    if x.get('titulo_seo'): return x['titulo_seo']
+    t = x['titulo'].rstrip('.')
+    antes = t.split(':')[0]
+    return antes if ':' in t and 20 <= len(antes) <= 50 else t
 
 
 def texto(t):
@@ -126,6 +147,12 @@ def llms():
         'com atuação em Belém e no Pará. Publica artigos autorais e um radar de notícias sobre direito imobiliário, '
         'usucapião, regularização de imóveis, inventário e herança, divórcio e partilha, condomínio, locação e planejamento patrimonial.', '',
         'Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a data. Não há promessa de resultado nem orientação para caso concreto.', '',
+        '## Contato e atendimento', '',
+        '- Advogado: Liandro Faro, OAB/PA 14.611-A',
+        '- Atendimento em Belém, Ananindeua, região metropolitana e online para todo o Pará',
+        '- WhatsApp: (91) 98452-9721 (https://wa.me/5591984529721)',
+        '- E-mail: liandro@faroadvocacia.adv.br',
+        '- Instagram: https://www.instagram.com/liandrofaro/', '',
         '## Sobre o autor', '',
         '- Nome: Liandro Moreira da Cunha Faro (Liandro Faro). Advogado, OAB/PA 14.611-A, sócio da FARO Advocacia, em Belém (PA).',
         '- OAB/PA: presidiu a Comissão de Direito Agrário da OAB/PA na gestão 2022-2024.',

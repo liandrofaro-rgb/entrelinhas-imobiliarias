@@ -2,6 +2,7 @@
  {
   "slug": "usucapiao-tempo-nao-faz-dono",
   "titulo": "O tempo não faz ninguém dono: o que decisões recentes do STJ mostram sobre a usucapião.",
+  "titulo_seo": "Usucapião: o tempo não faz ninguém dono (STJ)",
   "subtitulo": "Quatro julgamentos de 2026 indicam que a usucapião deixou de premiar quem mora há anos e passou a exigir prova de como o imóvel é ocupado.",
   "descricao": "Análise de quatro decisões de 2026 do STJ que mostram a usucapião como prova de comportamento de dono, e não como prêmio pelo tempo de moradia.",
   "area": "Usucapião",
@@ -90,6 +91,7 @@
  {
   "slug": "airbnb-condominio-destinacao-nao-plataforma",
   "titulo": "Airbnb em condomínio: o debate é sobre destinação, não sobre plataforma.",
+  "titulo_seo": "Airbnb em condomínio: o que decide a destinação",
   "subtitulo": "O STJ já decidiu que estadias de curta temporada em prédio residencial dependem de aprovação de dois terços dos condôminos, e agora vai fixar uma tese obrigatória para todo o país.",
   "descricao": "Análise das decisões do STJ sobre locação por curta temporada em condomínios residenciais: o precedente de maio e o Tema 1.443, ainda em julgamento.",
   "area": "Condomínio",
@@ -164,6 +166,7 @@
  {
   "slug": "distrato-regime-define-retencao",
   "titulo": "Distrato imobiliário: o regime do empreendimento pode elevar a retenção de 25% para até 50%.",
+  "titulo_seo": "Distrato de imóvel: retenção de 25% a 50%",
   "titulo_capa": "Distrato: o regime define a retenção.",
   "subtitulo": "A Quarta Turma do STJ validou a retenção de até 50% em empreendimento com patrimônio de afetação. Estar na lei, porém, não responde se o percentual é proporcional.",
   "descricao": "Análise crítica da retenção de até 50% no distrato de imóvel na planta: a decisão da Quarta Turma do STJ, o Tema 1.466 e a pergunta sobre abusividade.",
@@ -250,6 +253,7 @@
  {
   "slug": "caso-heranca-quem-cuidou-da-casa",
   "titulo": "Cuidar dos pais não faz da casa herança de um só: o caso de Helena.",
+  "titulo_seo": "Cuidou dos pais: a casa vira herança de um só?",
   "titulo_capa": "Cuidar não faz herdeiro dono.",
   "subtitulo": "Uma filha ficou na casa dos pais, cuidou deles até o fim e acha que o imóvel é dela. O que o STJ e o CNJ dizem sobre os caminhos possíveis.",
   "descricao": "Caso hipotético sobre herança: a filha que cuidou dos pais e ficou na casa, e o que decisões recentes do STJ e do CNJ dizem sobre usucapião, acordo e inventário.",
@@ -331,6 +335,7 @@
  {
   "slug": "inventario-cartorio-itcmd-imposto-nao-sumiu",
   "titulo": "Inventário em cartório sem pagar o ITCMD antes: o imposto saiu da frente da escritura, mas não saiu da conta.",
+  "titulo_seo": "Inventário em cartório sem ITCMD prévio",
   "titulo_capa": "O imposto saiu da frente, não da conta.",
   "subtitulo": "A decisão do CNJ tira um obstáculo do inventário feito em cartório, mas o ITCMD continua devido e a família precisa se planejar para pagá-lo.",
   "descricao": "Análise da decisão do CNJ que dispensa o pagamento prévio do ITCMD na escritura de inventário e do que continua valendo para quem herda: imposto, dívidas, acordo entre herdeiros e limites do cartório.",
@@ -413,6 +418,7 @@
  {
   "slug": "cartorio-violencia-patrimonial-mulher-provimento-222",
   "titulo": "Violência patrimonial chega ao cartório: o Provimento 222/2026 do CNJ manda o tabelião olhar para a mulher, e não só para o papel.",
+  "titulo_seo": "Violência patrimonial: Provimento 222 do CNJ",
   "titulo_capa": "O cartório passa a olhar para a mulher.",
   "subtitulo": "A norma transforma o dever de cautela em obrigação diante de escrituras e procurações, num país em que a violência contra a mulher segue alta e a violência patrimonial aparece pouco nas estatísticas.",
   "descricao": "Análise do Provimento CNJ 222/2026, que obriga cartórios a prevenir a violência patrimonial contra a mulher, com dados recentes do Anuário de Segurança Pública, do Ligue 180, do Sinesp e do DataSenado.",
@@ -503,6 +509,7 @@
  {
   "slug": "terreno-de-marinha-belem-regua-1831",
   "titulo": "Terreno de marinha em Belém: a régua é a maré de 1831, e a defesa do proprietário começa na notificação.",
+  "titulo_seo": "Terreno de marinha em Belém: a linha de 1831",
   "titulo_capa": "Terreno de marinha: a régua é a maré de 1831.",
   "subtitulo": "A União ganhou até 2028 para concluir a demarcação, o litoral do Pará já tem linha traçada e a Região Metropolitana de Belém está no cronograma. Entender a regra antes de a notificação chegar faz diferença.",
   "descricao": "Explicação sobre terrenos de marinha em Belém e no Pará: o que são, como a SPU demarca, o andamento oficial no estado, o prazo de 60 dias para impugnar, os encargos (taxa de ocupação, foro e laudêmio) e o que já decidiram STF e STJ.",
@@ -636,6 +643,7 @@
  {
   "slug": "herdeiro-usucapiao-imovel-da-familia-posse-exclusiva",
   "titulo": "Herdeiro pode usucapir o imóvel da família: o que decide é a posse exclusiva, e não o parentesco.",
+  "titulo_seo": "Herdeiro pode usucapir imóvel da família?",
   "titulo_capa": "Herdeiro pode usucapir o imóvel da família.",
   "subtitulo": "A herança não bloqueia a usucapião. O que a bloqueia é a posse que nasceu da permissão da família e nunca mudou de natureza.",
   "descricao": "Explicação sobre a usucapião de imóvel herdado: quando o herdeiro que ocupa sozinho a casa da família pode adquirir a propriedade, qual o prazo, o que a lei exige e o que os tribunais têm examinado.",
@@ -710,6 +718,7 @@
  {
   "slug": "usucapiao-cartorio-ou-justica-quem-pode-discordar",
   "titulo": "Usucapião no cartório ou na Justiça: a escolha depende menos do prazo e mais de quem pode discordar.",
+  "titulo_seo": "Usucapião: no cartório ou na Justiça?",
   "titulo_capa": "Cartório ou Justiça: quem pode discordar",
   "subtitulo": "Os dois caminhos terminam no mesmo registro, mas custam de formas diferentes, exigem provas diferentes e reagem de modo diferente ao primeiro conflito.",
   "descricao": "Comparação entre a usucapião extrajudicial (no cartório) e a judicial: requisitos, provas, custos, gratuidade da justiça e o que acontece quando alguém discorda do pedido.",
@@ -793,6 +802,7 @@
  {
   "slug": "contrato-de-gaveta-vale-mas-nao-faz-dono",
   "titulo": "Contrato de gaveta vale entre as partes, mas não faz o comprador dono: o que falta é o registro.",
+  "titulo_seo": "Contrato de gaveta vale, mas não faz dono",
   "titulo_capa": "Contrato de gaveta: vale, mas não faz dono.",
   "subtitulo": "O papel assinado entre comprador e vendedor gera obrigações e proteções, mas o imóvel continua em nome de quem vendeu, com consequências que aparecem anos depois.",
   "descricao": "Explicação sobre o contrato de gaveta, a compra de imóvel por contrato particular sem registro: o que a lei exige, o que o comprador consegue defender, quais riscos persistem e como regularizar.",
@@ -880,6 +890,7 @@
  {
   "slug": "itbi-belem-base-de-calculo-e-capital-da-empresa",
   "titulo": "ITBI em Belém: a base é o valor de mercado, e o imóvel levado ao capital da empresa está fora do imposto.",
+  "titulo_seo": "ITBI em Belém: valor de mercado e holding",
   "titulo_capa": "ITBI em Belém: base de cálculo e a imunidade.",
   "subtitulo": "A alíquota subiu para 3% em agosto de 2026, mas a prefeitura não pode arbitrar o valor do imóvel por conta própria, e o STF concluiu que a imunidade vale para a integralização de capital, inclusive de imobiliárias.",
   "descricao": "Explicação sobre o ITBI: quando incide, como se calcula (Tema 1.113 do STJ), o que se noticiou sobre alíquota e descontos em Belém em 2026 e o que o STF decidiu no Tema 1.348 sobre imóveis levados ao capital de empresas.",
@@ -980,6 +991,7 @@
  {
   "slug": "condominio-furto-portaria-falha-de-quem-vigia",
   "titulo": "Furto no apartamento: o condomínio não garante que nada aconteça, mas responde quando a portaria falha.",
+  "titulo_seo": "Furto no apartamento: o condomínio responde?",
   "titulo_capa": "Furto no prédio: quando a portaria falha.",
   "subtitulo": "O STJ manteve a condenação de um condomínio cujo porteiro liberou a entrada de criminosos sem falar com os moradores, e deixou claro onde está a linha entre azar e descuido.",
   "descricao": "Análise da decisão do STJ que condenou condomínio por furto em apartamento após falha da portaria: quando o condomínio responde, quando não responde, o papel da convenção e o que pesa na prova.",
@@ -1062,6 +1074,7 @@
  {
   "slug": "imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario",
   "titulo": "Imóvel “vendido” aos netos sem pagamento volta para o inventário: o nome da escritura não decide.",
+  "titulo_seo": "Imóvel vendido aos netos volta ao inventário",
   "titulo_capa": "Venda sem pagamento volta ao inventário.",
   "subtitulo": "O STJ tratou como doação a escritura de compra e venda sem prova do preço e mandou o bem para a conta da herança, para que nenhum ramo da família saia na frente.",
   "descricao": "Análise da decisão do STJ sobre colação de imóvel transferido a neto por escritura de compra e venda sem prova de pagamento: doação indireta, herdeiros por representação, dispensa expressa e caminhos de prova.",
@@ -1154,6 +1167,7 @@
  {
   "slug": "print-de-tela-vale-como-prova-no-processo-civil",
   "titulo": "Print de conversa vale como prova no processo civil: a ata notarial dá mais segurança, mas não é obrigatória.",
+  "titulo_seo": "Print de WhatsApp vale como prova? (STJ)",
   "titulo_capa": "Print vale como prova no processo civil.",
   "subtitulo": "O STJ decidiu que a captura de tela sem ata notarial não pode ser descartada de saída. Quem duvida dela precisa impugná-la e dizer por quê.",
   "descricao": "Análise da decisão da Terceira Turma do STJ (Informativo 911) sobre capturas de tela de aplicativo de mensagens como prova no processo civil sem ata notarial: presunção relativa, impugnação específica, perícia e reflexos em negócios imobiliários.",
@@ -1237,6 +1251,7 @@
  {
   "slug": "adpf-1375-casamentos-antes-de-1988-partilhas-antigas",
   "titulo": "Casamentos anteriores a 1988 e partilhas antigas: a ADPF 1.375 leva ao STF o limite da retroatividade da união estável.",
+  "titulo_seo": "ADPF 1.375: casamentos antes de 1988 e partilha",
   "titulo_capa": "Partilhas antigas e a ADPF 1.375.",
   "subtitulo": "O IBDFAM pede que o Supremo impeça a aplicação de regras de 1996 e 2002 a casamentos, separações de fato e heranças consolidados antes da Constituição.",
   "descricao": "Análise da ADPF 1.375, proposta pelo IBDFAM no STF contra a aplicação retroativa das regras de união estável e separação de fato a casamentos anteriores a 1988: o que se pede, o regime do Código de 1916, a Súmula 380 e o efeito sobre inventários e imóveis.",
@@ -1317,6 +1332,7 @@
  {
   "slug": "imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor",
   "titulo": "Imóvel adjudicado e ocupado pelo Estado: quem recebeu o bem em execução pode acabar com o valor, e não com o imóvel.",
+  "titulo_seo": "Imóvel adjudicado ocupado pelo Estado",
   "titulo_capa": "Imóvel adjudicado e ocupado pelo Estado.",
   "subtitulo": "O STJ mandou a Justiça estadual decidir a disputa entre o Estado e um sindicato que recebeu o terreno em execução trabalhista. Se houver desapropriação indireta, o crédito passa para a indenização.",
   "descricao": "Análise da decisão da Segunda Turma do STJ sobre imóvel adjudicado em execução trabalhista e ocupado pelo Estado: competência da Justiça estadual, desapropriação indireta, sub-rogação no preço e cuidados para quem compra em leilão.",
@@ -1394,6 +1410,7 @@
  {
   "slug": "aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs",
   "titulo": "Aluguel na reforma tributária: a maioria dos locadores pessoa física fica de fora, mas as regras já mudam em 2027.",
+  "titulo_seo": "Aluguel na reforma tributária: quem paga em 2027",
   "titulo_capa": "Aluguel na reforma tributária.",
   "subtitulo": "O IBS e a CBS atingem a pessoa física com mais de três imóveis e receita alta de aluguéis. Para os demais, o que muda é a atenção ao contrato e ao repasse.",
   "descricao": "Explicação da tributação da locação de imóveis pelo IBS e pela CBS na Lei Complementar 214/2025: quem é contribuinte, redução de 70%, redutor social de R$ 600, regime de 3,65% para contratos antigos, nota fiscal a partir de 1º.1.2027 e o que pode ser cobrado do inquilino.",
@@ -1482,6 +1499,7 @@
  {
   "slug": "aluguel-acima-da-inflacao-reajuste-segue-o-contrato",
   "titulo": "Aluguel sobe acima da inflação: o reajuste segue o índice do contrato, e o preço de mercado só entra pela revisional.",
+  "titulo_seo": "Aluguel acima da inflação: como fica o reajuste",
   "titulo_capa": "Aluguel acima da inflação.",
   "subtitulo": "Os anúncios de novos aluguéis subiram 9% em 12 meses, mas quem já tem contrato tem o reajuste limitado ao índice combinado. A diferença só aparece na renovação ou na ação revisional.",
   "descricao": "Explicação sobre a alta dos aluguéis em 2026 (FipeZap e IGP-M) e as regras da Lei do Inquilinato: índice livremente pactuado, reajuste anual, ação revisional após três anos e o caso de Belém.",
