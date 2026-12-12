@@ -29,7 +29,7 @@ AUTOR = {
     'description': 'Advogado em Belém (OAB/PA 14.611-A), mestre e doutor em Direito pela UFPA e professor universitário. '
                    'Atua em direito imobiliário e patrimonial, regularização fundiária (terrenos de marinha, ITERPA, CODEM, COHAB, REURB), '
                    'usucapião, inventário, divórcio e partilha.',
-    'sameAs': ['https://www.instagram.com/liandrofaro/'],
+    'sameAs': ['https://www.instagram.com/liandrofaro/', 'https://www.escavador.com/sobre/8574977/liandro-moreira-da-cunha-faro'],
     'worksFor': {'@id': ORIGIN + '/#faro'},
     'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidade Federal do Pará', 'sameAs': 'https://www.ufpa.br/'},
     'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'Centro Universitário do Estado do Pará (CESUPA)', 'sameAs': 'https://www.cesupa.br/'},
