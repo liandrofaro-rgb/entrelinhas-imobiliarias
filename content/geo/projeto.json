@@ -25,7 +25,11 @@
   "Ilhas e várzeas da região (Mosqueiro, Outeiro, Combu): terrenos marginais e da União",
   "Loteamento irregular ou clandestino",
   "Conflitos de posse (reintegração de posse, Vara Agrária)",
-  "Territórios de comunidades tradicionais e quilombolas (titulação)"
+  "Territórios de comunidades tradicionais e quilombolas (titulação)",
+  "Adjudicação compulsória e contrato de gaveta",
+  "Contratos imobiliários (compra e venda, promessa, permuta, cessão)",
+  "Incorporação imobiliária, loteamento e condomínio de lotes",
+  "Conflitos possessórios (reintegração, manutenção, interdito, reivindicatória, imissão na posse)"
  ],
  "foco_local": [
   "Ananindeua",
@@ -125,7 +129,20 @@
   "título PAAR COHAB Iterpa como conseguir",
   "COHAB Pará segunda via do contrato",
   "FCVS quitação do financiamento COHAB",
-  "advogado para regularizar casa da COHAB em Belém"
+  "advogado para regularizar casa da COHAB em Belém",
+  "advogado adjudicação compulsória Belém",
+  "adjudicação compulsória em cartório como funciona",
+  "vendedor morreu e não passou a escritura o que fazer",
+  "advogado para contrato de compra e venda de imóvel em Belém",
+  "quais certidões pedir antes de comprar imóvel",
+  "advogado de incorporação imobiliária em Belém",
+  "registro de incorporação imobiliária memorial",
+  "patrimônio de afetação RET incorporadora",
+  "condomínio de lotes ou loteamento diferença",
+  "advogado reintegração de posse Belém",
+  "invadiram meu terreno o que fazer",
+  "imissão na posse imóvel arrematado ocupado",
+  "ação reivindicatória x reintegração de posse"
  ],
  "concorrentes": [],
  "concorrentes_observacao": "Preenchido pela rotina semanal com os sites de escritórios que aparecem nas perguntas monitoradas. O Liandro pode fixar ou remover nomes aqui.",
