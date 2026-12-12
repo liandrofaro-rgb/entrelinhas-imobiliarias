@@ -407,7 +407,8 @@
    "O imóvel continua no nome dos meus pais, que já faleceram.",
    "Os herdeiros estão de acordo e querem resolver rápido, em cartório.",
    "Há herdeiro menor, testamento ou desacordo entre os irmãos.",
-   "Um herdeiro mora no imóvel e os outros querem vender."
+   "Um herdeiro mora no imóvel e os outros querem vender.",
+   "O inventário já foi feito, mas a partilha nunca foi registrada no cartório."
   ],
   "entenda_titulo": "Cartório ou Justiça: como funciona o inventário",
   "entenda": [
@@ -704,10 +705,10 @@
  },
  {
   "slug": "advogado-planejamento-patrimonial-belem",
-  "area": "Planejamento patrimonial",
-  "titulo_seo": "Advogado de Planejamento Patrimonial e Sucessório em Belém",
+  "area": "Doação de imóveis e planejamento patrimonial",
+  "titulo_seo": "Advogado de Doação de Imóveis e Planejamento Patrimonial em Belém",
   "descricao": "Planejamento patrimonial e sucessório em Belém: doação com usufruto, testamento, holding familiar e regularização prévia dos imóveis. Advogado em Belém.",
-  "kicker": "Planejamento patrimonial em Belém",
+  "kicker": "Doação de imóveis e planejamento patrimonial",
   "h1": "Quer organizar o patrimônio da família e <mark class=\"sb-mark\">evitar um inventário difícil?</mark>",
   "lead": "Planejar a sucessão em vida reduz conflitos, custos e tempo para os herdeiros. Estruturo doações, testamentos e, quando faz sentido, holdings familiares, sempre a partir da regularização dos imóveis.",
   "wa": "Olá! Quero organizar o patrimônio da família e entender as opções de planejamento sucessório.",
@@ -778,6 +779,398 @@
    "holding",
    "testamento",
    "planejamento sucessório"
+  ]
+ },
+ {
+  "slug": "advogado-adjudicacao-compulsoria-belem",
+  "area": "Adjudicação compulsória",
+  "titulo_seo": "Advogado de Adjudicação Compulsória em Belém",
+  "descricao": "Adjudicação compulsória em Belém: como conseguir a escritura quando o vendedor não assina, em cartório ou na Justiça. Advogado em Belém.",
+  "kicker": "Adjudicação compulsória em Belém",
+  "h1": "Pagou o imóvel e o vendedor não passa a escritura? A <mark class=\"sb-mark\">adjudicação compulsória</mark> resolve.",
+  "lead": "Quando o preço foi pago e o vendedor se recusa, desapareceu ou faleceu, a lei permite obter a transferência sem a assinatura dele. Conduzo o pedido em cartório ou na Justiça, conforme o caso.",
+  "wa": "Olá! Paguei um imóvel e o vendedor não passa a escritura. Quero entender a adjudicação compulsória.",
+  "situacoes": [
+   "Quitei o imóvel e o vendedor não aparece para assinar a escritura.",
+   "O vendedor faleceu e os herdeiros não fazem a transferência.",
+   "A construtora ou o loteador entregou o imóvel, mas nunca outorgou a escritura.",
+   "Tenho promessa de compra e venda quitada, mas ela não foi registrada."
+  ],
+  "entenda_titulo": "Como funciona a adjudicação compulsória",
+  "entenda": [
+   "Quem compra por **promessa de compra e venda** e paga todo o preço tem direito de exigir a escritura definitiva. Se o vendedor não cumpre, a **adjudicação compulsória** transfere a propriedade sem a assinatura dele. O Código Civil trata do direito do promitente comprador nos arts. 1.417 e 1.418.",
+   "Desde a **Lei 14.382/2022**, a adjudicação pode ser feita **no cartório de registro de imóveis**, pelo art. 216-B da Lei de Registros Públicos. O procedimento exige, entre outros documentos, o contrato, a prova de que o vendedor foi notificado e não outorgou a escritura em 15 dias, uma **ata notarial** que comprove o pagamento, certidões de que não há ação sobre o contrato e o pagamento do **ITBI**.",
+   "Quando há disputa sobre o pagamento, o contrato ou os sucessores do vendedor, o caminho é a **ação judicial**. A sentença substitui a escritura e é levada a registro.",
+   "O STJ firmou na **Súmula 239** que o direito à adjudicação compulsória não depende do registro do compromisso de compra e venda no cartório. Isso protege muitos compradores com contratos antigos, comuns em Belém."
+  ],
+  "fato": "A adjudicação compulsória cabe quando o preço foi pago. Sem prova da quitação, o caminho costuma ser outro.",
+  "passos": [
+   {
+    "t": "Análise do contrato",
+    "p": "Verificamos o contrato, os recibos, a matrícula e a situação do vendedor ou dos herdeiros."
+   },
+   {
+    "t": "Cartório ou Justiça",
+    "p": "Com documentação completa e sem disputa, o pedido vai ao cartório; havendo conflito, à Justiça."
+   },
+   {
+    "t": "Registro",
+    "p": "Acompanho até o registro da transferência na matrícula em seu nome."
+   }
+  ],
+  "documentos": [
+   "Contrato ou promessa de compra e venda e eventuais cessões",
+   "Recibos, comprovantes e extratos de pagamento",
+   "Matrícula atualizada do imóvel",
+   "Dados do vendedor ou certidão de óbito, se ele faleceu"
+  ],
+  "perguntas": [
+   {
+    "pergunta": "O que é adjudicação compulsória?",
+    "resposta": "É o meio de obter a transferência do imóvel quando o comprador já pagou o preço e o vendedor não outorga a escritura. A propriedade passa ao comprador por decisão judicial ou por procedimento no cartório de registro de imóveis, sem a assinatura do vendedor."
+   },
+   {
+    "pergunta": "Dá para fazer adjudicação compulsória em cartório?",
+    "resposta": "Sim. Desde a Lei 14.382/2022, o art. 216-B da Lei de Registros Públicos permite o procedimento no registro de imóveis, com notificação prévia do vendedor, ata notarial que comprove o pagamento, certidões e recolhimento do ITBI. Havendo disputa, o caminho é judicial."
+   },
+   {
+    "pergunta": "O vendedor morreu. Ainda cabe adjudicação?",
+    "resposta": "Cabe. O pedido é feito contra o espólio ou os herdeiros do vendedor, que sucedem a obrigação de passar a escritura. A documentação do falecimento e dos sucessores entra no procedimento."
+   },
+   {
+    "pergunta": "Meu contrato nunca foi registrado. Isso impede?",
+    "resposta": "Não. A Súmula 239 do STJ estabelece que o direito à adjudicação compulsória não se condiciona ao registro do compromisso de compra e venda no cartório de imóveis."
+   }
+  ],
+  "base_legal": [
+   "Código Civil, arts. 1.417 e 1.418",
+   "Lei 6.015/1973, art. 216-B (incluído pela Lei 14.382/2022)",
+   "Súmula 239 do STJ"
+  ],
+  "pilares": [
+   [
+    "Contrato de gaveta vale, mas não faz o comprador dono",
+    "artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html"
+   ]
+  ],
+  "palavras": [
+   "adjudicação compulsória",
+   "promessa de compra",
+   "escritura definitiva",
+   "gaveta"
+  ]
+ },
+ {
+  "slug": "advogado-contrato-de-gaveta-belem",
+  "area": "Contrato de gaveta",
+  "titulo_seo": "Contrato de Gaveta: como Regularizar o Imóvel em Belém",
+  "descricao": "Comprou imóvel com contrato de gaveta em Belém? Riscos, validade e os caminhos para passar o imóvel para o seu nome: escritura, adjudicação ou usucapião.",
+  "kicker": "Contrato de gaveta em Belém",
+  "h1": "Comprou com <mark class=\"sb-mark\">contrato de gaveta?</mark> Veja como passar o imóvel para o seu nome.",
+  "lead": "O contrato de gaveta vale entre quem comprou e quem vendeu, mas não faz do comprador o dono perante todos. Analiso a cadeia de documentos e escolho o caminho para registrar o imóvel em seu nome.",
+  "wa": "Olá! Comprei um imóvel com contrato de gaveta e quero regularizar.",
+  "situacoes": [
+   "Comprei há anos só com contrato e recibo, sem escritura.",
+   "O imóvel passou por várias pessoas, cada uma com um contrato de gaveta.",
+   "O vendedor ainda tem financiamento no banco em nome dele.",
+   "O vendedor sumiu, faleceu ou não quer mais assinar nada."
+  ],
+  "entenda_titulo": "Por que o contrato de gaveta não basta",
+  "entenda": [
+   "No Brasil, a propriedade do imóvel só se transfere com o **registro** no cartório de imóveis (Código Civil, art. 1.245). Enquanto isso não acontece, quem consta na matrícula continua sendo o dono, e o imóvel pode ser alcançado por dívidas, penhoras e problemas dele.",
+   "Isso não quer dizer que o contrato não valha. Ele obriga as partes e é a base para regularizar. O caminho depende de como está a cadeia: se o vendedor colabora, faz-se a **escritura**; se ele não colabora e o preço foi pago, a **adjudicação compulsória**; se faltam documentos mas há longa posse, a **usucapião**.",
+   "Quando o imóvel ainda é financiado em nome do vendedor, é preciso tratar a dívida com o banco, por quitação, transferência do financiamento ou outra solução, antes ou junto com a regularização.",
+   "Em cadeias longas, com vários contratos sucessivos, cada elo pode exigir uma providência. A análise da matrícula e dos papéis diz qual é o caminho mais curto."
+  ],
+  "fato": "Quem não registra o imóvel corre o risco de vê-lo atingido por dívidas de quem ainda consta como dono na matrícula.",
+  "passos": [
+   {
+    "t": "Mapa da cadeia",
+    "p": "Reconstituímos quem vendeu para quem, com quais documentos e o que diz a matrícula."
+   },
+   {
+    "t": "Escolha do caminho",
+    "p": "Escritura, adjudicação compulsória ou usucapião, conforme a documentação e a colaboração do vendedor."
+   },
+   {
+    "t": "Registro",
+    "p": "Conduzo a solução até o imóvel constar em seu nome na matrícula."
+   }
+  ],
+  "documentos": [
+   "Todos os contratos e recibos da cadeia de vendas",
+   "Matrícula atualizada do imóvel",
+   "Comprovantes de pagamento e de posse (IPTU, contas)",
+   "Dados do vendedor e do financiamento, se houver"
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Contrato de gaveta tem validade?",
+    "resposta": "Tem validade entre comprador e vendedor e serve de base para regularizar. Mas não transfere a propriedade: pela lei, o imóvel só passa a ser do comprador com o registro no cartório. Até lá, quem aparece na matrícula continua sendo o dono."
+   },
+   {
+    "pergunta": "Como passar para o meu nome um imóvel de gaveta?",
+    "resposta": "Se o vendedor colabora, com escritura pública e registro. Se ele não colabora e o preço foi pago, por adjudicação compulsória, em cartório ou na Justiça. Se faltam documentos mas há posse longa, pode caber usucapião. A escolha depende dos papéis."
+   },
+   {
+    "pergunta": "Quais os riscos de ficar só com o contrato?",
+    "resposta": "O imóvel pode ser penhorado por dívidas do vendedor, entrar no inventário dele se ele falecer ou até ser vendido de novo a outra pessoa. Também não pode ser financiado nem vendido com segurança pelo comprador."
+   },
+   {
+    "pergunta": "O imóvel ainda é financiado no nome do vendedor. E agora?",
+    "resposta": "É preciso resolver a dívida com o banco, por quitação, transferência do financiamento ou acordo, porque o imóvel está em garantia. A regularização do registro depende dessa etapa."
+   }
+  ],
+  "base_legal": [
+   "Código Civil, arts. 1.245 (transferência pelo registro), 1.417 e 1.418",
+   "Lei 6.015/1973, arts. 216-A e 216-B"
+  ],
+  "pilares": [
+   [
+    "Contrato de gaveta vale, mas não faz o comprador dono",
+    "artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html"
+   ],
+   [
+    "Regularização de imóvel em Belém",
+    "regularizacao-imovel.html"
+   ]
+  ],
+  "palavras": [
+   "gaveta",
+   "adjudicação compulsória",
+   "escritura de compra e venda"
+  ]
+ },
+ {
+  "slug": "advogado-contratos-imobiliarios-belem",
+  "area": "Contratos imobiliários",
+  "titulo_seo": "Advogado de Contratos Imobiliários em Belém",
+  "descricao": "Elaboração e análise de contratos imobiliários em Belém: compra e venda, promessa, permuta, cessão de direitos e checagem de documentos antes de comprar.",
+  "kicker": "Contratos imobiliários em Belém",
+  "h1": "Vai comprar ou vender um imóvel? Um bom <mark class=\"sb-mark\">contrato</mark> evita o processo depois.",
+  "lead": "Elaboro e reviso contratos de compra e venda, promessa, permuta e cessão de direitos, e faço a checagem dos documentos do imóvel e das partes antes da assinatura.",
+  "wa": "Olá! Vou comprar ou vender um imóvel e preciso de um contrato ou de uma análise de contrato.",
+  "situacoes": [
+   "Vou comprar um imóvel e quero saber se a documentação está em ordem.",
+   "A imobiliária ou o vendedor me mandou um contrato e não sei se posso assinar.",
+   "Vou vender e quero me proteger caso o comprador não pague.",
+   "Quero trocar imóveis ou ceder os direitos de um imóvel que ainda não está no meu nome."
+  ],
+  "entenda_titulo": "O que um contrato imobiliário precisa resolver",
+  "entenda": [
+   "A compra de imóvel envolve duas etapas: o **contrato** que fixa as condições do negócio e a **escritura** com o **registro**, que transferem a propriedade. Para imóveis acima de 30 salários mínimos, a escritura pública é exigida pelo Código Civil (art. 108). A promessa de compra e venda, em regra, pode ser feita por instrumento particular.",
+   "Antes de assinar, a checagem dos documentos é o que mais protege: matrícula atualizada, certidões do vendedor e do imóvel, débitos de IPTU e condomínio, e situação específica de Belém, como terreno de marinha, aforamento municipal ou origem COHAB.",
+   "O contrato precisa prever com clareza o preço e a forma de pagamento, o **sinal (arras)**, a data da posse, quem paga ITBI e custos de cartório, o prazo para a escritura e as consequências do atraso ou da desistência de cada lado.",
+   "Em vendas parceladas direto com o vendedor, é preciso escolher a garantia adequada, como a reserva da escritura até a quitação ou a alienação fiduciária, para que quem vende não fique desprotegido."
+  ],
+  "fato": "A maior parte dos problemas imobiliários que chegam à Justiça começa num contrato genérico ou numa documentação que ninguém conferiu.",
+  "passos": [
+   {
+    "t": "Checagem",
+    "p": "Analisamos matrícula, certidões e a situação do imóvel e das partes."
+   },
+   {
+    "t": "Contrato",
+    "p": "Redijo ou reviso o contrato com as cláusulas que o seu negócio exige."
+   },
+   {
+    "t": "Fechamento",
+    "p": "Acompanho a assinatura, a escritura e o registro, se você quiser."
+   }
+  ],
+  "documentos": [
+   "Matrícula atualizada do imóvel",
+   "Documentos pessoais das partes e estado civil",
+   "Proposta ou minuta do contrato, se já houver",
+   "IPTU, débitos de condomínio e, se houver, dados do financiamento"
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Preciso de escritura ou o contrato particular basta?",
+    "resposta": "O contrato particular serve para fixar o negócio, como na promessa de compra e venda. Mas, para transferir a propriedade de imóvel acima de 30 salários mínimos, o Código Civil exige escritura pública, que depois precisa ser registrada no cartório de imóveis."
+   },
+   {
+    "pergunta": "Quais certidões pedir antes de comprar um imóvel?",
+    "resposta": "A matrícula atualizada com ônus, certidões dos distribuidores cíveis, fiscais e trabalhistas do vendedor, a certidão de débitos de IPTU e a declaração de débitos condominiais. Em Belém, convém verificar também se o terreno é de marinha ou aforado."
+   },
+   {
+    "pergunta": "O que é sinal ou arras?",
+    "resposta": "É o valor pago no início do negócio para confirmá-lo. Conforme o contrato, se quem pagou desistir, perde o sinal; se quem recebeu desistir, devolve em dobro. As regras estão nos arts. 417 a 420 do Código Civil."
+   },
+   {
+    "pergunta": "Dá para vender parcelado sem banco com segurança?",
+    "resposta": "Dá, com garantias adequadas, como manter a escritura até a quitação ou registrar alienação fiduciária a favor de quem vende. O contrato deve prever o que acontece em caso de atraso."
+   }
+  ],
+  "base_legal": [
+   "Código Civil, arts. 108 (escritura pública), 417 a 420 (arras) e 1.417 a 1.418 (promessa de compra e venda)"
+  ],
+  "pilares": [
+   [
+    "Contrato de gaveta vale, mas não faz o comprador dono",
+    "artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html"
+   ]
+  ],
+  "palavras": [
+   "compra e venda",
+   "arras",
+   "promessa de compra",
+   "escritura pública"
+  ]
+ },
+ {
+  "slug": "advogado-incorporacao-imobiliaria-belem",
+  "area": "Incorporação imobiliária",
+  "titulo_seo": "Advogado de Incorporação Imobiliária e Loteamento em Belém",
+  "descricao": "Assessoria a incorporadoras e loteadores em Belém e no Pará: memorial de incorporação, patrimônio de afetação, RET, condomínio de lotes e contratos.",
+  "kicker": "Incorporação imobiliária e loteamentos",
+  "h1": "Vai lançar um empreendimento? A <mark class=\"sb-mark\">incorporação</mark> começa no cartório, não no estande.",
+  "lead": "Assessoro incorporadoras, loteadores e investidores na estrutura jurídica do empreendimento: registro da incorporação, patrimônio de afetação, regime tributário, contratos com compradores e condomínio de lotes.",
+  "wa": "Olá! Tenho um empreendimento imobiliário e preciso de assessoria em incorporação ou loteamento.",
+  "situacoes": [
+   "Tenho um terreno e quero lançar um prédio ou um condomínio.",
+   "Preciso estruturar a venda de unidades na planta com segurança jurídica.",
+   "Quero avaliar patrimônio de afetação e o regime especial de tributação.",
+   "Vou parcelar uma área em lotes ou condomínio de lotes."
+  ],
+  "entenda_titulo": "Os pontos jurídicos de um empreendimento",
+  "entenda": [
+   "Pela **Lei 4.591/1964**, o incorporador só pode vender as futuras unidades depois de **registrar o memorial de incorporação** no cartório de imóveis (art. 32). O memorial reúne título do terreno, projeto aprovado, certidões e documentos que dão segurança aos compradores.",
+   "O **patrimônio de afetação** (art. 31-A) separa o empreendimento do restante do patrimônio da incorporadora. Ele protege os compradores e permite optar pelo **Regime Especial de Tributação (RET)** da Lei 10.931/2004, que unifica tributos federais num pagamento equivalente a 4% da receita mensal recebida.",
+   "Nos contratos com compradores, a lei exige um **quadro-resumo** com as condições essenciais e disciplina o prazo de tolerância de 180 dias e as regras de distrato, que variam conforme haja ou não patrimônio de afetação.",
+   "No parcelamento do solo, o **loteamento** segue a Lei 6.766/1979, e o **condomínio de lotes**, previsto no Código Civil (art. 1.358-A), é uma alternativa para áreas fechadas. A escolha afeta aprovação, infraestrutura e tributos."
+  ],
+  "fato": "Vender unidade antes do registro da incorporação expõe o empreendedor a sanções e os compradores a riscos.",
+  "passos": [
+   {
+    "t": "Estrutura",
+    "p": "Analisamos o terreno, o projeto, o regime de afetação e o modelo tributário."
+   },
+   {
+    "t": "Registro",
+    "p": "Organizamos o memorial e acompanhamos o registro da incorporação ou do loteamento."
+   },
+   {
+    "t": "Contratos e pós-venda",
+    "p": "Redijo contratos com compradores, parceiros e construtora, e assessoro até a entrega e a instituição do condomínio."
+   }
+  ],
+  "documentos": [
+   "Matrícula e título do terreno",
+   "Projeto e aprovações municipais",
+   "Dados da sociedade incorporadora e dos sócios",
+   "Estudo de viabilidade e modelo de vendas"
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Posso vender unidades antes do registro da incorporação?",
+    "resposta": "Não. A Lei 4.591/1964 condiciona a venda das futuras unidades ao registro do memorial de incorporação no cartório de imóveis. O registro é o que dá publicidade e segurança ao empreendimento."
+   },
+   {
+    "pergunta": "O que é patrimônio de afetação?",
+    "resposta": "É a separação do empreendimento do restante do patrimônio da incorporadora, prevista no art. 31-A da Lei 4.591/1964. Os bens e recursos daquela obra ficam vinculados a ela, o que protege os compradores e permite o regime especial de tributação."
+   },
+   {
+    "pergunta": "Como funciona o RET da incorporação?",
+    "resposta": "O Regime Especial de Tributação, da Lei 10.931/2004, é opcional e depende do patrimônio de afetação. Ele unifica IRPJ, CSLL, PIS e COFINS num pagamento mensal equivalente a 4% da receita recebida do empreendimento."
+   },
+   {
+    "pergunta": "Loteamento ou condomínio de lotes?",
+    "resposta": "O loteamento, pela Lei 6.766/1979, cria lotes e transfere ruas e áreas públicas ao município. No condomínio de lotes, do Código Civil, as áreas comuns permanecem dos condôminos. A escolha muda aprovação, custos de manutenção e regras de uso."
+   }
+  ],
+  "base_legal": [
+   "Lei 4.591/1964, arts. 31-A e 32",
+   "Lei 10.931/2004, arts. 1º e 4º (RET)",
+   "Lei 6.766/1979 (parcelamento do solo)",
+   "Código Civil, art. 1.358-A (condomínio de lotes)"
+  ],
+  "pilares": [
+   [
+    "Distrato: o regime do empreendimento pode elevar a retenção",
+    "artigo-distrato-regime-define-retencao.html"
+   ]
+  ],
+  "palavras": [
+   "incorpora",
+   "loteamento",
+   "afetação",
+   "condomínio de lotes"
+  ]
+ },
+ {
+  "slug": "advogado-acoes-possessorias-belem",
+  "area": "Ações possessórias",
+  "titulo_seo": "Advogado de Reintegração de Posse e Imissão na Posse em Belém",
+  "descricao": "Invasão, esbulho ou imóvel ocupado em Belém e no Pará: reintegração e manutenção de posse, interdito proibitório, ação reivindicatória e imissão na posse.",
+  "kicker": "Conflitos possessórios e recuperação de imóveis",
+  "h1": "Invadiram o seu imóvel ou ele está ocupado por outra pessoa? Há <mark class=\"sb-mark\">ações próprias para recuperar.</mark>",
+  "lead": "Atuo em reintegração e manutenção de posse, interdito proibitório, ação reivindicatória e imissão na posse, em áreas urbanas e rurais, inclusive nas Varas Agrárias do Pará. Também defendo quem é réu nessas ações.",
+  "wa": "Olá! Tenho um conflito de posse (invasão ou imóvel ocupado) e quero entender o que fazer.",
+  "situacoes": [
+   "Invadiram o meu terreno ou a minha casa.",
+   "Estão ameaçando ocupar a minha área ou derrubar a cerca.",
+   "Comprei ou arrematei um imóvel e o antigo ocupante não sai.",
+   "Fui processado numa ação de reintegração e preciso me defender."
+  ],
+  "entenda_titulo": "Qual ação usar",
+  "entenda": [
+   "As **ações possessórias** protegem quem tem a posse. Na **reintegração**, a posse foi perdida (esbulho); na **manutenção**, há perturbação (turbação); e no **interdito proibitório**, há ameaça. O Código de Processo Civil as regula nos arts. 554 a 568.",
+   "O tempo importa. Quando a ação é proposta dentro de **ano e dia** da invasão ou perturbação, o procedimento especial permite pedir **liminar** logo no início (art. 558 e 562). Passado esse prazo, a ação segue o procedimento comum, sem perder o caráter possessório.",
+   "Quando a discussão é sobre **propriedade**, e não sobre posse, usa-se a **ação reivindicatória**, que permite ao dono reaver o bem de quem o possua injustamente (Código Civil, art. 1.228). A **imissão na posse** serve a quem comprou ou arrematou e nunca recebeu o imóvel.",
+   "Em conflitos coletivos pela posse de terra rural, o processo pode envolver audiência de mediação e, no Pará, a competência das **Varas Agrárias**."
+  ],
+  "fato": "Em invasão recente, agir dentro de ano e dia abre a possibilidade de liminar. A demora muda o procedimento.",
+  "passos": [
+   {
+    "t": "Diagnóstico",
+    "p": "Identificamos se o caso é de posse ou de propriedade, a data dos fatos e as provas."
+   },
+   {
+    "t": "Medida adequada",
+    "p": "Notificação, boletim, ação possessória, reivindicatória ou imissão, com pedido de liminar quando cabível."
+   },
+   {
+    "t": "Cumprimento",
+    "p": "Acompanho o processo até a retomada do imóvel ou a defesa da sua posse."
+   }
+  ],
+  "documentos": [
+   "Matrícula, escritura, contrato ou carta de arrematação",
+   "Provas da posse: fotos, contas, IPTU, testemunhas",
+   "Data e provas da invasão ou ameaça (fotos, vídeos, boletim de ocorrência)",
+   "Citação e documentos do processo, se você for o réu"
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Invadiram meu terreno. O que fazer primeiro?",
+    "resposta": "Registre provas da invasão e da data, como fotos, vídeos e boletim de ocorrência, e procure orientação rápida. Se a ação for proposta em até ano e dia da invasão, é possível pedir liminar de reintegração logo no início do processo."
+   },
+   {
+    "pergunta": "Qual a diferença entre reintegração e reivindicatória?",
+    "resposta": "A reintegração protege a posse perdida e discute quem possuía o imóvel. A reivindicatória protege a propriedade: o dono, com título registrado, pede o bem de volta de quem o possui sem direito, mesmo que nunca tenha morado nele."
+   },
+   {
+    "pergunta": "Comprei um imóvel e o ocupante não sai. Qual ação?",
+    "resposta": "Em regra, a imissão na posse, que serve a quem adquiriu o imóvel, por compra ou arrematação, e não recebeu a posse. Em imóvel arrematado em leilão de alienação fiduciária, a lei prevê procedimento próprio de desocupação."
+   },
+   {
+    "pergunta": "Quanto tempo demora uma reintegração de posse?",
+    "resposta": "Depende de haver liminar, da defesa do ocupante e da vara. Com liminar em posse nova, a desocupação pode ocorrer no início do processo; sem ela, o caso segue até a sentença. Conflitos coletivos tendem a ser mais longos."
+   }
+  ],
+  "base_legal": [
+   "Código de Processo Civil, arts. 554 a 568",
+   "Código Civil, art. 1.228 (direito de reaver a coisa)"
+  ],
+  "pilares": [],
+  "palavras": [
+   "possessór",
+   "esbulho",
+   "reintegração de posse",
+   "imissão",
+   "reivindica",
+   "invas"
   ]
  }
 ]

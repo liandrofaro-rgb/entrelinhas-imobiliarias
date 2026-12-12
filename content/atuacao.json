@@ -1,0 +1,152 @@
+{
+ "titulo": "Advocacia imobiliária e patrimonial.",
+ "grupos": [
+  {
+   "id": "familia-sucessoes",
+   "titulo": "Família, sucessões<br>e patrimônio",
+   "texto": "Divórcio, herança e transmissão de imóveis dentro da família, com atenção à partilha e ao registro.",
+   "itens": [
+    [
+     "Divórcio e partilha de bens",
+     "advogado-divorcio-partilha-belem.html",
+     "divorcio"
+    ],
+    [
+     "Inventário e partilha de imóveis",
+     "advogado-inventario-belem.html",
+     "inventario"
+    ],
+    [
+     "Registro da partilha e regularização do imóvel herdado",
+     "advogado-inventario-belem.html",
+     ""
+    ],
+    [
+     "Doação de imóveis e planejamento patrimonial",
+     "advogado-planejamento-patrimonial-belem.html",
+     "planejamento-patrimonial"
+    ]
+   ]
+  },
+  {
+   "id": "usucapiao-adjudicacao",
+   "titulo": "Usucapião e<br>adjudicação compulsória",
+   "texto": "Caminhos para tornar dono, no papel, quem já é dono na prática.",
+   "itens": [
+    [
+     "Usucapião",
+     "advogado-usucapiao-belem.html",
+     ""
+    ],
+    [
+     "Adjudicação compulsória",
+     "advogado-adjudicacao-compulsoria-belem.html",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "imobiliario",
+   "titulo": "Contratos, incorporação<br>e negócios imobiliários",
+   "texto": "Compra, venda e lançamento de imóveis com documentação conferida e contratos sob medida.",
+   "itens": [
+    [
+     "Elaboração e análise de contratos imobiliários",
+     "advogado-contratos-imobiliarios-belem.html",
+     ""
+    ],
+    [
+     "Regularização de imóveis adquiridos por contrato de gaveta",
+     "advogado-contrato-de-gaveta-belem.html",
+     ""
+    ],
+    [
+     "Incorporação imobiliária e loteamentos",
+     "advogado-incorporacao-imobiliaria-belem.html",
+     ""
+    ],
+    [
+     "Imóvel na planta, distrato e atraso de obra",
+     "advogado-imovel-na-planta-leilao-belem.html",
+     ""
+    ],
+    [
+     "Leilão de imóveis e alienação fiduciária",
+     "advogado-imovel-na-planta-leilao-belem.html",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "regularizacao",
+   "titulo": "Regularização imobiliária<br>e fundiária",
+   "texto": "Imóveis e terras de origem pública ou sem título, com atuação junto aos órgãos de cada esfera.",
+   "itens": [
+    [
+     "Imóveis da União, incluindo terrenos de marinha (SPU)",
+     "advogado-terreno-de-marinha-belem.html",
+     ""
+    ],
+    [
+     "Terras estaduais do Pará (ITERPA) e imóveis rurais",
+     "advogado-imovel-rural-iterpa-incra-para.html",
+     ""
+    ],
+    [
+     "Imóveis e terras municipais (CODEM, em Belém, e demais órgãos municipais)",
+     "advogado-codem-aforamento-belem.html",
+     ""
+    ],
+    [
+     "Regularização de imóveis da COHAB",
+     "artigo-cohab-belem-ananindeua-regularizacao.html",
+     ""
+    ],
+    [
+     "Regularização fundiária urbana (REURB)",
+     "advogado-regularizacao-fundiaria-reurb-belem.html",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "locacoes-condominios",
+   "titulo": "Locações e<br>condomínios",
+   "texto": "Contratos, cobranças e conflitos entre locadores, inquilinos, síndicos e condôminos.",
+   "itens": [
+    [
+     "Contratos de locação residencial e comercial",
+     "advogado-condominio-locacao-belem.html",
+     ""
+    ],
+    [
+     "Despejo, cobrança de aluguéis e conflitos locatícios",
+     "advogado-condominio-locacao-belem.html",
+     ""
+    ],
+    [
+     "Convenções, assembleias e conflitos condominiais",
+     "advogado-condominio-locacao-belem.html",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "posse",
+   "titulo": "Conflitos possessórios e<br>recuperação de imóveis",
+   "texto": "Proteção e retomada da posse e da propriedade, em áreas urbanas e rurais.",
+   "itens": [
+    [
+     "Ações possessórias: reintegração e manutenção de posse e interdito proibitório",
+     "advogado-acoes-possessorias-belem.html",
+     ""
+    ],
+    [
+     "Ação reivindicatória e imissão na posse",
+     "advogado-acoes-possessorias-belem.html",
+     ""
+    ]
+   ]
+  }
+ ]
+}

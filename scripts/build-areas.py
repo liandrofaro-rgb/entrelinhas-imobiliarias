@@ -188,6 +188,32 @@ def trocar(arquivo, ini, fim, novo, ancora):
     arquivo.write_text(t, encoding='utf-8')
 
 
+def atuacao(cfg):
+    """Reescreve o miolo de dist/atuacao.html com os grupos de content/atuacao.json."""
+    arq = DIST / 'atuacao.html'
+    t = arq.read_text(encoding='utf-8')
+    ini, fim = '<!-- ATUACAO:START -->', '<!-- ATUACAO:END -->'
+    if ini not in t:
+        t = re.sub(r'<div class="page-head wrap">.*?(?=<p class="practice-note wrap">)', lambda _: ini + '\n' + fim + '\n\n', t, count=1, flags=re.S)
+        if ini not in t: sys.exit('atuacao.html: estrutura não reconhecida')
+    g = cfg['grupos']
+    jump = ''.join(f'<a href="#{x["id"]}">{html.escape(re.sub("<br>", " ", x["titulo"]))}</a>\n' for x in g)
+    blocos = ''
+    for n, x in enumerate(g, 1):
+        itens = ''
+        for texto, link, ancora in x['itens']:
+            idattr = f' id="{ancora}"' if ancora else ''
+            itens += f'<li{idattr}><a href="{link}">{html.escape(texto)}</a></li>\n'
+        blocos += (f'<section class="practice-block" id="{x["id"]}" data-reveal>\n<span class="practice-block-number">{n:02d}</span>\n'
+                   f'<div class="practice-block-copy">\n<h2>{x["titulo"]}</h2>\n<p>{html.escape(x["texto"])}</p>\n</div>\n'
+                   f'<ul class="practice-topics">\n{itens}</ul>\n</section>\n\n')
+    novo = (f'<div class="page-head wrap">\n<p class="eyebrow">ÁREAS DE ATUAÇÃO</p>\n<h1>{html.escape(cfg["titulo"])}</h1>\n'
+            '<p>Questões imobiliárias, fundiárias, familiares e sucessórias analisadas a partir dos documentos, do patrimônio e das relações envolvidas.</p>\n</div>\n\n'
+            f'<nav class="practice-jump wrap" aria-label="Áreas desta página">\n{jump}</nav>\n\n<div class="practice-details wrap">\n{blocos}</div>\n\n')
+    t = re.sub(re.escape(ini) + r'.*?' + re.escape(fim), lambda _: ini + '\n' + novo + fim, t, flags=re.S)
+    arq.write_text(t, encoding='utf-8')
+
+
 def main():
     areas = json.loads((ROOT / 'content' / 'areas.json').read_text(encoding='utf-8'))
     erros = validar(areas)
@@ -202,10 +228,7 @@ def main():
         gerados.add(arq)
     for velho in DIST.glob('advogado-*.html'):
         if velho.name not in gerados: velho.unlink()
-    lista = ''.join(f'<li><a href="{a["slug"]}.html">{html.escape(a["area"])}</a></li>\n' for a in areas)
-    bloco = (f'<section class="practice-details wrap" id="guias-por-area">\n<p class="eyebrow">GUIAS POR ÁREA</p>\n<h2>Entenda cada área em detalhe</h2>\n'
-             f'<ul class="practice-topics">\n{lista}<li><a href="artigo-cohab-belem-ananindeua-regularizacao.html">COHAB e habitação popular</a></li>\n</ul>\n</section>\n')
-    trocar(DIST / 'atuacao.html', '<!-- AREAS:START -->', '<!-- AREAS:END -->', bloco, '<p class="practice-note wrap">')
+    atuacao(json.loads((ROOT / 'content' / 'atuacao.json').read_text(encoding='utf-8')))
     mapa = DIST / 'sitemap.xml'
     t = re.sub(r'[ \t]*<url><loc>' + re.escape(ORIGIN) + r'/advogado-[^<]*</loc></url>\n', '', mapa.read_text(encoding='utf-8'))
     t = t.replace('</urlset>', ''.join(f'  <url><loc>{ORIGIN}/{x}</loc></url>\n' for x in sorted(gerados)) + '</urlset>')
