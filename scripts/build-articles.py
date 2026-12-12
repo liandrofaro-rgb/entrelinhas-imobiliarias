@@ -6,6 +6,8 @@ Escreve: dist/artigo-<slug>.html, dist/capa-<slug>.svg, a lista em dist/artigos.
 e as entradas no sitemap. Segue content/guia-editorial-artigos.md.
 """
 import hashlib, html, json, re, sys
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
+import geo
 from datetime import date
 from pathlib import Path
 
@@ -361,6 +363,11 @@ def validar(items, noticias):
         if not all(f['url'].startswith('https://') for f in a['fontes']): erros.append(f'{s}: fontes precisam de https')
         for r in a.get('relacionadas', []):
             if r not in slugs_n: erros.append(f'{s}: notícia relacionada inexistente: {r}')
+        pq = a.get('perguntas', [])
+        if pq and not 3 <= len(pq) <= 6: erros.append(f'{s}: perguntas frequentes devem ser de 3 a 6')
+        for p in pq:
+            if not p.get('pergunta', '').endswith('?') or not p.get('resposta'): erros.append(f'{s}: pergunta frequente incompleta: {p.get("pergunta", "?")}')
+            elif not 20 <= len(plain(p['resposta']).split()) <= 90: erros.append(f'{s}: resposta da pergunta frequente deve ter de 20 a 90 palavras: {p["pergunta"]}')
     return erros
 
 
@@ -371,7 +378,7 @@ def pagina_main(a, noticias):
     n = palavras(a)
     minutos = max(1, round(n / 200))
     meta = f'Por Liandro Faro · {curta(a["data_publicacao"])} · Leitura de {minutos} minutos'
-    nav = [(f's{i+1}', sec['titulo']) for i, sec in enumerate(a['secoes'])] + [('fontes', 'Fontes e leitura relacionada')]
+    nav = [(f's{i+1}', sec['titulo']) for i, sec in enumerate(a['secoes'])] + ([('perguntas', 'Perguntas frequentes')] if a.get('perguntas') else []) + [('fontes', 'Fontes e leitura relacionada')]
     aside = ''.join(f'<a href="#{i}">{html.escape(t)}</a>\n' for i, t in nav)
     out = f'''<div class="reading-head wrap">
 <a class="back-link" href="artigos.html">← Artigos</a>
@@ -405,6 +412,9 @@ def pagina_main(a, noticias):
         out += f'<section id="s{i+1}">\n<h2>{html.escape(sec["titulo"])}</h2>\n{paras(sec["paragrafos"])}</section>\n'
         if a.get('destaque') and i + 1 == apos:
             out += f'<blockquote class="art-pull">{inline(a["destaque"])}</blockquote>\n'
+    if a.get('perguntas'):
+        out += '<section id="perguntas" class="art-faq">\n<h2>Perguntas frequentes</h2>\n' + ''.join(
+            f'<h3>{html.escape(plain(p["pergunta"]))}</h3>\n<p>{inline(p["resposta"])}</p>\n' for p in a['perguntas']) + '</section>\n'
     out += CONTATOS
     out += '<section class="source-box art-fontes" id="fontes">\n<span class="label">FONTES E LEITURA RELACIONADA</span>\n'
     if a.get('decisoes'):
@@ -459,6 +469,7 @@ def main():
                .replace('{{DESCRICAO}}', html.escape(a['descricao'])).replace('{{ARQUIVO}}', arq)
                .replace('{{IMAGEM}}', f'capa-{a["slug"]}.svg')
                .replace('{{IMAGEM_OG}}', f'og-capa-{a["slug"]}.png').replace('{{DESCRICAO_OG}}', html.escape(a['subtitulo'])))
+        pag = geo.no_head(pag, geo.ld_artigo(a, palavras(a)))
         if not (DIST / f'og-capa-{a["slug"]}.png').exists(): print(f'aviso: falta og-capa-{a["slug"]}.png; rode scripts/build-og-images.py')
         pag = pag.replace('Newsletter', 'Newsletter') if False else pag
         (DIST / arq).write_text(pag, encoding='utf-8')
@@ -519,6 +530,7 @@ def main():
     t = re.sub(r'[ \t]*<url><loc>' + re.escape(ORIGIN) + r'/artigo-[^<]*</loc></url>\n', '', mapa.read_text(encoding='utf-8'))
     t = t.replace('</urlset>', ''.join(f'  <url><loc>{ORIGIN}/{x}</loc></url>\n' for x in sorted(gerados)) + '</urlset>')
     mapa.write_text(t, encoding='utf-8')
+    geo.llms()
     print(f'{len(items)} artigos; {len(gerados)} páginas geradas.')
 
 

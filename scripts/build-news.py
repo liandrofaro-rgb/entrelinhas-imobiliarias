@@ -6,6 +6,9 @@ Escreve: dist/noticia-<slug>.html, a lista em dist/noticias.html, o bloco
 "Últimas notícias" em dist/newsletter.html e as entradas no sitemap.
 """
 import html, json, re, sys
+import sys as _sys
+_sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+import geo
 from datetime import date
 from pathlib import Path
 
@@ -167,6 +170,7 @@ def main():
                   .replace('{{DESCRICAO}}', html.escape(n['descricao'])).replace('{{ARQUIVO}}', arq)
                   .replace('{{IMAGEM}}', n['imagem'])
                   .replace('{{IMAGEM_OG}}', 'og-' + Path(n['imagem']).stem + '.png').replace('{{DESCRICAO_OG}}', html.escape(n['descricao'])))
+        pagina = geo.no_head(pagina, geo.ld_noticia(n))
         if not (DIST / ('og-' + Path(n['imagem']).stem + '.png')).exists(): print(f'aviso: falta og-{Path(n["imagem"]).stem}.png; rode scripts/build-og-images.py')
         (DIST / arq).write_text(pagina, encoding='utf-8')
         gerados.add(arq)
@@ -202,6 +206,7 @@ def main():
     novas = ''.join(f'  <url><loc>{ORIGIN}/{a}</loc></url>\n' for a in sorted(gerados))
     t = t.replace('</urlset>', novas + '</urlset>')
     mapa.write_text(t, encoding='utf-8')
+    geo.llms()
     print(f'{len(items)} notícias na lista; {len(gerados)} páginas geradas.')
 
 

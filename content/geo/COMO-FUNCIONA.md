@@ -1,0 +1,22 @@
+# Mecanismo de visibilidade (Google e IAs)
+
+Versão própria do que ferramentas como o ClickHunt fazem, rodando dentro deste site.
+
+## As peças
+| Etapa | Onde fica | Quem faz |
+|---|---|---|
+| Contexto do projeto (quem é, público, áreas, regras da OAB, perguntas monitoradas, concorrentes) | `content/geo/projeto.json` | Liandro ajusta; a rotina lê |
+| Pauta: perguntas reais de quem pesquisa, ainda sem resposta no site | `content/geo/pauta.json` | rotina semanal |
+| Rascunho do artigo, com perguntas frequentes | `content/rascunhos/<slug>.json` | rotina semanal |
+| Aprovação | e-mail para liandrofaro@gmail.com; ele responde **APROVO** ou pede ajustes | Liandro |
+| Publicação | `python3 scripts/aprovar-artigo.py <slug>` + commit na main (a Cloudflare publica sozinha) | rotina diária |
+| Sinais técnicos | JSON-LD (Article, NewsArticle, FAQPage, autor), `dist/llms.txt`, sitemap | gerados por `build-articles.py` e `build-news.py` (`scripts/geo.py`) |
+| Aviso de indexação | `python3 scripts/indexnow.py` depois do push (Bing, que alimenta ChatGPT e Copilot) | rotinas |
+| Monitoramento: o site aparece nas perguntas monitoradas? quem aparece no lugar? | `content/geo/visibilidade.json` | rotina semanal |
+
+## Estados da pauta
+`sugerida` → `rascunho` (e-mail enviado) → `ajustes` (Liandro pediu mudanças) → `publicado`; ou `recusado`.
+
+## O que ficou de fora de propósito
+- Rede de backlinks automáticos entre blogs: o Google trata como esquema de links e pode punir o site.
+- Publicação de artigo sem revisão: artigos são assinados pelo Liandro e seguem as regras de publicidade da OAB.

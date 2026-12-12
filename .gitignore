@@ -12,3 +12,4 @@ audit-artifacts/
 
 # Generated detailed professor regression output
 tests/progressao/last-run.json
+__pycache__/

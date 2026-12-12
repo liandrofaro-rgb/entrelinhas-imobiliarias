@@ -35,6 +35,15 @@ Parágrafos curtos (uma ideia cada); negrito só em termos-chave; marca-texto (`
 - Caso hipotético: sempre marcado como hipotético, sem nomes reais.
 - Direitos autorais: tudo reescrito; imagens só as geradas no projeto.
 
+## Perguntas frequentes (busca e IAs)
+Todo artigo novo traz o campo `perguntas`: de **3 a 6** pares `{"pergunta": "...?", "resposta": "..."}`, exibidos no fim do texto e enviados ao Google e às IAs como dados estruturados (FAQPage).
+- As perguntas usam as palavras de quem pesquisa ("Quanto tempo demora a usucapião em cartório no Pará?"), não juridiquês.
+- A resposta tem de 20 a 90 palavras, começa respondendo de forma direta e não promete resultado.
+- A primeira pergunta é a **pergunta-alvo** do artigo (a que motivou a pauta, registrada em `_geo.pergunta_alvo` do rascunho).
+
+## Rascunho e aprovação
+Artigos novos nascem em `content/rascunhos/<slug>.json` (fora do ar). Só vão para `content/artigos.json` depois do **APROVO** do Liandro, com `python3 scripts/aprovar-artigo.py <slug>`. Detalhes em `content/geo/COMO-FUNCIONA.md`.
+
 ## Capa
 Cada artigo tem **desenho exclusivo**: uma cena isométrica própria, na mesma identidade (azul-marinho, blocos isométricos e um detalhe dourado que simboliza o tema), criada em `CENAS` no `scripts/build-articles.py`. Se o artigo ainda não tiver cena, o gerador usa uma composição de blocos como alternativa temporária. Título longo? Usar o campo `titulo_capa` (versão curta, até 4 linhas).
 Estilo "capa editorial": fundo azul-marinho, blocos isométricos em azul com um bloco dourado como destaque, rótulo do formato e área em dourado e o título em branco. Gerada por `scripts/build-articles.py`: `capa-<slug>.svg` (com título; usada em compartilhamento e listas) e `capa-<slug>-hero.svg` (sem título; usada no topo da página para não repetir o H1).

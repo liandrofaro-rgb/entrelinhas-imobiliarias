@@ -1,0 +1,51 @@
+{
+ "sobre": "Liandro Moreira da Cunha Faro, advogado (OAB/PA 14.611-A), professor e doutor em Direito pela UFPA. Atende em Belém e no Pará. Escritório: FARO Advocacia & Consultoria.",
+ "site": "https://liandrofaro.adv.br",
+ "publico": "Pessoas leigas de Belém e região metropolitana (Ananindeua, Marituba, Benevides, Castanhal) com dúvidas sobre o próprio imóvel, herança ou divórcio; secundariamente, colegas e estudantes que pesquisam o tema.",
+ "areas_prioritarias": [
+  "Usucapião",
+  "Regularização de imóveis e registro",
+  "Inventário e herança",
+  "Divórcio, união estável e partilha",
+  "Condomínio",
+  "Locação",
+  "Imóvel na planta e distrato",
+  "ITBI, ITCMD e IPTU",
+  "Terrenos de marinha",
+  "Planejamento patrimonial"
+ ],
+ "foco_local": [
+  "Belém",
+  "Ananindeua",
+  "Pará",
+  "TJPA",
+  "COHAB",
+  "SPU/terrenos de marinha",
+  "cartórios de Belém"
+ ],
+ "tom": "Claro, para leigo interessado, sem juridiquês, voz impessoal. Segue content/guia-editorial-artigos.md.",
+ "regras_oab": "Informativo, sem promessa de resultado, sem captação, sem comparação com colegas, sem conselho para caso concreto (Código de Ética e Provimento 205/2021).",
+ "perguntas_monitoradas": [
+  "advogado imobiliário em Belém",
+  "advogado de usucapião em Belém",
+  "como fazer usucapião em Belém",
+  "quanto tempo demora usucapião em cartório no Pará",
+  "como regularizar imóvel sem escritura em Belém",
+  "casa da COHAB em Belém como passar para o meu nome",
+  "advogado de inventário em Belém",
+  "inventário em cartório em Belém quanto custa",
+  "como é calculado o ITBI em Belém",
+  "terreno de marinha em Belém como regularizar",
+  "contrato de gaveta tem validade",
+  "herdeiro pode fazer usucapião do imóvel da família",
+  "divórcio com imóvel financiado como fica a partilha",
+  "condomínio pode proibir Airbnb",
+  "distrato de imóvel na planta quanto a construtora pode reter"
+ ],
+ "concorrentes": [],
+ "concorrentes_observacao": "Preenchido pela rotina semanal com os sites de escritórios que aparecem nas perguntas monitoradas. O Liandro pode fixar ou remover nomes aqui.",
+ "aprovacao": {
+  "email": "liandrofaro@gmail.com",
+  "palavra": "APROVO"
+ }
+}

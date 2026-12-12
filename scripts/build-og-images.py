@@ -5,7 +5,7 @@ WhatsApp, Facebook e LinkedIn ignoram SVG em og:image, então cada capa de
 artigo (capa-<slug>.svg) e cada ilustração de notícia (ilustracao-*.svg) vira
 og-<nome>.png em dist/. Só refaz o que mudou.
 
-Uso: python3 scripts/build-og-images.py
+Uso: python3 scripts/build-og-images.py [capa-<slug> ...]
 Precisa de um Chrome/Chromium instalado (variável CHROME, o PATH ou o caminho do Playwright).
 """
 import glob, os, shutil, subprocess, sys, tempfile
@@ -29,6 +29,7 @@ def achar_chrome():
 def main():
     chrome = achar_chrome()
     fontes = [p for p in sorted(DIST.glob('capa-*.svg')) if not p.stem.endswith('-hero')] + sorted(DIST.glob('ilustracao-*.svg'))
+    if sys.argv[1:]: fontes = [p for p in fontes if p.stem in sys.argv[1:]]  # só as capas pedidas (ex.: capa-<slug>)
     feitos = 0
     for svg in fontes:
         png = DIST / f'og-{svg.stem}.png'

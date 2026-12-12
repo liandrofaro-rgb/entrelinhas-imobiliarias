@@ -46,11 +46,15 @@ class Page(HTMLParser):
             errors.append(f'{self.path.name}: mismatched closing {tag}')
         elif self.stack: self.stack.pop()
         if tag == 'script' and self.ld:
-            json.loads(self.ld_text)
-            digest = base64.b64encode(hashlib.sha256(self.ld_text.encode()).digest()).decode()
-            if 'sha256-' + digest not in (ROOT / '_headers').read_text():
-                errors.append('JSON-LD CSP hash mismatch')
-            self.ld = False
+            dados = json.loads(self.ld_text)
+            # JSON-LD é bloco de dados (não executa), então a CSP não o bloqueia; o hash só é exigido na home, como antes
+            if self.path.name == 'index.html':
+                digest = base64.b64encode(hashlib.sha256(self.ld_text.encode()).digest()).decode()
+                if 'sha256-' + digest not in (ROOT / '_headers').read_text():
+                    errors.append('JSON-LD CSP hash mismatch')
+            elif self.path.name.startswith(('artigo-', 'noticia-')) and '@graph' not in dados:
+                errors.append(f'{self.path.name}: JSON-LD sem @graph')
+            self.ld_text, self.ld = '', False
     def handle_data(self, data):
         if self.ld: self.ld_text += data
 
@@ -76,6 +80,11 @@ for loc in tree.findall('.//{*}loc'):
 for p in ROOT.glob('*'):
     if p.suffix in ('.html', '.xml', '.txt', '.js', '.css') and 'chatgpt.site' in p.read_text():
         errors.append(f'{p.name}: old domain')
+for p in sorted(ROOT.glob('noticia-*.html')) + sorted(ROOT.glob('artigo-*.html')):
+    if p.name not in ('artigo-usucapiao-quando-cabe.html', 'artigo-cohab-belem-ananindeua-regularizacao.html') and 'application/ld+json' not in p.read_text():
+        errors.append(f'{p.name}: sem dados estruturados (JSON-LD)')
+llms = ROOT / 'llms.txt'
+if not llms.is_file() or not llms.read_text().startswith('# '): errors.append('llms.txt ausente ou inválido')
 print(f'{len(pages)} pages; {checked} local references; sitemap and JSON-LD/CSP checked.')
 if errors:
     print('\n'.join(errors))
