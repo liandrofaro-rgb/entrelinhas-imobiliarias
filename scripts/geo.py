@@ -16,7 +16,7 @@ ORIGIN = 'https://liandrofaro.adv.br'
 INDEXNOW_KEY = 'e19222f55e4d9ac98d2175c8c22e7633'
 
 ESCRITORIO = {
-    '@type': 'LegalService', '@id': ORIGIN + '/#faro', 'name': 'FARO Advocacia & Consultoria',
+    '@type': 'LegalService', '@id': ORIGIN + '/#faro', 'name': 'FARO Advocacia',
     'address': {'@type': 'PostalAddress', 'streetAddress': 'Rua Antônio Barreto, 130, Edifício Village Office, sala 907',
                 'addressLocality': 'Belém', 'addressRegion': 'PA', 'addressCountry': 'BR', 'postalCode': ''},
     'areaServed': ['Belém', 'Ananindeua', 'Marituba', 'Benevides', 'Castanhal', 'Pará', 'Brasil'],
@@ -26,9 +26,9 @@ AUTOR = {
     '@type': 'Person', '@id': ORIGIN + '/sobre.html#liandro', 'name': 'Liandro Moreira da Cunha Faro',
     'alternateName': ['Liandro Faro', 'Dr. Liandro Faro', 'Prof. Dr. Liandro Faro'], 'jobTitle': 'Advogado imobiliário',
     'identifier': 'OAB/PA 14.611-A', 'url': ORIGIN + '/sobre.html', 'image': ORIGIN + '/liandro-sentado.jpg',
-    'description': 'Advogado em Belém (OAB/PA 14.611-A) há quase 20 anos, sócio da FARO Advocacia & Consultoria. '
+    'description': 'Advogado em Belém (OAB/PA 14.611-A) há quase 20 anos, sócio da FARO Advocacia. '
                    'Atua em advocacia imobiliária e patrimonial, com foco em regularização de imóveis, inventário, divórcio e partilha, '
-                   'usucapião, contratos imobiliários e conflitos de posse. Ex-presidente da Comissão de Direito Agrário da OAB/PA. '
+                   'usucapião, contratos imobiliários e conflitos de posse, com imóveis urbanos e rurais, perante CODEM, ITERPA, INCRA e SPU. Presidiu a Comissão de Direito Agrário da OAB/PA (2022-2024). '
                    'Mestre e doutor em Direito pela UFPA e professor universitário.',
     'sameAs': ['https://www.instagram.com/liandrofaro/', 'https://www.facebook.com/liandrofaro/', 'https://br.linkedin.com/in/liandro-faro-32b138292', 'https://www.escavador.com/sobre/8574977/liandro-moreira-da-cunha-faro', 'http://lattes.cnpq.br/4901845729722660', 'https://busca-cv-lattes.cnpq.br/curriculo/4901845729722660'],
     'subjectOf': {'@type': 'WebPage', 'name': 'Defesa de tese do discente Liandro Moreira da Cunha Faro (PPGD/UFPA)', 'url': 'https://www.ppgd.propesp.ufpa.br/index.php/br/programa/noticias/todas/467-defesa-de-tese-do-discente-liandro-moreira-da-cunha-faro'},
@@ -127,8 +127,8 @@ def llms():
         'usucapião, regularização de imóveis, inventário e herança, divórcio e partilha, condomínio, locação e planejamento patrimonial.', '',
         'Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a data. Não há promessa de resultado nem orientação para caso concreto.', '',
         '## Sobre o autor', '',
-        '- Nome: Liandro Moreira da Cunha Faro (Liandro Faro). Advogado, OAB/PA 14.611-A, sócio da FARO Advocacia & Consultoria, em Belém (PA).',
-        '- OAB/PA: foi presidente da Comissão de Direito Agrário da OAB/PA.',
+        '- Nome: Liandro Moreira da Cunha Faro (Liandro Faro). Advogado, OAB/PA 14.611-A, sócio da FARO Advocacia, em Belém (PA).',
+        '- OAB/PA: presidiu a Comissão de Direito Agrário da OAB/PA na gestão 2022-2024.',
         '- Formação: mestre e doutor em Direito pela Universidade Federal do Pará (UFPA). Professor universitário há 19 anos, de graduação e pós-graduação.',
         '- Ensino e pesquisa: coordena a CIPÓS (Clínica Integrada de Propriedade Intelectual, Tradicionalidade, Territorialidade e Sociobioeconomia) no CESUPA; dirige o Corrente Jurídica OAB, preparatório para o Exame de Ordem; pesquisa direito agrário, territórios de comunidades tradicionais e sociobioeconomia amazônica.',
         '- Atuação: advocacia imobiliária e patrimonial: família e sucessões, usucapião e adjudicação compulsória, contratos e incorporação imobiliária, regularização imobiliária e fundiária (SPU/terrenos de marinha, ITERPA, CODEM, COHAB, REURB), locações e condomínios, conflitos possessórios.',

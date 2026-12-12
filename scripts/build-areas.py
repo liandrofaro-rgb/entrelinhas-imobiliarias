@@ -151,7 +151,7 @@ def main_html(a, artigos, noticias):
 {leia}<section class="sb-section" aria-labelledby="quem">
 <div class="sb-wrap sb-split">
 <h2 id="quem">Quem vai cuidar do seu caso</h2>
-<p class="sb-about"><strong>Liandro Faro</strong>, advogado em Belém, OAB/PA 14.611-A, sócio da FARO Advocacia &amp; Consultoria. Quase 20 anos de advocacia em questões imobiliárias, fundiárias, patrimoniais e sucessórias. Doutor em Direito e professor universitário.</p>
+<p class="sb-about"><strong>Liandro Faro</strong>, advogado em Belém, OAB/PA 14.611-A, sócio da FARO Advocacia. Quase 20 anos de advocacia em questões imobiliárias, fundiárias, patrimoniais e sucessórias. Doutor em Direito e professor universitário.</p>
 <a class="sb-text-link" href="sobre.html">Conhecer minha trajetória</a>
 </div>
 </section>
