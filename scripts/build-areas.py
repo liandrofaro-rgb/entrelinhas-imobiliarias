@@ -63,7 +63,7 @@ def ld(a, arq):
         {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': ORIGIN + '/'},
         {'@type': 'ListItem', 'position': 2, 'name': 'Área de atuação', 'item': ORIGIN + '/atuacao.html'},
         {'@type': 'ListItem', 'position': 3, 'name': a['area'], 'item': f'{ORIGIN}/{arq}'}]}
-    return geo.bloco({'@context': 'https://schema.org', '@graph': [servico, geo.faq(a['perguntas']), trilha, geo.AUTOR, geo.SITE]})
+    return geo.bloco({'@context': 'https://schema.org', '@graph': [servico, geo.faq(a['perguntas']), trilha, geo.AUTOR, geo.ESCRITORIO, geo.SITE]})
 
 
 def botao(a, onde, classe='sb-btn', texto='Enviar meu caso pelo WhatsApp'):
@@ -234,6 +234,7 @@ def main():
     t = t.replace('</urlset>', ''.join(f'  <url><loc>{ORIGIN}/{x}</loc></url>\n' for x in sorted(gerados)) + '</urlset>')
     mapa.write_text(t, encoding='utf-8')
     geo.llms()
+    geo.identidade()
     print(f'{len(gerados)} páginas por área geradas.')
 
 

@@ -15,13 +15,32 @@ DIST = ROOT / 'dist'
 ORIGIN = 'https://liandrofaro.adv.br'
 INDEXNOW_KEY = 'e19222f55e4d9ac98d2175c8c22e7633'
 
+ESCRITORIO = {
+    '@type': 'LegalService', '@id': ORIGIN + '/#faro', 'name': 'FARO Advocacia & Consultoria',
+    'address': {'@type': 'PostalAddress', 'streetAddress': 'Rua Antônio Barreto, 130, Edifício Village Office, sala 907',
+                'addressLocality': 'Belém', 'addressRegion': 'PA', 'addressCountry': 'BR', 'postalCode': ''},
+    'areaServed': ['Belém', 'Ananindeua', 'Marituba', 'Benevides', 'Castanhal', 'Pará', 'Brasil'],
+    'telephone': '+55 91 98452-9721', 'url': ORIGIN + '/'}
+ESCRITORIO['address'].pop('postalCode')
 AUTOR = {
     '@type': 'Person', '@id': ORIGIN + '/sobre.html#liandro', 'name': 'Liandro Moreira da Cunha Faro',
-    'alternateName': 'Liandro Faro', 'jobTitle': 'Advogado e professor', 'identifier': 'OAB/PA 14.611-A',
-    'url': ORIGIN + '/sobre.html', 'image': ORIGIN + '/liandro-sentado.jpg',
+    'alternateName': ['Liandro Faro', 'Dr. Liandro Faro', 'Prof. Dr. Liandro Faro'], 'jobTitle': 'Advogado e professor',
+    'identifier': 'OAB/PA 14.611-A', 'url': ORIGIN + '/sobre.html', 'image': ORIGIN + '/liandro-sentado.jpg',
+    'description': 'Advogado em Belém (OAB/PA 14.611-A), mestre e doutor em Direito pela UFPA e professor universitário. '
+                   'Atua em direito imobiliário e patrimonial, regularização fundiária (terrenos de marinha, ITERPA, CODEM, COHAB, REURB), '
+                   'usucapião, inventário, divórcio e partilha.',
     'sameAs': ['https://www.instagram.com/liandrofaro/'],
-    'knowsAbout': ['Direito imobiliário', 'Usucapião', 'Regularização de imóveis', 'Inventário e herança',
-                   'Divórcio e partilha', 'Condomínio', 'Locação', 'Planejamento patrimonial'],
+    'worksFor': {'@id': ORIGIN + '/#faro'},
+    'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidade Federal do Pará', 'sameAs': 'https://www.ufpa.br/'},
+    'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'Centro Universitário do Estado do Pará (CESUPA)', 'sameAs': 'https://www.cesupa.br/'},
+    'hasCredential': [
+        {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'Doutorado em Direito', 'recognizedBy': {'@type': 'CollegeOrUniversity', 'name': 'Universidade Federal do Pará'}},
+        {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'Mestrado em Direito', 'recognizedBy': {'@type': 'CollegeOrUniversity', 'name': 'Universidade Federal do Pará'}},
+        {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'Inscrição na OAB/PA 14.611-A', 'recognizedBy': {'@type': 'Organization', 'name': 'Ordem dos Advogados do Brasil, Seção Pará'}}],
+    'knowsAbout': ['Direito imobiliário', 'Regularização fundiária', 'Terrenos de marinha', 'Aforamento', 'REURB', 'Usucapião',
+                   'Adjudicação compulsória', 'Contratos imobiliários', 'Incorporação imobiliária', 'Inventário e herança',
+                   'Divórcio e partilha de bens', 'Planejamento patrimonial', 'Condomínio e locação', 'Ações possessórias',
+                   'Direito agrário', 'Territórios de comunidades tradicionais'],
     'workLocation': {'@type': 'Place', 'name': 'Belém, Pará, Brasil'},
 }
 SITE = {'@type': 'WebSite', '@id': ORIGIN + '/#site', 'name': 'Liandro Faro', 'url': ORIGIN + '/', 'inLanguage': 'pt-BR',
@@ -60,7 +79,7 @@ def ld_artigo(a, palavras):
            'mainEntityOfPage': f'{ORIGIN}/{arq}', 'image': f'{ORIGIN}/og-capa-{a["slug"]}.png',
            'articleSection': a['area'], 'wordCount': palavras,
            'citation': [f['url'] for f in a.get('fontes', [])]}
-    grafo = [art, migalhas('Artigos', arq, a['titulo']), AUTOR, SITE]
+    grafo = [art, migalhas('Artigos', arq, a['titulo']), AUTOR, ESCRITORIO, SITE]
     if a.get('perguntas'): grafo.append(faq(a['perguntas']))
     return bloco({'@context': 'https://schema.org', '@graph': grafo})
 
@@ -73,7 +92,7 @@ def ld_noticia(n):
           'publisher': {'@id': AUTOR['@id']}, 'isPartOf': {'@id': SITE['@id']}, 'mainEntityOfPage': f'{ORIGIN}/{arq}',
           'image': f'{ORIGIN}/og-{Path(n["imagem"]).stem}.png', 'articleSection': n['area'],
           'citation': [f['url'] for f in n.get('fontes', [])]}
-    return bloco({'@context': 'https://schema.org', '@graph': [nw, migalhas('Notícias', arq, n['titulo']), AUTOR, SITE]})
+    return bloco({'@context': 'https://schema.org', '@graph': [nw, migalhas('Notícias', arq, n['titulo']), AUTOR, ESCRITORIO, SITE]})
 
 
 def ld_guia(arq, titulo, descricao, data, capa):
@@ -81,7 +100,7 @@ def ld_guia(arq, titulo, descricao, data, capa):
            'inLanguage': 'pt-BR', 'datePublished': data, 'dateModified': data, 'author': {'@id': AUTOR['@id']},
            'publisher': {'@id': AUTOR['@id']}, 'isPartOf': {'@id': SITE['@id']}, 'mainEntityOfPage': f'{ORIGIN}/{arq}',
            'image': f'{ORIGIN}/{capa}', 'genre': 'Guia prático'}
-    return bloco({'@context': 'https://schema.org', '@graph': [art, migalhas('Artigos', arq, titulo), AUTOR, SITE]})
+    return bloco({'@context': 'https://schema.org', '@graph': [art, migalhas('Artigos', arq, titulo), AUTOR, ESCRITORIO, SITE]})
 
 
 def trocar_ld(pagina, ld):
@@ -105,6 +124,12 @@ def llms():
         'com atuação em Belém e no Pará. Publica artigos autorais e um radar de notícias sobre direito imobiliário, '
         'usucapião, regularização de imóveis, inventário e herança, divórcio e partilha, condomínio, locação e planejamento patrimonial.', '',
         'Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a data. Não há promessa de resultado nem orientação para caso concreto.', '',
+        '## Sobre o autor', '',
+        '- Nome: Liandro Moreira da Cunha Faro (Liandro Faro). Advogado, OAB/PA 14.611-A, sócio da FARO Advocacia & Consultoria, em Belém (PA).',
+        '- Formação: mestre e doutor em Direito pela Universidade Federal do Pará (UFPA). Professor universitário há 19 anos, de graduação e pós-graduação.',
+        '- Ensino e pesquisa: coordena a CIPÓS (Clínica Integrada de Propriedade Intelectual, Tradicionalidade, Territorialidade e Sociobioeconomia) no CESUPA; dirige o Corrente Jurídica OAB, preparatório para o Exame de Ordem; pesquisa direito agrário, territórios de comunidades tradicionais e sociobioeconomia amazônica.',
+        '- Atuação: advocacia imobiliária e patrimonial: família e sucessões, usucapião e adjudicação compulsória, contratos e incorporação imobiliária, regularização imobiliária e fundiária (SPU/terrenos de marinha, ITERPA, CODEM, COHAB, REURB), locações e condomínios, conflitos possessórios.',
+        '',
         '## Páginas principais', '',
         f'- [Quem sou]({ORIGIN}/sobre.html): formação, atuação e contato',
         f'- [Área de atuação]({ORIGIN}/atuacao.html): imóveis, regularização, inventário, divórcio e planejamento patrimonial',
@@ -124,3 +149,27 @@ def llms():
     linhas += ['', '## Optional', '', f'- [Todas as notícias]({ORIGIN}/noticias.html)', f'- [Todos os artigos]({ORIGIN}/artigos.html)', '']
     (DIST / 'llms.txt').write_text('\n'.join(linhas), encoding='utf-8')
     (DIST / f'{INDEXNOW_KEY}.txt').write_text(INDEXNOW_KEY, encoding='utf-8')
+
+
+def identidade():
+    """Dados estruturados de quem é o autor: ProfilePage em sobre.html e Person na home (com hash na CSP)."""
+    import base64, hashlib
+    sobre = DIST / 'sobre.html'
+    pg = sobre.read_text(encoding='utf-8')
+    perfil = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'ProfilePage', '@id': ORIGIN + '/sobre.html#perfil', 'url': ORIGIN + '/sobre.html', 'inLanguage': 'pt-BR',
+         'name': 'Liandro Faro: advogado e professor em Belém', 'mainEntity': {'@id': AUTOR['@id']}, 'isPartOf': {'@id': SITE['@id']}},
+        AUTOR, ESCRITORIO, SITE]}
+    novo = trocar_ld(pg, bloco(perfil))
+    if novo != pg: sobre.write_text(novo, encoding='utf-8')
+    home = DIST / 'index.html'
+    h = home.read_text(encoding='utf-8')
+    antigo = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
+    dados = json.dumps({'@context': 'https://schema.org', '@graph': [AUTOR, ESCRITORIO, SITE]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    if antigo and antigo.group(1) != dados:
+        cab = DIST / '_headers'
+        hv = cab.read_text(encoding='utf-8')
+        dig = lambda s: 'sha256-' + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode()
+        hv = hv.replace(dig(antigo.group(1)), dig(dados))
+        cab.write_text(hv, encoding='utf-8')
+        home.write_text(h[:antigo.start(1)] + dados + h[antigo.end(1):], encoding='utf-8')
