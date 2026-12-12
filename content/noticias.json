@@ -2,6 +2,7 @@
  {
   "slug": "bem-de-familia-alto-valor",
   "titulo": "Casa de alto valor continua protegida contra penhora.",
+  "titulo_seo": "Casa de alto valor segue protegida da penhora",
   "subtitulo": "A Terceira Turma do STJ decidiu, por unanimidade, que o preço de mercado do imóvel, sozinho, não afasta a proteção de quem mora nele.",
   "descricao": "O STJ decidiu que o alto valor de mercado não retira a impenhorabilidade da casa onde a família mora.",
   "orgao": "STJ",
@@ -80,6 +81,7 @@
  {
   "slug": "partilha-divorcio-escritura-publica",
   "titulo": "Partilha de bens no divórcio não vale por contrato particular, decide o STJ.",
+  "titulo_seo": "Partilha no divórcio exige escritura, diz STJ",
   "subtitulo": "A Terceira Turma entendeu que a divisão consensual feita fora do processo exige escritura pública em cartório.",
   "descricao": "O STJ decidiu que a partilha consensual de bens do divórcio, feita fora do Judiciário, só vale por escritura pública.",
   "orgao": "STJ",
@@ -139,6 +141,7 @@
  {
   "slug": "partilha-amigavel-quinhoes-desiguais",
   "titulo": "Herdeiros podem dividir a herança em partes desiguais, decide o STJ.",
+  "titulo_seo": "Herança pode ser dividida em partes desiguais",
   "subtitulo": "A Terceira Turma validou partilha amigável sem igualdade entre os quinhões, desde que haja cessão de direitos.",
   "descricao": "O STJ decidiu que herdeiros maiores e capazes podem fazer partilha amigável com quinhões desiguais, mediante cessão de direitos hereditários.",
   "orgao": "STJ",
@@ -205,6 +208,7 @@
  {
   "slug": "usucapiao-imovel-herdado-filha",
   "titulo": "Morar décadas no imóvel da família não basta para usucapião, decide o STJ.",
+  "titulo_seo": "Morar no imóvel da família não basta (STJ)",
   "subtitulo": "A Quarta Turma negou o pedido de um casal que ocupava há 29 anos um imóvel da herança.",
   "descricao": "O STJ decidiu que a ocupação prolongada de imóvel por herdeiro, sem intenção de ser dono, não basta para a usucapião extraordinária.",
   "orgao": "STJ",
@@ -270,6 +274,7 @@
  {
   "slug": "usucapiao-familiar-limite-250-m2",
   "titulo": "Usucapião familiar vale para imóvel de até 250 m² e não pode ser pedida sobre parte de imóvel maior.",
+  "titulo_seo": "Usucapião familiar: limite de 250 m²",
   "subtitulo": "A Quarta Turma entendeu que o limite de área do art. 1.240-A do Código Civil considera o imóvel como um todo.",
   "descricao": "O STJ decidiu que o limite de 250 m² da usucapião familiar se refere à área total do imóvel, e não à fração que se pretende usucapir.",
   "orgao": "STJ",
@@ -329,6 +334,7 @@
  {
   "slug": "recibo-compra-venda-justo-titulo",
   "titulo": "Recibo de compra e venda pode servir como justo título na usucapião, decide o STJ.",
+  "titulo_seo": "Recibo de compra serve na usucapião, diz STJ",
   "subtitulo": "A Terceira Turma adotou uma leitura ampla do justo título na usucapião ordinária.",
   "descricao": "O STJ decidiu que um recibo de compra e venda de imóvel pode servir como justo título em ação de usucapião ordinária.",
   "orgao": "STJ",
@@ -394,6 +400,7 @@
  {
   "slug": "fiador-chaves-locacao",
   "titulo": "Fiador não responde pelo aluguel quando o locador se recusa a receber as chaves, diz o STJ.",
+  "titulo_seo": "Fiador e recusa das chaves pelo locador (STJ)",
   "subtitulo": "A Terceira Turma entendeu que condicionar a entrega das chaves a um laudo de vistoria não prolonga a responsabilidade do fiador.",
   "descricao": "O STJ decidiu que o fiador não responde por aluguéis quando o locador recusa indevidamente receber as chaves do imóvel.",
   "orgao": "STJ",
@@ -452,6 +459,7 @@
  {
   "slug": "fianca-penhor-legal-locacao",
   "titulo": "Fiança no contrato de aluguel não impede o penhor legal, decide o STJ.",
+  "titulo_seo": "Fiança não impede penhor legal no aluguel",
   "subtitulo": "A Terceira Turma entendeu que a vedação a mais de uma garantia na locação não alcança garantias previstas em lei.",
   "descricao": "O STJ decidiu que a existência de fiança no contrato de locação não impede o locador de exercer o penhor legal.",
   "orgao": "STJ",
@@ -517,6 +525,7 @@
  {
   "slug": "condominio-irregular-taxa-anuencia",
   "titulo": "Condômina que concordou por escrito com as taxas deve pagá-las, mesmo em condomínio irregular.",
+  "titulo_seo": "Condomínio irregular: quem concordou paga",
   "subtitulo": "A Terceira Turma afastou a tese de que ninguém é obrigado a pagar taxas a associação da qual não faz parte quando há concordância expressa.",
   "descricao": "O STJ decidiu que é legítima a cobrança de taxas por condomínio irregular quando a proprietária concordou expressamente, por escrito.",
   "orgao": "STJ",
@@ -573,6 +582,7 @@
  {
   "slug": "honorarios-condominio-relevancia",
   "titulo": "STJ vai decidir se o condomínio pode cobrar do devedor os honorários do advogado.",
+  "titulo_seo": "Condomínio pode cobrar honorários? STJ decide",
   "subtitulo": "A Segunda Seção reconheceu a relevância do tema, e os processos sobre o assunto foram suspensos.",
   "descricao": "O STJ reconheceu a relevância da discussão sobre cobrança de honorários contratuais de advogado em ações de cobrança de taxas de condomínio.",
   "orgao": "STJ",
@@ -641,6 +651,7 @@
  {
   "slug": "stf-itbi-integralizacao-capital",
   "titulo": "STF suspende julgamento sobre ITBI na integralização de imóveis ao capital de empresas.",
+  "titulo_seo": "ITBI na integralização de capital: STF suspende",
   "subtitulo": "Cinco ministros votaram pela imunidade e dois contra, e o ministro Alexandre de Moraes pediu vista.",
   "descricao": "O STF discute se a imunidade do ITBI vale quando o imóvel é integralizado ao capital de empresa de atividade imobiliária. O julgamento está suspenso.",
   "orgao": "STF",
@@ -710,6 +721,7 @@
  {
   "slug": "cnj-inventario-cartorio-itcmd",
   "titulo": "CNJ dispensa pagamento prévio do ITCMD no inventário feito em cartório.",
+  "titulo_seo": "CNJ dispensa ITCMD prévio no inventário",
   "subtitulo": "O Plenário do CNJ decidiu que a escritura de inventário não depende mais do recolhimento antecipado do imposto.",
   "descricao": "O CNJ decidiu que famílias que fazem inventário extrajudicial não precisam recolher antecipadamente o ITCMD para concluir a escritura pública.",
   "orgao": "CNJ",
@@ -778,6 +790,7 @@
  {
   "slug": "prazo-execucao-partilha-dez-anos",
   "titulo": "Prazo para executar a partilha de bens e dívidas no divórcio é de dez anos, decide o STJ.",
+  "titulo_seo": "Prazo para executar a partilha: dez anos",
   "subtitulo": "A Terceira Turma afastou o prazo de cinco anos e aplicou o prazo geral do Código Civil.",
   "descricao": "O STJ decidiu que o prazo para cumprimento de sentença em ação de partilha de bens e dívidas é de dez anos, e não de cinco.",
   "orgao": "STJ",
@@ -838,6 +851,7 @@
  {
   "slug": "airbnb-aprovacao-condominio-dois-tercos",
   "titulo": "Airbnb em condomínio residencial exige aprovação de dois terços dos condôminos, decide o STJ.",
+  "titulo_seo": "Airbnb em condomínio exige 2/3, decide STJ",
   "subtitulo": "A Segunda Seção entendeu, por maioria, que o uso de unidades para estadias de curta temporada muda a destinação residencial do prédio.",
   "descricao": "O STJ decidiu que a oferta de imóvel em plataformas como o Airbnb depende de alteração da destinação do condomínio, aprovada por dois terços dos condôminos.",
   "orgao": "STJ",
@@ -900,6 +914,7 @@
  {
   "slug": "corretor-nao-responde-atraso-construtora",
   "titulo": "Corretor de imóveis, em regra, não responde por atraso ou descumprimento da construtora.",
+  "titulo_seo": "Corretor não responde por atraso de obra",
   "subtitulo": "A Segunda Seção fixou tese em recurso repetitivo: a regra vale para todo o país.",
   "descricao": "O STJ fixou, em recurso repetitivo, que o corretor de imóveis não é, em regra, responsável por descumprimento da construtora ou da incorporadora.",
   "orgao": "STJ",
@@ -961,6 +976,7 @@
  {
   "slug": "usucapiao-area-preservacao-permanente",
   "titulo": "Imóvel em área de preservação permanente não pode ser usucapido, decide o STJ.",
+  "titulo_seo": "Usucapião em área de preservação: STJ nega",
   "subtitulo": "A Terceira Turma entendeu que ocupação irregular de APP é antijurídica e que o interesse ambiental prevalece.",
   "descricao": "O STJ decidiu que não é possível reconhecer usucapião de imóvel localizado em Área de Preservação Permanente.",
   "orgao": "STJ",
@@ -1018,6 +1034,7 @@
  {
   "slug": "stf-reintegracao-posse-campinas-adpf-828",
   "titulo": "STF suspende retirada de famílias de terreno em Campinas por falta de proteção a vulneráveis.",
+  "titulo_seo": "STF suspende remoção de famílias em Campinas",
   "subtitulo": "O ministro Alexandre de Moraes concedeu liminar por entender que a ordem do TJSP não seguiu as regras da ADPF 828.",
   "descricao": "O STF suspendeu, por liminar, reintegração de posse de terreno urbano em Campinas (SP) que atingiria sete famílias, por descumprimento das regras para desocupações coletivas.",
   "orgao": "STF",
@@ -1081,6 +1098,7 @@
  {
   "slug": "stf-desapropriacao-baixa-renda-tema-1464",
   "titulo": "STF vai discutir indenização por desapropriação de imóveis de famílias sem registro de propriedade.",
+  "titulo_seo": "Desapropriação sem registro: STF vai decidir",
   "subtitulo": "O Tribunal reconheceu a repercussão geral do tema e fixará tese para casos semelhantes.",
   "descricao": "O STF reconheceu repercussão geral sobre a indenização em desapropriação de imóvel ocupado por famílias de baixa renda sem registro de propriedade (Tema 1.464).",
   "orgao": "STF",
@@ -1140,6 +1158,7 @@
  {
   "slug": "heranca-digital-inventariante-digital",
   "titulo": "Herança digital: o que o STJ já decidiu sobre bens deixados na internet.",
+  "titulo_seo": "Herança digital: o que o STJ já decidiu",
   "subtitulo": "Não há lei específica, mas a Justiça já define caminhos para o acesso a ativos digitais de quem morreu.",
   "descricao": "O STJ divulgou reportagem especial sobre herança digital e a decisão que prevê um inventariante digital quando os herdeiros não têm as senhas.",
   "orgao": "STJ",
@@ -1180,6 +1199,7 @@
  {
   "slug": "partilha-juros-mora-transito-em-julgado",
   "titulo": "Juros de mora na partilha de bens só correm após o trânsito em julgado, decide o STJ.",
+  "titulo_seo": "Juros de mora na partilha de bens (STJ)",
   "subtitulo": "A Terceira Turma entendeu que antes da decretação da partilha ainda não há inadimplemento.",
   "descricao": "O STJ decidiu que, na partilha de bens, o termo inicial dos juros de mora é o trânsito em julgado da ação em que a partilha foi decretada.",
   "orgao": "STJ",
@@ -1238,6 +1258,7 @@
  {
   "slug": "banco-atraso-obra-agente-financeiro",
   "titulo": "Banco que só financia a obra não responde por atraso na entrega, decide o STJ.",
+  "titulo_seo": "Banco não responde por atraso de obra (STJ)",
   "subtitulo": "A Quarta Turma afastou a responsabilidade de instituição financeira que divulgava a obra como financiada e garantida por ela.",
   "descricao": "O STJ decidiu que o banco que atua apenas como agente financeiro não responde, em regra, por atraso de obra, mesmo com publicidade que sugere garantia.",
   "orgao": "STJ",
@@ -1300,6 +1321,7 @@
  {
   "slug": "despejo-nu-proprietario-usufruto",
   "titulo": "Nu-proprietário pode pedir despejo quando alugou o imóvel com a concordância do usufrutuário.",
+  "titulo_seo": "Nu-proprietário pode pedir despejo",
   "subtitulo": "A Terceira Turma entendeu que o locatário não pode alegar ilegitimidade de quem assinou o contrato com ele.",
   "descricao": "O STJ decidiu que o nu-proprietário tem legitimidade para propor ação de despejo por falta de pagamento quando alugou o imóvel com a anuência expressa do usufrutuário.",
   "orgao": "STJ",
@@ -1362,6 +1384,7 @@
  {
   "slug": "alienacao-fiduciaria-quitacao-tema-1288",
   "titulo": "Financiamento com alienação fiduciária: depois da consolidação, quitar o atraso não devolve o imóvel ao devedor.",
+  "titulo_seo": "Alienação fiduciária: Tema 1.288 do STJ",
   "subtitulo": "Em repetitivo, a Segunda Seção definiu os efeitos de pagar a dívida depois que a propriedade já passou ao banco.",
   "descricao": "O STJ fixou, em recurso repetitivo, as regras para quem quita a dívida de financiamento imobiliário com alienação fiduciária depois da consolidação da propriedade.",
   "orgao": "STJ",
@@ -1427,6 +1450,7 @@
  {
   "slug": "stf-iptu-aliquota-area-imovel-modulacao",
   "titulo": "STF preserva cobranças de IPTU anteriores a 12 de agosto de 2026 após proibir alíquota pela área do imóvel.",
+  "titulo_seo": "IPTU por área do imóvel: STF modula efeitos",
   "subtitulo": "Ao julgar embargos no caso de Chapecó (SC), o Supremo definiu desde quando vale a tese que veda alíquotas de IPTU baseadas na área do imóvel.",
   "descricao": "O STF decidiu que a proibição de alíquotas de IPTU fixadas pela área do imóvel vale a partir de 12 de agosto de 2026, preservando cobranças e pagamentos anteriores.",
   "orgao": "STF",
@@ -1499,6 +1523,7 @@
  {
   "slug": "partilha-imovel-ex-companheiros-venda-direitos-possessorios",
   "titulo": "Vara cível do ES autoriza venda de direitos possessórios sobre imóvel para efetivar partilha entre ex-companheiros.",
+  "titulo_seo": "Venda de posse para partilhar imóvel (ES)",
   "subtitulo": "Com base no protocolo de julgamento com perspectiva de gênero do CNJ, a Justiça capixaba tratou a resistência do ex-companheiro como obstáculo à partilha já reconhecida.",
   "descricao": "A 3ª Vara Cível de Vila Velha (ES) autorizou a venda dos direitos possessórios de um imóvel e fixou multa para quem impedir o acesso de corretores, para viabilizar a partilha de união estável.",
   "orgao": "TJES",
@@ -1567,6 +1592,7 @@
  {
   "slug": "inventariante-removido-lawfare-patrimonial-alugueis-goias",
   "titulo": "Juiz de Goiás remove inventariante por indícios de exclusão de herdeiras da gestão de imóveis e aluguéis.",
+  "titulo_seo": "Inventariante removido por excluir herdeiras",
   "subtitulo": "A 1ª Vara de Sucessões de Goiânia aplicou a perspectiva de gênero e determinou prestação de contas e depósito judicial dos valores.",
   "descricao": "A Justiça de Goiás removeu uma inventariante e nomeou outra herdeira após indícios de que duas herdeiras eram afastadas da administração de imóveis e dos aluguéis do inventário.",
   "orgao": "TJGO",
@@ -1635,6 +1661,7 @@
  {
   "slug": "stj-herdeira-embargos-execucao-pais-falecidos-vista",
   "titulo": "STJ suspende por pedido de vista julgamento sobre herdeira defender sozinha a herança em execução contra os pais falecidos.",
+  "titulo_seo": "Herdeira e execução contra pais falecidos",
   "subtitulo": "Na Terceira Turma, ministros divergem: antes da partilha, quem representa a herança, o espólio ou o herdeiro citado?",
   "descricao": "A Terceira Turma do STJ começou a julgar se herdeira citada após a morte dos pais, sem inventário aberto, pode apresentar embargos à execução em nome próprio; o caso foi suspenso por vista.",
   "orgao": "STJ",
@@ -1703,6 +1730,7 @@
  {
   "slug": "tjgo-condominio-vicios-construtivos-pericia-devedoras",
   "titulo": "TJ-GO decide que empresas condenadas a reparar vícios em condomínio devem adiantar o custo da perícia.",
+  "titulo_seo": "Vícios no condomínio: quem paga a perícia",
   "subtitulo": "Relatora aplicou o Tema 871 do STJ: na liquidação de sentença, quem deve adianta o perito que calcula o valor dos reparos.",
   "descricao": "Em decisão monocrática, desembargadora do TJ-GO determinou que construtoras condenadas a corrigir vícios construtivos de um condomínio antecipem os honorários periciais da liquidação.",
   "orgao": "TJGO",
@@ -1771,6 +1799,7 @@
  {
   "slug": "stj-usucapiao-nome-dominio-internet-vista",
   "titulo": "STJ suspende por pedido de vista julgamento inédito sobre usucapião de nome de domínio na internet.",
+  "titulo_seo": "Usucapião de domínio na internet: STJ julga",
   "subtitulo": "Na Quarta Turma, o relator votou contra; ministros discutem os limites da usucapião de bens incorpóreos.",
   "descricao": "A Quarta Turma do STJ começou a julgar se cabe usucapião de domínio de site; o relator votou contra e o caso foi suspenso por pedido de vista da ministra Isabel Gallotti.",
   "orgao": "STJ",
@@ -1839,6 +1868,7 @@
  {
   "slug": "stj-uniao-estavel-idoso-regime-bens-tema-1236-nao-retroage",
   "titulo": "STJ: escolha de regime de bens por maiores de 70 anos não alcança união estável encerrada antes da decisão do STF.",
+  "titulo_seo": "União estável de maior de 70: Tema 1.236",
   "subtitulo": "A Terceira Turma manteve a separação obrigatória em união que terminou com a morte do companheiro, quatro dias após a escritura que previa comunhão universal.",
   "descricao": "A Terceira Turma do STJ decidiu, por unanimidade, que a tese do STF sobre a escolha do regime por maiores de 70 anos não retroage a uniões já encerradas.",
   "orgao": "STJ",
@@ -1903,6 +1933,7 @@
  {
   "slug": "stj-procuracoes-renuncia-heranca-invalidas-novo-inventario",
   "titulo": "STJ mantém anulação de procurações usadas para irmãos renunciarem à herança e invalida a escritura de inventário.",
+  "titulo_seo": "Renúncia à herança anulada pelo STJ",
   "subtitulo": "Terceira Turma entendeu que o vício na manifestação de vontade contamina os atos seguintes, e os herdeiros terão de abrir novo inventário.",
   "descricao": "A Terceira Turma do STJ manteve a anulação de procurações que serviram à renúncia de herança em favor de um irmão e declarou inválida a escritura de inventário baseada nelas.",
   "orgao": "STJ",
@@ -1967,6 +1998,7 @@
  {
   "slug": "stj-repetitivos-retencao-distrato-imoveis-temas-1464-1465",
   "titulo": "STJ vai definir em recursos repetitivos quanto o vendedor pode reter quando o comprador desiste de imóvel.",
+  "titulo_seo": "Distrato: STJ vai fixar o valor da retenção",
   "subtitulo": "A Segunda Seção afetou dois temas para uniformizar o percentual e a base de cálculo da retenção; as teses ainda não foram fixadas.",
   "descricao": "A Segunda Seção do STJ afetou os Temas 1.465 e 1.464 para uniformizar os limites de retenção em distratos imobiliários; o mérito ainda não foi julgado.",
   "orgao": "STJ",
@@ -2035,6 +2067,7 @@
  {
   "slug": "stj-iptu-lotes-area-preservacao-ambiental-guarulhos",
   "titulo": "STJ mantém afastamento de IPTU sobre 1.161 lotes em área de preservação ambiental em Guarulhos.",
+  "titulo_seo": "IPTU em área de preservação: STJ afasta",
   "subtitulo": "Segunda Turma entendeu que as restrições impedem construção, ocupação e aproveitamento econômico, o que inviabiliza a tributação neste caso.",
   "descricao": "A Segunda Turma do STJ manteve decisão que afastou a cobrança de IPTU sobre lotes no Parque Estadual de Itaberaba, em Guarulhos (SP).",
   "orgao": "STJ",
@@ -2100,6 +2133,7 @@
  {
   "slug": "justica-ma-sao-luis-reurb-s-novo-angelim-titulos",
   "titulo": "Justiça do Maranhão manda São Luís concluir regularização fundiária do Novo Angelim e entregar títulos em 1 ano e 6 meses.",
+  "titulo_seo": "REURB-S do Novo Angelim, em São Luís",
   "subtitulo": "Sentença em ação da Defensoria Pública determina cronograma em 60 dias e fundamenta a decisão no direito à moradia digna.",
   "descricao": "Juiz da Vara de Interesses Difusos e Imobiliários de São Luís determinou que o município conclua a REURB-S do Novo Angelim e entregue os títulos às famílias habilitadas.",
   "orgao": "TJMA",
@@ -2167,6 +2201,7 @@
  {
   "slug": "tjmg-procuracao-morte-outorgante-escritura-compra-venda-registro-recusado",
   "titulo": "TJMG: escritura de compra e venda feita com procuração depois da morte do dono não pode ser registrada.",
+  "titulo_seo": "Procuração após a morte invalida escritura",
   "subtitulo": "A 5ª Câmara Cível entendeu que o mandato acaba com a morte de quem o deu, e que a quitação do preço não conserta uma escritura assinada sem poderes.",
   "descricao": "O TJMG manteve a recusa do registro de uma escritura de compra e venda lavrada anos após a morte do proprietário, por procurador cujo mandato já havia se extinguido.",
   "orgao": "TJMG",
@@ -2231,6 +2266,7 @@
  {
   "slug": "tjdft-penhora-direitos-aquisitivos-escritura-nao-registrada-averbacao",
   "titulo": "TJDFT: penhora de direitos sobre imóvel comprado e não registrado não pode ser averbada na matrícula.",
+  "titulo_seo": "Penhora de imóvel não registrado (TJDFT)",
   "subtitulo": "A 7ª Turma Cível reconheceu que esses direitos podem ser penhorados, mas disse que o registro depende de o executado constar como dono na matrícula.",
   "descricao": "O TJDFT manteve a recusa de averbar penhora de direitos aquisitivos quando a escritura de compra e venda não foi registrada e a matrícula ainda indica o vendedor como proprietário.",
   "orgao": "TJDFT",
@@ -2295,6 +2331,7 @@
  {
   "slug": "stj-alimentos-ex-conjuge-prazo-certo-regra",
   "titulo": "STJ: alimentos entre ex-cônjuges devem ter prazo certo, e pensão sem fim é exceção.",
+  "titulo_seo": "Pensão ao ex-cônjuge deve ter prazo (STJ)",
   "subtitulo": "A Quarta Turma manteve pensão de oito meses a ex-esposa que tem curso superior e bens que geram renda.",
   "descricao": "A Quarta Turma do STJ reafirmou que a pensão entre ex-cônjuges, em regra, tem prazo determinado e só dura indefinidamente em casos excepcionais.",
   "orgao": "STJ",
@@ -2359,6 +2396,7 @@
  {
   "slug": "stj-possessoria-inquerito-civil-nao-desloca-competencia",
   "titulo": "STJ: inquérito civil sobre dano ambiental não tira de vara comum a ação possessória.",
+  "titulo_seo": "Possessória e inquérito civil ambiental",
   "subtitulo": "A Primeira Turma afastou a mudança de foro decidida só porque o Ministério Público investigava o terreno em disputa.",
   "descricao": "O STJ decidiu que a mera existência de inquérito civil não define competência funcional para julgar ações de posse.",
   "orgao": "STJ",
@@ -2426,6 +2464,7 @@
  {
   "slug": "tjsp-usucapiao-extrajudicial-uniao-terreno-marinha-impugnacao",
   "titulo": "TJSP: impugnação da União por terreno de marinha impede usucapião extrajudicial no cartório.",
+  "titulo_seo": "Usucapião em cartório e terreno de marinha",
   "subtitulo": "O Conselho Superior da Magistratura mandou a interessada buscar a via judicial.",
   "descricao": "O TJSP entendeu que a impugnação fundamentada da União, por suposta área de terreno de marinha, inviabiliza a usucapião feita só no registro de imóveis.",
   "orgao": "IRIB",
@@ -2493,6 +2532,7 @@
  {
   "slug": "tjms-carta-adjudicacao-nao-registra-com-indisponibilidade-outros-juizos",
   "titulo": "TJMS: carta de adjudicação não é registrada se imóveis têm indisponibilidade determinada por outros juízos.",
+  "titulo_seo": "Carta de adjudicação e indisponibilidade",
   "subtitulo": "Cabe a cada juízo que ordenou o bloqueio decidir sobre o levantamento, segundo a 5ª Câmara Cível.",
   "descricao": "O TJMS decidiu que o juízo da adjudicação compulsória não pode mandar o registro ignorar arrestos e indisponibilidades ordenados por outros órgãos.",
   "orgao": "IRIB",
@@ -2557,6 +2597,7 @@
  {
   "slug": "tjsc-desapropriacao-indireta-complementacao-pericia-memorial-descritivo",
   "titulo": "TJSC: após o trânsito em julgado, pode-se complementar perícia para registrar área de desapropriação indireta.",
+  "titulo_seo": "Desapropriação indireta: nova perícia",
   "subtitulo": "Memorial descritivo, planta georreferenciada e ART não reabrem a discussão, desde que não mudem área nem indenização.",
   "descricao": "O TJSC admitiu complementar o trabalho técnico para o registro da área desapropriada, sem alterar o que a decisão já definiu.",
   "orgao": "IRIB",
@@ -2621,6 +2662,7 @@
  {
   "slug": "stj-usucapiao-terreno-sociedade-economia-mista-cehab-vista",
   "titulo": "STJ: julgamento sobre usucapião de terreno de companhia estadual de habitação é suspenso por pedido de vista.",
+  "titulo_seo": "Usucapião de terreno de companhia de habitação",
   "subtitulo": "Relatora votou contra a usucapião, ao entender que a proteção vale também para imóvel temporariamente sem uso, mas com potencial de uso público.",
   "descricao": "A Terceira Turma do STJ começou a julgar se terreno da Cehab/RJ pode ser usucapido; a relatora votou contra e o ministro Villas Bôas Cueva pediu vista.",
   "orgao": "STJ",
@@ -2686,6 +2728,7 @@
  {
   "slug": "tjgo-impenhorabilidade-parcial-fazenda-120-hectares",
   "titulo": "TJGO reconhece impenhorabilidade de 120 hectares de fazenda de 269 hectares explorada pela família.",
+  "titulo_seo": "Fazenda familiar parcialmente impenhorável",
   "subtitulo": "A 4ª Câmara Cível entendeu que o imóvel maior que quatro módulos fiscais pode ser protegido só até o limite legal; o restante segue penhorável.",
   "descricao": "O TJGO protegeu da penhora a área equivalente a quatro módulos fiscais de uma propriedade rural maior e manteve a execução sobre os 149,2 hectares restantes.",
   "orgao": "TJGO",
@@ -2753,6 +2796,7 @@
  {
   "slug": "tjsp-multipropriedade-rescisao-devolucao-90-por-cento",
   "titulo": "Juiz de Suzano (SP) rescinde contrato de multipropriedade e manda devolver 90% das parcelas pagas.",
+  "titulo_seo": "Multipropriedade: devolução de 90% (Suzano)",
   "subtitulo": "Sentença admitiu a desistência do comprador, com retenção de 10%, e excluiu a comissão de corretagem da restituição.",
   "descricao": "A 5ª Vara Cível de Suzano (SP) rescindiu contrato de multipropriedade a pedido da consumidora e fixou a devolução de 90% das parcelas, em processo sem contestação da empresa.",
   "orgao": "TJSP",
@@ -2819,6 +2863,7 @@
  {
   "slug": "tjsp-mrv-vicio-construtivo-tubulacao-dano-moral",
   "titulo": "TJSP condena construtora a pagar R$ 10 mil por tubulação obstruída por madeira em apartamento novo.",
+  "titulo_seo": "Vício de construção gera dano moral (TJSP)",
   "subtitulo": "A 10ª Câmara de Direito Privado entendeu que o defeito comprometeu a higiene e a habitabilidade e foi além do mero descumprimento contratual.",
   "descricao": "O TJSP reformou sentença para reconhecer dano moral de R$ 10 mil a moradora de apartamento novo cuja tubulação sanitária estava obstruída por resíduo de obra.",
   "orgao": "TJSP",
@@ -2883,6 +2928,7 @@
  {
   "slug": "tjsp-csm-inventario-divergencia-cpf-matricula-retificacao",
   "titulo": "TJSP: divergência de CPF entre matrícula e escritura de inventário exige retificação com documento oficial.",
+  "titulo_seo": "CPF divergente na matrícula: inventário",
   "subtitulo": "O Conselho Superior da Magistratura negou recurso e afirmou que mera declaração particular não basta para corrigir o dado.",
   "descricao": "Em dúvida registral, o Conselho Superior da Magistratura de SP manteve a recusa de registro de escritura de inventário e partilha com CPF diferente do constante na matrícula.",
   "orgao": "IRIB",
@@ -2946,6 +2992,7 @@
  {
   "slug": "stj-registro-imovel-sobreposicao-matriculas-palmas-tocantins",
   "titulo": "STJ mantém registro de imóvel em disputa de matrículas sobrepostas em Palmas (TO).",
+  "titulo_seo": "Matrículas sobrepostas: STJ mantém registro",
   "subtitulo": "A Terceira Turma lembrou que o registro tem presunção relativa de veracidade e que anulá-lo exige prova robusta de irregularidade.",
   "descricao": "A Terceira Turma do STJ negou recurso de construtora que questionava registros de terrenos de um loteamento em Palmas/TO, ligados à criação do estado.",
   "orgao": "STJ",
@@ -3014,6 +3061,7 @@
  {
   "slug": "stj-doacao-simulada-compra-venda-terceiro-boa-fe",
   "titulo": "STJ: nulidade de doação disfarçada de compra e venda não prejudica terceiro de boa-fé.",
+  "titulo_seo": "Doação simulada e terceiro de boa-fé (STJ)",
   "subtitulo": "A Terceira Turma aplicou o art. 167, §2º, do Código Civil em disputa sobre negócio entre mãe e filha.",
   "descricao": "A Terceira Turma do STJ decidiu que o reconhecimento de simulação não pode atingir quem não participou do negócio e confiou na sua aparência.",
   "orgao": "STJ",
@@ -3080,6 +3128,7 @@
  {
   "slug": "stj-uniao-estavel-escritura-separacao-bens-nao-retroage",
   "titulo": "STJ: escritura de união estável não pode impor separação total de bens com efeito retroativo se isso prejudica um dos companheiros.",
+  "titulo_seo": "União estável: separação de bens não retroage",
   "subtitulo": "A Terceira Turma decidiu, por unanimidade, que mudanças no regime de bens valem, em regra, só para o futuro.",
   "descricao": "Em caso de união estável declarada em escritura de 2012 como iniciada em 1982, a Terceira Turma do STJ afastou a retroatividade da separação total de bens.",
   "orgao": "STJ",
@@ -3143,6 +3192,7 @@
  {
   "slug": "tjmg-desafetacao-area-loteamento-lei-municipal-moradia-barbacena",
   "titulo": "TJMG admite desafetação de área de loteamento por lei municipal para moradia de famílias em risco.",
+  "titulo_seo": "Desafetação de área de loteamento (TJMG)",
   "subtitulo": "Segundo a ementa divulgada pelo IRIB, a inalienabilidade dos bens públicos não é absoluta e a perícia não apontou dano ambiental relevante.",
   "descricao": "Em ação civil pública de Barbacena (MG), a 7ª Câmara Cível do TJMG manteve a improcedência do pedido de demolição e de indenização por dano moral coletivo.",
   "orgao": "TJMG",
@@ -3210,6 +3260,7 @@
  {
   "slug": "tjsc-partilha-homologada-testamento-herdeira-congregacao-religiosa",
   "titulo": "TJSC homologa partilha de herança deixada por testamento a congregação religiosa.",
+  "titulo_seo": "Herança por testamento a congregação (TJSC)",
   "subtitulo": "A herdeira única era uma instituição, pois a falecida era solteira e não tinha herdeiros necessários.",
   "descricao": "Vara cível de São Bento do Sul (SC) homologou a partilha após verificar a regularidade do inventário e a isenção de ITCMD informada pela Fazenda estadual.",
   "orgao": "TJSC",
@@ -3270,6 +3321,7 @@
  {
   "slug": "stj-taxas-associacao-moradores-nao-associado-lei-13465",
   "titulo": "STJ afasta taxas de associação de moradores contra proprietário que não aderiu à entidade.",
+  "titulo_seo": "Taxa de associação de moradores: não associado",
   "subtitulo": "A Quarta Turma entendeu, por unanimidade, que a Lei 13.465/2017 não vincula automaticamente quem comprou o imóvel antes dela.",
   "descricao": "Para a Quarta Turma do STJ, pagamentos anteriores e uso dos serviços não substituem a adesão expressa à associação de moradores.",
   "orgao": "STJ",
@@ -3337,6 +3389,7 @@
  {
   "slug": "stf-itbi-imunidade-integralizacao-capital-imobiliarias-tema-1348-conclusao",
   "titulo": "STF conclui: imunidade de ITBI na integralização de capital vale também para empresas imobiliárias.",
+  "titulo_seo": "ITBI: imunidade vale para imobiliárias (STF)",
   "subtitulo": "Por 9 votos a 2, o plenário firmou tese no Tema 1.348, ressalvando casos de simulação ou fraude.",
   "descricao": "O STF encerrou, em plenário virtual, o julgamento sobre ITBI na transferência de imóveis para o capital social de empresas de atividade imobiliária.",
   "orgao": "STF",
@@ -3405,6 +3458,7 @@
  {
   "slug": "tjsc-partilha-heranca-filho-morto-1997-saisine-guaramirim",
   "titulo": "TJSC homologa partilha de herança aberta em 1971 e aplica a saisine à parte de filho falecido em 1997.",
+  "titulo_seo": "Partilha de herança de 1971 e saisine (TJSC)",
   "subtitulo": "O juízo entendeu que a quota do filho já integrava o patrimônio dele e não passava diretamente aos descendentes.",
   "descricao": "A 1ª Vara Cível de Guaramirim (SC) definiu os efeitos sucessórios de uma herança aberta em 1971, com morte posterior de um herdeiro.",
   "orgao": "TJSC",
@@ -3465,6 +3519,7 @@
  {
   "slug": "tjgo-reintegracao-posse-ex-companheira-violencia-patrimonial-cidade-ocidental",
   "titulo": "TJGO reintegra mulher na posse da casa, afasta ex-companheiro e reconhece violência patrimonial.",
+  "titulo_seo": "Violência patrimonial: mulher volta à casa",
   "subtitulo": "A 1ª Vara de Cidade Ocidental (GO) aplicou o Protocolo de Julgamento com Perspectiva de Gênero do CNJ em uma ação de reintegração de posse.",
   "descricao": "Juíza de Goiás concedeu reintegração definitiva de posse, uso exclusivo do imóvel e indenização equivalente ao aluguel a uma mulher impedida de entrar na própria casa.",
   "orgao": "TJGO",
@@ -3529,6 +3584,7 @@
  {
   "slug": "tjmt-medidas-cautelares-patrimonio-separacao-violencia-patrimonial-protocolo-genero",
   "titulo": "TJMT mantém restrições a bens e valores durante separação com alegação de violência patrimonial.",
+  "titulo_seo": "Bens bloqueados na separação (TJMT)",
   "subtitulo": "O tribunal manteve, em caráter provisório, medidas que impedem a venda de veículos sem autorização judicial e bloqueiam valores até a identificação dos bens.",
   "descricao": "O TJMT manteve cautelares de primeiro grau em separação com alegações de dependência econômica e dificuldade de acesso às informações financeiras.",
   "orgao": "TJMT",
@@ -3592,6 +3648,7 @@
  {
   "slug": "trf4-usucapiao-parque-nacional-serra-geral-bem-publico",
   "titulo": "TRF4 nega usucapião de área dentro do Parque Nacional da Serra Geral por ser bem público.",
+  "titulo_seo": "Usucapião em parque nacional: TRF4 nega",
   "subtitulo": "A 4ª Turma entendeu que imóveis em unidades de conservação de proteção integral não podem ser adquiridos por usucapião.",
   "descricao": "O TRF4 manteve a sentença que negou usucapião de imóvel rural de cerca de 51 mil m² totalmente sobreposto a um parque nacional.",
   "orgao": "TRF4",
@@ -3660,6 +3717,7 @@
  {
   "slug": "tjms-escritura-procuracao-falsa-venda-a-non-domino-nulidade-registro",
   "titulo": "TJMS declara nulo o registro de escritura de venda feita com procuração falsa.",
+  "titulo_seo": "Venda com procuração falsa é nula (TJMS)",
   "subtitulo": "A 5ª Câmara Cível entendeu que venda sem manifestação de vontade dos proprietários é nulidade absoluta, que o tempo não convalida.",
   "descricao": "O TJMS reformou sentença e anulou escritura de compra e venda de imóveis assinada com procurações falsas, em Campo Grande.",
   "orgao": "TJMS",
@@ -3725,6 +3783,7 @@
  {
   "slug": "goiania-liminar-itbi-holding-familiar-integralizacao-antecipa-tema-1348",
   "titulo": "Justiça de Goiânia concede liminar contra ITBI em holding familiar e cita maioria do STF no Tema 1.348.",
+  "titulo_seo": "ITBI em holding familiar: liminar em Goiânia",
   "subtitulo": "A 4ª Vara da Fazenda Pública Municipal suspendeu a cobrança e mandou emitir o documento de não incidência para o registro dos imóveis.",
   "descricao": "Liminar em mandado de segurança afastou, em Goiânia, o ITBI sobre imóveis integralizados ao capital de uma holding familiar.",
   "orgao": "TJGO",
@@ -3788,6 +3847,7 @@
  {
   "slug": "stf-leilao-imovel-rural-familiar-alienacao-fiduciaria-pequena-propriedade",
   "titulo": "STF veda leilão de pequeno imóvel rural familiar dado em alienação fiduciária.",
+  "titulo_seo": "STF veda leilão de pequeno imóvel rural",
   "subtitulo": "O ministro André Mendonça entendeu que a proteção constitucional da pequena propriedade rural não pode ser afastada pela vontade do devedor.",
   "descricao": "O STF invalidou a autorização de leilão extrajudicial de um imóvel rural de pouco mais de 37 hectares oferecido em garantia a uma cooperativa.",
   "orgao": "STF",
@@ -3856,6 +3916,7 @@
  {
   "slug": "stj-uniao-estavel-pos-morte-namoro-qualificado-filho-noivado",
   "titulo": "STJ nega união estável pós-morte baseada em filho em comum e noivado, por falta de intenção atual de constituir família.",
+  "titulo_seo": "União estável pós-morte e namoro (STJ)",
   "subtitulo": "Por maioria, a Terceira Turma manteve a conclusão de que o relacionamento era um namoro qualificado.",
   "descricao": "A Terceira Turma do STJ rejeitou o reconhecimento de união estável após a morte por não ver provada a intenção atual de formar família.",
   "orgao": "STJ",
@@ -3923,6 +3984,7 @@
  {
   "slug": "stj-usucapiao-imovel-heranca-casal-29-anos-permissao-familiar",
   "titulo": "STJ nega usucapião a casal que morou 29 anos em imóvel de herança com permissão da família.",
+  "titulo_seo": "Usucapião negada após 29 anos de posse (STJ)",
   "subtitulo": "A Quarta Turma entendeu que a ocupação por tolerância entre parentes não demonstra posse com intenção de dono.",
   "descricao": "Por unanimidade, a Quarta Turma do STJ manteve a rejeição de usucapião extraordinária de imóvel que integra herança ainda não partilhada.",
   "orgao": "STJ",
@@ -3991,6 +4053,7 @@
  {
   "slug": "stj-airbnb-condominio-tema-1443-repetitivo-suspensao-processos",
   "titulo": "STJ suspende em todo o país processos sobre Airbnb em condomínios até julgar o Tema 1.443, recurso repetitivo ainda sem tese.",
+  "titulo_seo": "Airbnb: STJ suspende processos (Tema 1.443)",
   "subtitulo": "A Segunda Seção vai decidir se a destinação residencial da convenção basta para barrar a locação por curta temporada ou se é preciso proibição expressa.",
   "descricao": "O STJ afetou dois recursos ao rito dos repetitivos e determinou a suspensão nacional dos processos sobre locação de curta temporada em condomínios.",
   "orgao": "STJ",
@@ -4060,6 +4123,7 @@
  {
   "slug": "pl-3367-2024-caucao-locaticia-direito-real-registro-imoveis",
   "titulo": "Projeto de lei no Senado quer tornar a caução locatícia um direito real quando averbada na matrícula do imóvel.",
+  "titulo_seo": "Caução locatícia como direito real (PL 3.367)",
   "subtitulo": "O PL 3.367/2024 aguarda designação de relator na CCJ do Senado.",
   "descricao": "Projeto em tramitação propõe incluir a caução locatícia averbada na matrícula entre os direitos reais do Código Civil.",
   "orgao": "IRIB",
@@ -4105,6 +4169,7 @@
  {
   "slug": "jfrs-ir-valorizacao-bens-heranca-bitributacao-itcmd-mandado-seguranca",
   "titulo": "Justiça Federal do RS afasta IR sobre a valorização de bens transmitidos por herança em mandado de segurança de espólio.",
+  "titulo_seo": "IR sobre valorização de bens da herança",
   "subtitulo": "Para o juiz, a transferência aos herdeiros não gera acréscimo patrimonial ao espólio, e cobrar o imposto seria bitributação em relação ao ITCMD.",
   "descricao": "Sentença da 13ª Vara Federal de Porto Alegre impediu a Receita de exigir IR sobre a diferença entre o valor histórico e o valor de mercado dos bens herdados.",
   "orgao": "Justiça Federal do RS",
@@ -4175,6 +4240,7 @@
  {
   "slug": "tjdft-usufruto-conjunto-clausula-acrescer-itcd-averbacao-duvida-registral",
   "titulo": "TJDFT: sobrevivência do usufruto com cláusula de acrescer pode ser averbada sem comprovar recolhimento de ITCD.",
+  "titulo_seo": "Usufruto com cláusula de acrescer e ITCD",
   "subtitulo": "A 3ª Turma Cível entendeu que o direito de acrescer entre co-usufrutuários não é herança nem doação e, por isso, não exige prova do imposto.",
   "descricao": "Em dúvida registral, o TJDFT afastou a exigência de comprovante de ITCD para averbar a morte de um dos usufrutuários e a manutenção integral do usufruto ao sobrevivente.",
   "orgao": "TJDFT",
@@ -4242,6 +4308,7 @@
  {
   "slug": "tjsp-cgj-cancelamento-hipoteca-arrematacao-exige-intimacao-credor-hipotecario",
   "titulo": "TJSP: cancelar hipoteca após arrematação judicial exige prova de intimação prévia do credor hipotecário.",
+  "titulo_seo": "Cancelar hipoteca após arrematação (TJSP)",
   "subtitulo": "Parecer aprovado na Corregedoria-Geral de Justiça de São Paulo afastou a ideia de que o oficial possa presumir uma intimação tácita.",
   "descricao": "A Corregedoria-Geral da Justiça paulista manteve a recusa de averbar o cancelamento de hipoteca quando o documento apresentado não comprovava a intimação da credora.",
   "orgao": "TJSP",
@@ -4306,6 +4373,7 @@
  {
   "slug": "stj-segunda-secao-banco-credor-fiduciario-obra-atraso-legitimidade",
   "titulo": "STJ: banco que financia a obra como credor fiduciário não responde, por si só, pelo atraso na entrega do imóvel.",
+  "titulo_seo": "Banco credor fiduciário e atraso de obra",
   "subtitulo": "A Segunda Seção uniformizou a divergência entre Terceira e Quarta Turmas e fixou que fiscalizar a obra para liberar o crédito não faz do banco o executor do empreendimento.",
   "descricao": "Em embargos de divergência, a Segunda Seção do STJ decidiu que o banco que atua como agente financeiro em sentido estrito não tem legitimidade para responder por atraso ou vício na obra.",
   "orgao": "STJ",
@@ -4373,6 +4441,7 @@
  {
   "slug": "stj-quarta-turma-colacao-imovel-vendido-netos-doacao-indireta",
   "titulo": "STJ: imóvel passado a netos por escritura de compra e venda, sem prova de pagamento, deve ser levado à colação no inventário.",
+  "titulo_seo": "Imóvel vendido a netos vai à colação (STJ)",
   "subtitulo": "A Quarta Turma tratou o negócio como doação indireta e lembrou que só a declaração expressa do doador dispensa a colação.",
   "descricao": "Netos que herdam por representação precisam colacionar bens recebidos do avô ou da avó, mesmo que a transferência tenha sido feita como compra e venda sem comprovação do preço.",
   "orgao": "STJ",
@@ -4440,6 +4509,7 @@
  {
   "slug": "tjmg-aluguel-area-comum-condominio-repartido-condominos",
   "titulo": "TJMG: aluguel recebido pela locação de área comum de condomínio deve ser repartido entre os condôminos.",
+  "titulo_seo": "Aluguel de área comum é de todos (TJMG)",
   "subtitulo": "A 20ª Câmara Cível manteve a condenação do espólio de quem lucrou com a locação de uma quitinete e da ‘casa do zelador’, mas mandou rever os critérios do cálculo.",
   "descricao": "O TJMG decidiu que o rendimento de áreas registradas como de uso comum pertence a todos os condôminos, na proporção das frações ideais.",
   "orgao": "TJMG",
@@ -4506,6 +4576,7 @@
  {
   "slug": "tjmg-liminar-suspende-reintegracao-posse-cumprimento-sentenca-sem-titulo",
   "titulo": "TJMG (liminar): rejeitar pedido de manutenção de posse não gera, por si só, ordem de desocupação do imóvel.",
+  "titulo_seo": "Manutenção de posse negada não é despejo",
   "subtitulo": "Em decisão provisória, desembargador suspendeu mandado de reintegração expedido na fase de cumprimento de sentença sem comando condenatório expresso.",
   "descricao": "Decisão monocrática do TJMG suspendeu a desocupação de um imóvel porque o título judicial apenas rejeitou o pedido do autor, sem ordenar a entrega do bem.",
   "orgao": "TJMG",
@@ -4573,6 +4644,7 @@
  {
   "slug": "tjrs-penhora-imovel-alienacao-fiduciaria-direitos-aquisitivos-fiador",
   "titulo": "TJRS: penhora de imóvel com alienação fiduciária recai sobre os direitos do devedor, e o banco credor deve ser avisado antes.",
+  "titulo_seo": "Penhora de imóvel em alienação fiduciária",
   "subtitulo": "A 15ª Câmara Cível adequou a penhora de dois imóveis financiados pela Caixa, manteve a averbação na matrícula e mandou oficiar o credor fiduciário.",
   "descricao": "Quando o imóvel está alienado fiduciariamente, o TJRS entendeu que só os direitos aquisitivos do devedor podem ser penhorados, não a propriedade plena.",
   "orgao": "TJRS",
@@ -4647,6 +4719,7 @@
  {
   "slug": "stj-terceira-turma-taxa-individualizacao-matricula-onus-incorporador",
   "titulo": "STJ: taxa de individualização da matrícula é custo do incorporador, e cobrá-la do comprador é abusivo, segundo artigo no ConJur.",
+  "titulo_seo": "Taxa de individualização é do incorporador",
   "subtitulo": "A Terceira Turma decidiu, em maio, que o custo de criar a matrícula da unidade não pode ser repassado ao consumidor; o julgado não tem efeito vinculante.",
   "descricao": "Artigo no ConJur analisa o REsp 2.046.977/SP, em que o STJ considerou nula a cláusula que transfere ao comprador a taxa de individualização da matrícula do imóvel na planta.",
   "orgao": "STJ",
@@ -4721,6 +4794,7 @@
  {
   "slug": "stj-primeira-secao-tema-1432-desapropriacao-momento-avaliacao-indenizacao",
   "titulo": "STJ fixa tese repetitiva (Tema 1432): em desapropriação, a avaliação do imóvel tem prazo-limite e a valorização da obra pública é descontada.",
+  "titulo_seo": "Desapropriação: Tema 1.432 do STJ",
   "subtitulo": "A Primeira Seção definiu o ‘momento básico’ do preço: até 1 ano da ação em desapropriações comuns, 90 dias na reforma agrária e a data da posse na indireta.",
   "descricao": "Em recurso repetitivo, o STJ uniformizou como atualizar o valor da indenização quando a perícia demora e determinou o desconto da valorização causada pela própria obra estatal.",
   "orgao": "STJ",
@@ -4791,6 +4865,7 @@
  {
   "slug": "stj-quarta-turma-doacao-inoficiosa-prescricao-registro-testamento",
   "titulo": "STJ: prazo para anular doação inoficiosa conta do registro do imóvel, e o do testamento só vale depois da morte.",
+  "titulo_seo": "Doação inoficiosa: prazo para anular (STJ)",
   "subtitulo": "A Quarta Turma afastou a data da escritura como marco inicial e disse que, em vida do testador, não há lesão à legítima.",
   "descricao": "O STJ definiu que a prescrição da ação contra doação que excede a parte disponível começa no registro do ato, e que a redução de testamento não pode ser contada da sua lavratura.",
   "orgao": "STJ",
@@ -4858,6 +4933,7 @@
  {
   "slug": "tjgo-usucapiao-compromisso-compra-venda-nao-quitado-interversao-posse",
   "titulo": "TJGO reconhece usucapião de imóvel que nunca foi quitado, por família que construiu a casa e pagou o IPTU.",
+  "titulo_seo": "Usucapião de imóvel não quitado (TJGO)",
   "subtitulo": "A 7ª Câmara Cível entendeu que a posse nascida de um compromisso de compra e venda pode mudar de natureza com o tempo.",
   "descricao": "Por unanimidade, o TJGO reformou sentença e reconheceu a usucapião de imóvel em Goiânia cujo compromisso de compra e venda não foi integralmente pago.",
   "orgao": "TJGO",
@@ -4921,6 +4997,7 @@
  {
   "slug": "tjsp-itbi-integralizacao-capital-imobiliaria-imunidade-15-camara-direito-publico",
   "titulo": "TJSP aplica Tema 1.348 do STF e afasta ITBI cobrado pela capital sobre imóvel usado no capital de imobiliária.",
+  "titulo_seo": "ITBI e capital de imobiliária: Tema 1.348",
   "subtitulo": "A 15ª Câmara de Direito Público decidiu, por unanimidade, que a imunidade na integralização de capital não depende da atividade da empresa.",
   "descricao": "O TJSP reconheceu a imunidade de ITBI na transferência de imóvel para formar o capital de uma empresa do setor imobiliário, aplicando tese do STF.",
   "orgao": "TJSP",
@@ -4983,6 +5060,7 @@
  {
   "slug": "stj-quarta-turma-taxa-geral-lazer-possuidor-nao-proprietario-isonomia",
   "titulo": "STJ: condomínio não pode cobrar \"taxa geral de lazer\" só de quem ocupa a unidade sem ser dono.",
+  "titulo_seo": "Taxa de lazer só para inquilino? STJ veda",
   "subtitulo": "A Quarta Turma entendeu que a condição de locatário, cessionário ou comodatário, por si só, não justifica cobrança extra pelo uso das áreas comuns.",
   "descricao": "O STJ considerou ilegal a taxa prevista em regimento interno apenas para possuidores não proprietários, por ofensa à isonomia e ao art. 1.339 do Código Civil.",
   "orgao": "STJ",
@@ -5052,6 +5130,7 @@
  {
   "slug": "stj-segunda-turma-iptu-proprietario-registral-posse-transferida-instrumento-particular",
   "titulo": "STJ: proprietário que transferiu a posse por contrato particular, sem registro, ainda pode ser cobrado pelo IPTU.",
+  "titulo_seo": "IPTU: dono no registro ainda pode ser cobrado",
   "subtitulo": "A Segunda Turma afirmou que avisar a prefeitura sobre a transferência da posse não retira do dono registral a legitimidade para responder pelo imposto.",
   "descricao": "Em execução fiscal de IPTU, o STJ entendeu que a transferência particular da posse, mesmo comunicada ao município, não afasta a responsabilidade do proprietário que consta no registro.",
   "orgao": "STJ",
@@ -5120,6 +5199,7 @@
  {
   "slug": "stj-terceira-turma-acao-sonegados-antes-encerramento-inventario-resistencia-colacao",
   "titulo": "STJ: ação de sonegados pode ser proposta antes de encerrar o inventário se herdeiros resistem à colação.",
+  "titulo_seo": "Ação de sonegados antes do fim do inventário",
   "subtitulo": "A Terceira Turma entendeu que a resistência inequívoca das herdeiras em levar os bens ao inventário já gera interesse processual.",
   "descricao": "O STJ admitiu ação de sonegados contra herdeiras antes do fim do inventário, quando a recusa em colacionar imóveis ficou clara na contestação.",
   "orgao": "STJ",
@@ -5188,6 +5268,7 @@
  {
   "slug": "tjpr-integralizacao-capital-imoveis-casal-comunhao-universal-conjuge-nao-socio-escritura-publica",
   "titulo": "TJPR: imóveis do casal levados ao capital de empresa exigem escritura pública quando só um dos cônjuges é sócio.",
+  "titulo_seo": "Imóvel do casal no capital exige escritura",
   "subtitulo": "A 18ª Câmara Cível entendeu que a anuência do cônjuge não sócio no contrato social não substitui a escritura para transferir a sua parte.",
   "descricao": "Em dúvida registral, o TJPR manteve a exigência de escritura pública para integralizar capital com imóveis comuns, no regime de comunhão universal, quando o cônjuge não é sócio.",
   "orgao": "TJPR",
@@ -5256,6 +5337,7 @@
  {
   "slug": "londrina-rescisao-compra-terreno-retencao-10-por-cento-valor-pago-sumula-543",
   "titulo": "Justiça de Londrina limita a 10% do valor já pago a retenção em desistência de compra de terreno.",
+  "titulo_seo": "Desistência de terreno: retenção de 10%",
   "subtitulo": "A 6ª Vara Cível afastou a multa sobre o preço total do imóvel e aplicou o Código Civil, por não ver relação de consumo.",
   "descricao": "Em sentença noticiada pelo Registro de Imóveis do Brasil, o juízo mandou reter só 10% dos R$ 210 mil pagos por compradora que desistiu de terreno de R$ 650 mil.",
   "orgao": "6ª Vara Cível de Londrina (PR)",
@@ -5297,6 +5379,7 @@
  {
   "slug": "stj-terceira-turma-ex-conjuge-filhos-imovel-incomunicavel-sem-aluguel",
   "titulo": "STJ: ex-cônjuge que mora com os filhos em imóvel só do outro não precisa pagar aluguel.",
+  "titulo_seo": "Ex-cônjuge com filhos não paga aluguel (STJ)",
   "subtitulo": "A Terceira Turma entendeu que a moradia dos filhos comuns afasta o uso exclusivo e o enriquecimento sem causa, mesmo quando o imóvel é incomunicável.",
   "descricao": "O STJ afastou a cobrança de aluguel de ex-mulher que vive com os filhos na casa comprada pelo ex-marido antes do casamento.",
   "orgao": "STJ",
@@ -5362,6 +5445,7 @@
  {
   "slug": "stj-segunda-secao-taxa-fruicao-lote-nao-edificado-vista-gallotti",
   "titulo": "STJ: Segunda Seção começa a julgar taxa de fruição em desistência de lote sem construção; julgamento suspenso por vista.",
+  "titulo_seo": "Taxa de fruição em lote sem construção",
   "subtitulo": "Relator e outro ministro votaram contra conhecer dos embargos da construtora; a ministra Isabel Gallotti pediu vista e o julgamento será retomado em data indefinida.",
   "descricao": "Em julgamento ainda não concluído, a Segunda Seção do STJ analisa se cabe cobrar taxa de fruição após a rescisão de compra de lote não edificado.",
   "orgao": "STJ",
@@ -5430,6 +5514,7 @@
  {
   "slug": "stj-primeira-secao-parque-marumbi-indenizacao-comprador-apos-restricao-ambiental",
   "titulo": "STJ: quem compra imóvel depois de restrição ambiental presume-se ter pago preço reduzido e não tem direito a indenização.",
+  "titulo_seo": "Restrição ambiental e indenização (STJ)",
   "subtitulo": "A Primeira Seção rejeitou embargos de madeireira que buscava manter indenização por limitações do Parque do Marumbi (PR), aplicando o Tema 1.004.",
   "descricao": "O STJ manteve a rescisão de decisão que concedera indenização a madeireira que adquiriu terras já afetadas pela criação de parque estadual.",
   "orgao": "STJ",
@@ -5494,6 +5579,7 @@
  {
   "slug": "tjrj-reversao-doacao-clausula-resolutiva-morte-donatario-sem-novo-itcmd",
   "titulo": "TJRJ: reversão de doação de imóvel por morte do donatário não exige novo pagamento de ITCMD para averbar.",
+  "titulo_seo": "Reversão de doação sem novo ITCMD (TJRJ)",
   "subtitulo": "O Conselho da Magistratura entendeu que o cumprimento de cláusula resolutiva já prevista não é nova transmissão e, por isso, não gera novo fato gerador do imposto.",
   "descricao": "Em dúvida registral, o TJRJ afastou a exigência de comprovante de ITCMD para averbar a volta do imóvel ao doador após a morte do donatário.",
   "orgao": "TJRJ",
@@ -5561,6 +5647,7 @@
  {
   "slug": "tjsp-csm-consorcio-alienacao-fiduciaria-prova-constituicao-grupo-registro",
   "titulo": "TJSP: registro de imóvel comprado por consórcio com alienação fiduciária exige prova de que o grupo foi regularmente constituído.",
+  "titulo_seo": "Imóvel de consórcio: exigência no registro",
   "subtitulo": "O Conselho Superior da Magistratura manteve a exigência do registrador, por causa do patrimônio de afetação do grupo de consórcio.",
   "descricao": "Em dúvida inversa, o CSM/TJSP entendeu que a primeira assembleia comprova a constituição do grupo e é necessária para registrar a garantia fiduciária.",
   "orgao": "TJSP",
@@ -5628,6 +5715,7 @@
  {
   "slug": "stj-terceira-turma-condominio-responde-furto-porteiro-liberou-acesso",
   "titulo": "STJ: condomínio pode responder por furto em apartamento quando falha da portaria facilita o crime.",
+  "titulo_seo": "Condomínio responde por furto (STJ)",
   "subtitulo": "A Terceira Turma manteve a condenação de um condomínio do Rio de Janeiro, depois que um funcionário liberou a entrada dos criminosos sem autorização dos moradores.",
   "descricao": "Por unanimidade, o STJ afirmou que o condomínio, em regra, não responde por furtos, mas responde quando o preposto da segurança contribui para o crime com conduta negligente ou imprudente.",
   "orgao": "STJ",
@@ -5696,6 +5784,7 @@
  {
   "slug": "tjgo-uniao-estavel-encerrada-2019-quatro-anos-antes-da-morte-perspectiva-genero",
   "titulo": "Justiça de Goiás reconhece fim de união estável quatro anos antes da morte da companheira.",
+  "titulo_seo": "Fim da união estável antes da morte (TJGO)",
   "subtitulo": "Sentença aplicou o Protocolo para Julgamento com Perspectiva de Gênero do CNJ e afastou o pedido de reconhecimento do vínculo até o falecimento.",
   "descricao": "A Justiça goiana reconheceu a união entre 1984 e meados de 2019 e declarou sua dissolução, rejeitando o pedido do ex-companheiro de estender o vínculo até a morte, em 2023.",
   "orgao": "TJGO",
@@ -5738,6 +5827,7 @@
  {
   "slug": "tjsc-deserdacao-filha-adotiva-conflitos-adolescencia-nula-sao-bento-do-sul",
   "titulo": "Justiça de SC declara nula deserdação de filha adotiva por conflitos ocorridos na adolescência.",
+  "titulo_seo": "Deserdação de filha adotiva é anulada (SC)",
   "subtitulo": "O juízo de São Bento do Sul considerou insuficientes as provas de agressões registradas em boletins de 2005 e manteve a filha como herdeira.",
   "descricao": "A 2ª Vara Cível de São Bento do Sul anulou a cláusula testamentária que excluía a filha adotiva da herança da mãe, falecida em 2024.",
   "orgao": "TJSC",
@@ -5780,6 +5870,7 @@
  {
   "slug": "trf2-rerct-heranca-exterior-cargo-conjuge-reinclusao-contribuinte",
   "titulo": "TRF-2 mantém contribuinte no programa de regularização de herança no exterior, apesar de cargo do cônjuge.",
+  "titulo_seo": "Herança no exterior e RERCT (TRF-2)",
   "subtitulo": "A 4ª Turma Especializada negou, por unanimidade, a apelação da União: o vínculo conjugal não pode ser fundamento absoluto de exclusão.",
   "descricao": "O tribunal entendeu que a restrição do art. 11 da Lei 13.254/2016 deve ser lida conforme sua finalidade, diante de recursos de origem hereditária e anteriores ao cargo do cônjuge.",
   "orgao": "TRF-2",
@@ -5848,6 +5939,7 @@
  {
   "slug": "tjsc-papanduva-condenado-omitir-filha-divorcio-extrajudicial-falsidade-ideologica",
   "titulo": "Justiça de SC condena homem que omitiu a existência de filha menor para fazer divórcio em cartório.",
+  "titulo_seo": "Omitir filha no divórcio em cartório é crime",
   "subtitulo": "A Vara Única de Papanduva apontou omissão consciente em escritura pública; a presença de filho incapaz impede o divórcio extrajudicial.",
   "descricao": "Homem foi condenado por falsidade ideológica por declarar que o casal não tinha filhos, o que permitiria o divórcio direto no cartório.",
   "orgao": "TJSC",
@@ -5911,6 +6003,7 @@
  {
   "slug": "tjmg-carta-arrematacao-conjuge-nao-executado-preferencia-registro-gravames-outros-juizos",
   "titulo": "TJMG: cônjuge não executado que arremata imóvel comum tem título sujeito a registro, mas a dúvida registral não cancela penhoras de outros juízos.",
+  "titulo_seo": "Cônjuge arremata imóvel comum (TJMG)",
   "subtitulo": "A 2ª Câmara Cível entendeu que a arrematação pelo cônjuge, no exercício da preferência, não é remição e que gravames de outros processos exigem pedido próprio.",
   "descricao": "Em dúvida registral inversa, o TJMG decidiu que a carta de arrematação de bem comum adquirido pelo cônjuge não executado deve ser registrada, sem cancelar gravames determinados por outros juízos.",
   "orgao": "TJMG",
@@ -5979,6 +6072,7 @@
  {
   "slug": "tjrs-usucapiao-imovel-autarquia-municipal-demhab-bem-publico-detencao-precaria",
   "titulo": "TJRS: imóvel registrado em nome de autarquia municipal não pode ser usucapido, mesmo com ocupação prolongada.",
+  "titulo_seo": "Imóvel de autarquia não se usucape (TJRS)",
   "subtitulo": "A 19ª Câmara Cível aplicou a vedação constitucional à usucapião de bens públicos e afastou a tese de função social da propriedade e moradia.",
   "descricao": "O TJRS manteve a improcedência de usucapião extraordinária sobre imóvel de autarquia municipal de habitação, por considerar a ocupação mera detenção precária.",
   "orgao": "TJRS",
@@ -6048,6 +6142,7 @@
  {
   "slug": "tjsp-csm-carta-adjudicacao-compulsoria-titulos-sucessorios-estado-civil-continuidade-araras",
   "titulo": "TJSP: carta de adjudicação compulsória está sujeita à qualificação registral e exige registro prévio de títulos sucessórios.",
+  "titulo_seo": "Adjudicação compulsória e registro (TJSP)",
   "subtitulo": "O Conselho Superior da Magistratura manteve a recusa de registro e citou os princípios da continuidade e da especialidade subjetiva.",
   "descricao": "Em dúvida registral de Araras, o CSM/SP negou provimento ao recurso e manteve a exigência de registro prévio dos títulos sucessórios e de averbação do estado civil dos proprietários.",
   "orgao": "TJSP",
@@ -6112,6 +6207,7 @@
  {
   "slug": "tjsc-penha-inventariante-removida-descumprimento-ordens-judiciais-imovel-abandonado",
   "titulo": "Justiça de SC remove inventariante por descumprir ordens judiciais e por má administração de bens do espólio.",
+  "titulo_seo": "Inventariante removida por má gestão (SC)",
   "subtitulo": "A 1ª Vara de Penha nomeou uma das filhas do falecido como nova inventariante e deu cinco dias para a entrega de bens, documentos e chaves.",
   "descricao": "O TJSC removeu a inventariante de um espólio por falta de avaliação dos bens, débito tributário sem comprovação de regularização e imóvel sem conservação.",
   "orgao": "TJSC",
@@ -6167,6 +6263,7 @@
  {
   "slug": "stj-segunda-secao-notificacao-eletronica-mora-devedor-fiduciante-relevancia",
   "titulo": "STJ: notificação por meio eletrônico basta para provar a mora do devedor em alienação fiduciária, sem prova de leitura.",
+  "titulo_seo": "Notificação eletrônica prova a mora (STJ)",
   "subtitulo": "A Segunda Seção reafirmou jurisprudência, em regime de relevância, e fixou três teses sobre o envio de e-mail e outros meios digitais ao devedor fiduciante.",
   "descricao": "O STJ decidiu que a notificação extrajudicial eletrônica comprova a mora do devedor fiduciante se o envio ao endereço indicado por ele for demonstrado.",
   "orgao": "STJ",
@@ -6240,6 +6337,7 @@
  {
   "slug": "stj-terceira-turma-usucapiao-area-submersa-reservatorio-lajeado-bem-publico",
   "titulo": "STJ: terreno submerso por reservatório de hidrelétrica, desapropriado e público, não pode ser usucapido.",
+  "titulo_seo": "Área de reservatório não se usucape (STJ)",
   "subtitulo": "A Terceira Turma negou, por unanimidade, o recurso de concessionária que alegava mais de 20 anos de posse da área inundada pela usina de Lajeado, em Palmas/TO.",
   "descricao": "A Terceira Turma do STJ manteve a impossibilidade de usucapião de área inundada pelo reservatório da UHE Lajeado, por ser bem público.",
   "orgao": "STJ",
@@ -6309,6 +6407,7 @@
  {
   "slug": "tjdft-poder-familiar-nao-gera-responsabilidade-divida-condominial-imovel-menor-usufruto",
   "titulo": "TJDFT: poder familiar, por si só, não torna a mãe responsável por dívida de condomínio de imóvel do filho menor.",
+  "titulo_seo": "Condomínio de imóvel do filho: mãe responde?",
   "subtitulo": "A 2ª Turma Cível manteve a exclusão da mãe da execução de taxas de imóvel doado a adolescente, com usufruto só em favor do pai.",
   "descricao": "O TJDFT decidiu que administrar os bens do filho menor não responsabiliza automaticamente a mãe pelas despesas condominiais do imóvel dele.",
   "orgao": "TJDFT",
@@ -6373,6 +6472,7 @@
  {
   "slug": "tjsp-mutuo-bancario-nao-altera-prazo-entrega-incorporadora-multa-danos-morais",
   "titulo": "TJSP: contrato de financiamento com a Caixa não prorroga o prazo de entrega do imóvel; incorporadora é condenada por atraso.",
+  "titulo_seo": "Financiamento não adia entrega do imóvel",
   "subtitulo": "Sentença de primeira instância em São Paulo aplicou a multa de 1% ao mês prevista no contrato e fixou R$ 10 mil de danos morais para o casal comprador.",
   "descricao": "Juiz paulista decidiu que o mútuo bancário é autônomo e não amplia o prazo fixado entre comprador e incorporadora.",
   "orgao": "TJSP",
@@ -6440,6 +6540,7 @@
  {
   "slug": "stj-corte-especial-tema-1039-prescricao-seguro-habitacional-sfh-mediacao-adiamento",
   "titulo": "STJ: julgamento sobre prescrição do seguro habitacional do SFH é adiado de novo e pode ir à mediação.",
+  "titulo_seo": "Seguro habitacional do SFH: Tema 1.039",
   "subtitulo": "A Corte Especial discute o Tema 1.039 desde 2024; presidente sugeriu levar o tema ao Cejusc, e a próxima sessão está marcada para 18 de novembro.",
   "descricao": "O STJ adiou a retomada do Tema 1.039 sobre prescrição da indenização do seguro habitacional do SFH e cogita mediação.",
   "orgao": "STJ",
@@ -6506,6 +6607,7 @@
  {
   "slug": "trf1-coproprietario-preferencia-arrematacao-nao-autoriza-adjudicacao-antecipada-execucao-fiscal",
   "titulo": "TRF-1: preferência do coproprietário só vale na arrematação, e não autoriza adjudicação antes do leilão.",
+  "titulo_seo": "Coproprietário e preferência no leilão",
   "subtitulo": "A 7ª Turma negou pedido de coproprietário para ficar com imóveis penhorados em execução fiscal sem passar pela hasta pública.",
   "descricao": "O TRF-1 decidiu que o direito de preferência do coproprietário deve ser exercido na arrematação, em igualdade com os demais licitantes.",
   "orgao": "TRF-1",
@@ -6572,6 +6674,7 @@
  {
   "slug": "tjgo-tabela-price-revisional-deposito-judicial-nao-substitui-parcelas-incorporadora",
   "titulo": "TJGO: ação sobre Tabela Price não autoriza trocar o pagamento das parcelas por depósito judicial.",
+  "titulo_seo": "Tabela Price: depósito não troca parcela",
   "subtitulo": "Duas câmaras cíveis revogaram depósitos em ações de compradores contra incorporadoras em Aparecida de Goiânia; as decisões citam a Súmula 84 do tribunal.",
   "descricao": "Desembargadores do TJGO entenderam que questionar a Tabela Price em juízo não substitui o pagamento direto das parcelas às incorporadoras.",
   "orgao": "TJGO",
@@ -6636,6 +6739,7 @@
  {
   "slug": "tjsp-herdeiros-so-respondem-divida-tributaria-apos-partilha-espolio-execucao-fiscal-rio-claro",
   "titulo": "TJSP: herdeiros só respondem por dívida tributária do falecido após a partilha, e até o limite da herança recebida.",
+  "titulo_seo": "Herdeiro e dívida tributária do falecido",
   "subtitulo": "A 14ª Câmara de Direito Público excluiu herdeiros de execução fiscal de Rio Claro enquanto não houver partilha; quem responde é o espólio.",
   "descricao": "O TJSP decidiu que, antes da partilha, a dívida tributária do falecido deve ser cobrada do espólio, e não diretamente dos herdeiros.",
   "orgao": "TJSP",
@@ -6702,6 +6806,7 @@
  {
   "slug": "tjmt-peixoto-de-azevedo-divorcio-liminar-independe-partilha-previa-bens-ec-66",
   "titulo": "Justiça de Mato Grosso decreta divórcio liminar a pedido de um dos cônjuges, sem esperar a partilha de bens.",
+  "titulo_seo": "Divórcio liminar sem partilha prévia (MT)",
   "subtitulo": "A 1ª Vara de Peixoto de Azevedo reconheceu o divórcio como direito potestativo; partilha, guarda e alimentos seguem seu curso.",
   "descricao": "Decisão de 1º grau em Mato Grosso decretou divórcio liminarmente, sem concordância da outra parte nem definição prévia da partilha.",
   "orgao": "TJMT",
@@ -6766,6 +6871,7 @@
  {
   "slug": "stf-adpf-1185-1241-escusas-absolutorias-art-181-codigo-penal-violencia-patrimonial-familiares-modulacao",
   "titulo": "STF afasta imunidade penal em crimes patrimoniais entre familiares; modulação dos efeitos fica para 18 de novembro.",
+  "titulo_seo": "Crime patrimonial entre familiares: STF",
   "subtitulo": "Plenário considerou incompatíveis com a Constituição os arts. 181 e 182 do Código Penal; resultado ainda não foi proclamado.",
   "descricao": "O STF decidiu por unanimidade afastar as escusas absolutórias para crimes patrimoniais entre familiares, mas a proclamação do resultado foi suspensa.",
   "orgao": "STF",
@@ -6831,6 +6937,7 @@
  {
   "slug": "tjgo-placas-solares-condominio-beneficio-util-maioria-simples-segunda-convocacao",
   "titulo": "TJGO: placas solares em condomínio são benfeitoria útil e podem ser aprovadas por maioria simples.",
+  "titulo_seo": "Placas solares no condomínio: maioria simples",
   "subtitulo": "A 5ª Câmara Cível validou a assembleia que aprovou o sistema fotovoltaico e os contratos decorrentes, afastando o quórum de dois terços.",
   "descricao": "O TJGO considerou que painéis solares instalados sobre coberturas já existentes não exigem aprovação de dois terços dos condôminos.",
   "orgao": "TJGO",
@@ -6899,6 +7006,7 @@
  {
   "slug": "trf2-minha-casa-minha-vida-jacarepagua-invasoes-uniao-municipio-banco-do-brasil-moradia",
   "titulo": "TRF-2 mantém ordem para União, Prefeitura do Rio e Banco do Brasil garantirem moradia no Minha Casa, Minha Vida.",
+  "titulo_seo": "Minha Casa, Minha Vida em Jacarepaguá",
   "subtitulo": "A 5ª Turma Especializada negou os recursos em ação do MPF sobre unidades ocupadas irregularmente em conjunto habitacional de Jacarepaguá.",
   "descricao": "O TRF-2 manteve sentença que exige atuação conjunta de União, município e BB para famílias impedidas de ocupar unidades do programa.",
   "orgao": "TRF-2",
@@ -6967,6 +7075,7 @@
  {
   "slug": "trf4-alienacao-fiduciaria-sfh-purga-mora-apos-averbacao-consolidacao-preferencia-segundo-leilao",
   "titulo": "TRF-4: depois da consolidação na matrícula, o devedor fiduciante não pode mais purgar a mora, só exercer a preferência.",
+  "titulo_seo": "Purga da mora após a consolidação (TRF-4)",
   "subtitulo": "A 12ª Turma aplicou a Lei 13.465/2017 e o Tema 1.288 do STJ em financiamento do SFH e negou pedido de renegociação imposta ao banco.",
   "descricao": "O TRF-4 decidiu que, averbada a consolidação da propriedade fiduciária, resta ao devedor a preferência até o segundo leilão.",
   "orgao": "TRF-4",
@@ -7036,6 +7145,7 @@
  {
   "slug": "tjdft-doacao-imovel-curatelado-alvara-judicial-vedacao-curador-intencao-anterior-interdicao",
   "titulo": "TJDFT: curador não pode doar bem do curatelado nem com alvará, mesmo que a intenção seja anterior à interdição.",
+  "titulo_seo": "Curador não pode doar bem do curatelado",
   "subtitulo": "A 7ª Turma Cível negou autorização para doar quota-parte de imóvel e afirmou que o rascunho de escritura não prova a vontade do curatelado.",
   "descricao": "O TJDFT manteve a negativa de alvará para doação de bem do curatelado, por vedação legal e falta de vantagem concreta.",
   "orgao": "TJDFT",
@@ -7103,6 +7213,7 @@
  {
   "slug": "tjpr-duvida-registral-imovel-rural-aquisicao-estrangeira-sem-autorizacao-incra-venda-a-brasileiros",
   "titulo": "TJPR: venda de imóvel rural a brasileiros pode ser registrada mesmo que a compra anterior por estrangeira não tivesse autorização do Incra.",
+  "titulo_seo": "Imóvel rural de estrangeira e registro",
   "subtitulo": "A 17ª Câmara Cível deu provimento à apelação em dúvida registral e afastou o óbice por quebra de continuidade.",
   "descricao": "O TJPR entendeu que o registro anterior segue eficaz enquanto não cancelado e que a venda a brasileiros pode ser registrada.",
   "orgao": "TJPR",
@@ -7170,6 +7281,7 @@
  {
   "slug": "tjsc-porto-uniao-testamento-valido-excesso-legitima-apurado-no-inventario",
   "titulo": "Testamento é mantido como válido em Porto União (SC), mas eventual excesso sobre a legítima será apurado no inventário.",
+  "titulo_seo": "Testamento válido e excesso da legítima",
   "subtitulo": "A 2ª Vara Cível rejeitou a anulação do testamento público que dividiu imóveis entre seis filhos e remeteu ao inventário a conta de uma possível violação da parte reservada aos herdeiros.",
   "descricao": "Decisão de 1º grau em Santa Catarina manteve um testamento público, mas deixou claro que validade não significa que todas as partilhas respeitem a legítima.",
   "orgao": "TJSC",
@@ -7235,6 +7347,7 @@
  {
   "slug": "stj-terceira-turma-reintegracao-posse-fazenda-ex-companheiro-esbulho-resp-2231245",
   "titulo": "STJ mantém reintegração de posse de homem impedido por ex-companheira de voltar à fazenda onde vivia.",
+  "titulo_seo": "Reintegração de posse entre ex-companheiros",
   "subtitulo": "A Terceira Turma, por unanimidade, afirmou que o reconhecimento de união estável não impede ação possessória entre conviventes e que a discussão sobre partilha não condiciona a análise da posse.",
   "descricao": "O STJ entendeu que impedir o retorno do antigo convivente ao imóvel rural caracterizou esbulho, independentemente da futura partilha.",
   "orgao": "STJ",
@@ -7300,6 +7413,7 @@
  {
   "slug": "tjsp-itaquera-vicio-estrutural-infiltracoes-rescisao-locacao-culpa-locador-despejo-negado",
   "titulo": "TJSP: infiltrações e vícios ocultos levam à rescisão da locação por culpa do locador e ao fim do pedido de despejo.",
+  "titulo_seo": "Infiltração rescinde locação (TJSP)",
   "subtitulo": "Sentença da 4ª Vara Cível de Itaquera negou o despejo, reconheceu o direito de a inquilina reter aluguéis e condenou a locadora a pagar R$ 7 mil de caução e multa.",
   "descricao": "Em São Paulo, a Justiça entendeu que defeitos estruturais ocultos do imóvel configuram descumprimento dos deveres do locador.",
   "orgao": "TJSP",
@@ -7367,6 +7481,7 @@
  {
   "slug": "stj-corte-especial-vgbl-nao-e-heranca-fora-do-inventario-colacao-resp-1676801",
   "titulo": "STJ: valores de VGBL pagos ao beneficiário após a morte do titular não são herança e ficam fora do inventário.",
+  "titulo_seo": "VGBL não é herança, decide o STJ",
   "subtitulo": "A Corte Especial, por maioria, entendeu que o plano na fase de acumulação tem natureza de seguro e que o beneficiário recebe por direito próprio, sem colação.",
   "descricao": "O STJ uniformizou entre as Turmas o tratamento do VGBL na sucessão, alinhando-se ao entendimento do STF sobre o ITCMD.",
   "orgao": "STJ",
@@ -7435,6 +7550,7 @@
  {
   "slug": "irib-mutirao-paraiba-assuncao-programa-terras-do-brasil-regularizacao-fundiaria",
   "titulo": "Mutirão em Assunção (PB) é o primeiro a aplicar o Programa Terras do Brasil e prevê atender 250 famílias.",
+  "titulo_seo": "Programa Terras do Brasil: mutirão na PB",
   "subtitulo": "Estado, município e Ministério do Desenvolvimento Agrário unem esforços para regularizar terras públicas estaduais ocupadas por agricultores familiares.",
   "descricao": "Iniciativa na Paraíba coloca em prática a cooperação entre União, Estado e município prevista no programa federal de regularização fundiária.",
   "orgao": "IRIB",
@@ -7477,6 +7593,7 @@
  {
   "slug": "tjdft-colacao-doacao-bisneto-nao-herdeiro-necessario-parte-disponivel-doacao-inoficiosa",
   "titulo": "TJDFT: doação a bisneto, sem herdeiro necessário nessa condição, não vai à colação, mas pode ser examinada como doação inoficiosa.",
+  "titulo_seo": "Doação a bisneto e colação (TJDFT)",
   "subtitulo": "A 3ª Turma Cível afastou a colação de um imóvel doado ao bisneto, aplicou a regra do art. 2.005 do Código Civil e deixou ao juízo do inventário verificar se a doação passou da parte disponível.",
   "descricao": "Tribunal do DF distinguiu colação (igualar legítimas) de doação inoficiosa (excesso sobre a parte disponível) em inventário com doação a descendente de grau mais distante.",
   "orgao": "TJDFT",
@@ -7545,6 +7662,7 @@
  {
   "slug": "tjrs-alienacao-fiduciaria-intimacao-edital-sem-esgotar-diligencias-suspensao-mantida-consolidacao-averbada",
   "titulo": "TJRS: intimação por edital na alienação fiduciária exige esgotar a busca pessoal do devedor, mas consolidação já averbada não é desfeita em liminar.",
+  "titulo_seo": "Alienação fiduciária: intimação por edital",
   "subtitulo": "A 19ª Câmara Cível manteve em parte a suspensão de atos de expropriação de imóvel, por falhas na intimação para purgar a mora, e deixou o desfazimento da consolidação para o mérito da ação.",
   "descricao": "Decisão do TJRS reafirma que o edital é medida excepcional na execução extrajudicial da alienação fiduciária e limita o alcance da tutela de urgência após a averbação da consolidação.",
   "orgao": "TJRS",
@@ -7613,6 +7731,7 @@
  {
   "slug": "tjsp-csm-escritura-compra-venda-casamento-exterior-regime-bens-averbacao-registro-civil-jaguariuna",
   "titulo": "TJSP (CSM): escritura de compra e venda com casados no exterior exige regime de bens definido no registro civil antes do registro do imóvel.",
+  "titulo_seo": "Casamento no exterior e compra de imóvel",
   "subtitulo": "O Conselho Superior da Magistratura manteve a recusa do registro porque as transcrições dos casamentos feitos na China e na França não diziam qual era o regime de bens.",
   "descricao": "Em dúvida registral de Jaguariúna (SP), o TJSP afirmou que o regime de bens de casados no exterior não pode ser presumido e deve constar do registro civil.",
   "orgao": "TJSP",
@@ -7678,6 +7797,7 @@
  {
   "slug": "tjsc-condominio-indenizar-restaurante-fechamento-forcado-abuso-direito-caixa-gordura-palhoca",
   "titulo": "TJSC condena condomínio a indenizar restaurante por abuso de direito ao impedir correção de problema nas áreas comuns e forçar o fechamento.",
+  "titulo_seo": "Condomínio indeniza restaurante (TJSC)",
   "subtitulo": "A 7ª Câmara Civil manteve a condenação, reduzindo o período de lucros cessantes de 14 para oito meses, após o condomínio recusar proposta de solução técnica e aplicar multas e restrições.",
   "descricao": "Decisão do TJSC reconhece que o condomínio responde por prejuízos quando, em vez de sanar falha das áreas comuns, adota medidas que levam ao encerramento de atividade em unidade comercial.",
   "orgao": "TJSC",
@@ -7743,6 +7863,7 @@
  {
   "slug": "tjrs-torres-liminar-multipropriedade-cota-hotel-suspende-parcelas-pedido-rescisao-sumula-543",
   "titulo": "TJRS (liminar): comprador de cota de hotel em multipropriedade que pede rescisão tem parcelas e encargos suspensos.",
+  "titulo_seo": "Multipropriedade: parcelas suspensas (TJRS)",
   "subtitulo": "Em Torres (RS), a juíza negou a rescisão imediata do contrato, mas mandou suspender as cobranças e proibiu a negativação enquanto o processo discute quanto será devolvido.",
   "descricao": "Em decisão liminar, a 2ª Vara Cível de Torres/RS suspendeu parcelas e encargos de uma cota de multipropriedade após a notificação de desistência dos compradores, deixando para a sentença o valor a restituir.",
   "orgao": "TJRS",
@@ -7815,6 +7936,7 @@
  {
   "slug": "tjsc-bem-de-familia-apartamento-hipoteca-divida-empresarial-prova-beneficio-familia-tema-1261",
   "titulo": "TJSC: apartamento dado em hipoteca por dívida de empresa é impenhorável se o credor não prova que a família se beneficiou.",
+  "titulo_seo": "Bem de família hipotecado por dívida de empresa",
   "subtitulo": "A 8ª Câmara Civil aplicou o Tema 1.261 do STJ, reconheceu o imóvel como bem de família e afastou também os honorários fixados após a rejeição da impugnação.",
   "descricao": "Tribunal catarinense entendeu que cabia à credora demonstrar que a dívida da empresa reverteu em proveito da entidade familiar, o que não ocorreu no caso.",
   "orgao": "TJSC",
@@ -7883,6 +8005,7 @@
  {
   "slug": "tjdft-penhora-direitos-heranca-renuncia-devedor-carater-preventivo-registro-imoveis-inventario",
   "titulo": "TJDFT mantém penhora de direitos sobre herança a que o devedor havia renunciado, por considerá-la medida preventiva.",
+  "titulo_seo": "Renúncia à herança e penhora (TJDFT)",
   "subtitulo": "A 1ª Turma Cível afirmou que a penhora não reconhece fraude nem anula a renúncia: apenas evita que o patrimônio se reduza antes do fim da cobrança de uma dívida de R$ 134,5 mil.",
   "descricao": "Tribunal do DF manteve a penhora de direitos hereditários e o registro da medida nos imóveis do inventário, sem decidir sobre fraude à execução.",
   "orgao": "TJDFT",
@@ -7947,6 +8070,7 @@
  {
   "slug": "tjpr-indignidade-feminicidio-marido-sem-meacao-bens-herdados-pela-esposa-art-1814",
   "titulo": "TJPR: marido condenado por feminicídio perde a meação dos bens que a esposa herdou dos pais.",
+  "titulo_seo": "Feminicídio e perda da meação (TJPR)",
   "subtitulo": "A 12ª Câmara Cível, em ação declaratória de indignidade, interpretou o art. 1.814, I, do Código Civil pela finalidade ética e afastou a vantagem patrimonial indireta.",
   "descricao": "Tribunal paranaense afastou o direito do viúvo condenado à metade do patrimônio que a vítima recebeu de seus pais, com base na indignidade.",
   "orgao": "TJPR",
@@ -7992,6 +8116,7 @@
  {
   "slug": "stj-terceira-turma-divorcio-sem-pacto-antenupcial-certidao-comunhao-universal-nao-basta-comunhao-parcial",
   "titulo": "STJ: certidão que menciona comunhão universal não substitui pacto antenupcial, e vale a comunhão parcial no divórcio.",
+  "titulo_seo": "Sem pacto antenupcial, vale comunhão parcial",
   "subtitulo": "A 3ª Turma negou recurso em caso do Amapá e afirmou que escolher regime diferente do legal exige escritura pública; bens anteriores ao casamento ficam fora da partilha.",
   "descricao": "Ementa do STJ afirma que a menção ao regime na certidão de casamento não supre o pacto antenupcial e impõe a comunhão parcial.",
   "orgao": "STJ",
@@ -8058,6 +8183,7 @@
  {
   "slug": "tjes-alvara-menor-fracao-ideal-doacao-sem-registro-continuidade-propriedade-nao-constituida",
   "titulo": "TJES: acordo de doação homologado, mas sem registro, não dá ao menor propriedade para alienar a fração do imóvel com alvará.",
+  "titulo_seo": "Doação sem registro e alvará de menor (TJES)",
   "subtitulo": "A 2ª Câmara Cível manteve a extinção de ação que pedia autorização judicial para vender fração ideal; a doação valia entre as partes, mas o imóvel seguia no nome do pai.",
   "descricao": "Tribunal capixaba afirmou que alvará não substitui o registro do título nem rompe a continuidade da cadeia dominial.",
   "orgao": "TJES",
@@ -8127,6 +8253,7 @@
  {
   "slug": "stj-segunda-turma-justica-estadual-usucapiao-estado-imovel-adjudicado-execucao-trabalhista-desapropriacao-indireta",
   "titulo": "STJ: Justiça estadual pode julgar disputa por imóvel ocupado pelo Estado, mesmo adjudicado em execução trabalhista.",
+  "titulo_seo": "Imóvel adjudicado ocupado pelo Estado (STJ)",
   "subtitulo": "A Segunda Turma afastou a extinção de uma ação de usucapião do Rio Grande do Norte e mandou o caso seguir na Justiça comum, sem decidir quem é o dono.",
   "descricao": "A Segunda Turma do STJ decidiu que cabe à Justiça estadual examinar a posse ou a propriedade de imóvel ocupado pelo poder público, ainda que o bem tenha sido transferido a terceiros em execução trabalhista.",
   "orgao": "STJ",
@@ -8194,6 +8321,7 @@
  {
   "slug": "tjsc-doacao-verbal-nao-impede-usucapiao-extraordinaria-blumenau-sentenca-anulada",
   "titulo": "TJSC: doação verbal de imóvel não impede ação de usucapião extraordinária.",
+  "titulo_seo": "Doação verbal não impede usucapião (TJSC)",
   "subtitulo": "A 8ª Câmara de Direito Civil anulou sentença de Blumenau e mandou reabrir a instrução do processo.",
   "descricao": "O TJSC entendeu que uma doação feita só de palavra não é obstáculo para pedir usucapião, embora também não sirva como título para transferir a propriedade.",
   "orgao": "TJSC",
@@ -8258,6 +8386,7 @@
  {
   "slug": "ibdfam-adpf-1375-stf-retroatividade-uniao-estavel-separacao-de-fato-casamentos-anteriores-1988",
   "titulo": "IBDFAM aciona o STF contra uso retroativo das regras de união estável em casamentos anteriores a 1988 (ADPF 1.375).",
+  "titulo_seo": "ADPF 1.375: IBDFAM aciona o STF",
   "subtitulo": "A ação pede, entre outras coisas, a suspensão de processos que anulam partilhas antigas; o STF ainda não decidiu.",
   "descricao": "O IBDFAM ajuizou a ADPF 1.375 para questionar decisões que aplicam regras posteriores sobre união estável e separação de fato a casamentos celebrados e extintos antes da Constituição de 1988.",
   "orgao": "IBDFAM",
@@ -8301,6 +8430,7 @@
  {
   "slug": "tjsc-joinville-partilha-terreno-anterior-uniao-estavel-casa-dividida-companheiro-filha",
   "titulo": "TJSC homologa partilha: terreno anterior à união estável fica com a filha, e a casa construída na convivência é dividida.",
+  "titulo_seo": "Terreno anterior à união estável (TJSC)",
   "subtitulo": "A Vara de Sucessões de Joinville entendeu que a discussão sobre quem pagou a obra exige ação própria e não trava o inventário.",
   "descricao": "Em Joinville (SC), a Justiça deu o terreno à filha da falecida e dividiu a casa, construída durante a união estável, com o companheiro.",
   "orgao": "TJSC",
@@ -8357,6 +8487,7 @@
  {
   "slug": "stj-terceira-turma-sobrepartilha-nao-revisa-acordo-bem-conhecido-imovel-uniao-estavel",
   "titulo": "STJ: sobrepartilha não serve para incluir bem que as partes já conheciam e deixaram fora do acordo de separação.",
+  "titulo_seo": "Sobrepartilha não revisa acordo (STJ)",
   "subtitulo": "A Terceira Turma afastou o pedido de ex-companheira sobre imóvel em que o casal morou por dez anos.",
   "descricao": "O STJ decidiu que a sobrepartilha só cabe para bens sonegados, ocultados ou desconhecidos, e não para corrigir omissão de bem conhecido.",
   "orgao": "STJ",
@@ -8419,6 +8550,7 @@
  {
   "slug": "stj-segunda-turma-desapropriacao-indireta-ocupacao-parcial-nao-inicia-prescricao-fazenda-sarandy",
   "titulo": "STJ: ocupação de pequena parte do terreno pelo poder público não inicia a prescrição sobre toda a área na desapropriação indireta.",
+  "titulo_seo": "Desapropriação indireta e prescrição (STJ)",
   "subtitulo": "Por maioria, a Segunda Turma devolveu à origem o pedido de indenização de cerca de R$ 141 milhões pela Fazenda Sarandy (DF).",
   "descricao": "A Segunda Turma do STJ decidiu que a ocupação localizada de um imóvel não faz correr a prescrição para toda a propriedade.",
   "orgao": "STJ",
@@ -8484,6 +8616,7 @@
  {
   "slug": "tjsp-campinas-itbi-valor-declarado-compra-presuncao-veracidade-municipio-restituir",
   "titulo": "Justiça de Campinas manda restituir ITBI cobrado sobre valor venal quando o contribuinte declarou o preço pago na compra.",
+  "titulo_seo": "ITBI sobre o valor declarado (Campinas)",
   "subtitulo": "Sentença de primeira instância aplicou a tese do STJ: o valor declarado é presumido verdadeiro e só um procedimento próprio do Fisco pode afastá-lo.",
   "descricao": "Juiz da Fazenda Pública de Campinas condenou o município a devolver diferença de ITBI calculada sobre o valor venal, e não sobre o preço pago.",
   "orgao": "TJSP",
@@ -8543,6 +8676,7 @@
  {
   "slug": "tjsp-camara-ambiental-app-billings-ribeirao-pires-estacionamento-demolir-recuperar-area",
   "titulo": "TJSP manda empresa demolir construções e recuperar área de preservação da Billings usada como estacionamento.",
+  "titulo_seo": "Área de preservação da Billings (TJSP)",
   "subtitulo": "A 1ª Câmara Reservada ao Meio Ambiente afastou a tese de que a degradação antiga teria feito a área perder a proteção legal.",
   "descricao": "O TJSP manteve sentença que obriga empresa a demolir, desimpermeabilizar e recuperar APP às margens da Represa Billings.",
   "orgao": "TJSP",
@@ -8602,6 +8736,7 @@
  {
   "slug": "tjsc-palhoca-neto-nao-substitui-pai-desaparecido-inventario-sem-declaracao-ausencia-quinhao-reservado",
   "titulo": "TJSC: neto não toma o lugar do pai desaparecido no inventário sem declaração judicial de ausência.",
+  "titulo_seo": "Pai desaparecido e inventário (TJSC)",
   "subtitulo": "A 9ª Câmara Civil manteve a partilha e a reserva integral do quinhão do herdeiro que não é localizado desde 2006.",
   "descricao": "O TJSC decidiu que o desaparecimento de um herdeiro, por si só, não permite que o filho o substitua de imediato no inventário.",
   "orgao": "TJSC",
@@ -8670,6 +8805,7 @@
  {
   "slug": "camara-aprova-pl-464-2026-perda-heranca-interdicao-abusiva-idosos-segue-senado",
   "titulo": "Câmara aprova projeto que exclui da herança quem promover interdição abusiva de idoso; texto segue ao Senado.",
+  "titulo_seo": "Interdição abusiva de idoso e herança",
   "subtitulo": "O PL 464/2026 cria nova hipótese de indignidade e aumenta a pena do desvio de bens de idosos por curatela fraudulenta.",
   "descricao": "A Câmara dos Deputados aprovou o PL 464/2026, que prevê a exclusão da sucessão de quem usar a curatela de má-fé para controlar o patrimônio de pessoa idosa.",
   "orgao": "Câmara dos Deputados",
@@ -8712,6 +8848,7 @@
  {
   "slug": "ccj-senado-pl-3595-2021-fiador-penhora-bem-de-familia-locatario-segue-plenario",
   "titulo": "CCJ do Senado aprova projeto que permite ao fiador cobrar do inquilino inadimplente com penhora do bem de família; texto vai ao Plenário.",
+  "titulo_seo": "Fiador e bem de família do inquilino",
   "subtitulo": "O PL 3.595/2021 altera a Lei de Locações para tornar inoponível a impenhorabilidade do bem de família do locatário perante o fiador.",
   "descricao": "A CCJ do Senado aprovou o PL 3.595/2021, que permite ao fiador que pagou a dívida do inquilino buscar o ressarcimento por meio do imóvel do devedor.",
   "orgao": "Senado Federal",
@@ -8754,6 +8891,7 @@
  {
   "slug": "cgj-sp-distrato-promessa-compra-venda-nao-exige-itbi-averbacao-cancelamento-sorocaba",
   "titulo": "Corregedoria de SP: distrato de promessa de compra e venda não exige ITBI para averbar o cancelamento.",
+  "titulo_seo": "Distrato de promessa não exige ITBI (SP)",
   "subtitulo": "Em recurso administrativo de Sorocaba, a Corregedoria-Geral da Justiça afastou a exigência de comprovar o recolhimento do imposto.",
   "descricao": "A CGJ-SP entendeu que o distrato de compromisso de compra e venda não é transmissão de propriedade e, por isso, não cobra ITBI para a averbação.",
   "orgao": "TJSP",
@@ -8818,6 +8956,7 @@
  {
   "slug": "tjpi-usucapiao-individual-area-reurb-transferida-municipio-parnaiba-bem-publico",
   "titulo": "TJPI: usucapião individual não vale em área transferida ao município por regularização fundiária coletiva.",
+  "titulo_seo": "Usucapião em área de REURB (TJPI)",
   "subtitulo": "A 2ª Câmara Especializada Cível entendeu que o imóvel virou bem público, insuscetível de usucapião.",
   "descricao": "O TJPI manteve a extinção de ação de usucapião em área de Parnaíba (PI) cuja propriedade foi transferida ao município em sentença de Reurb coletiva.",
   "orgao": "TJPI",
@@ -8884,6 +9023,7 @@
  {
   "slug": "stj-terceira-turma-usucapiao-afastada-setor-inflamaveis-sul-df-area-risco-resp-2102586",
   "titulo": "STJ afasta usucapião em área de inflamáveis no DF ocupada há mais de 20 anos.",
+  "titulo_seo": "Usucapião em área de risco: STJ afasta",
   "subtitulo": "Por 4 votos a 1, a Terceira Turma também negou indenização por benfeitorias úteis e direito de retenção aos ocupantes.",
   "descricao": "A Terceira Turma do STJ afastou a usucapião de lote no Setor de Inflamáveis Sul, em Brasília, ocupado há mais de duas décadas por famílias.",
   "orgao": "STJ",
@@ -8948,6 +9088,7 @@
  {
   "slug": "stj-terceira-turma-acao-rescisoria-decisao-interlocutoria-imissao-posse-fazenda-errada-resp-2270619",
   "titulo": "STJ admite ação rescisória contra decisão que deu posse de fazenda errada por falha em perícia.",
+  "titulo_seo": "Rescisória e imissão na posse errada (STJ)",
   "subtitulo": "A Terceira Turma manteve a devolução do imóvel ao proprietário, que só soube do caso ao receber o mandado pelo WhatsApp.",
   "descricao": "O STJ manteve a devolução de uma fazenda tomada por erro de localização em perícia e reafirmou que decisão interlocutória de mérito pode ser rescindida.",
   "orgao": "STJ",
@@ -9015,6 +9156,7 @@
  {
   "slug": "tjsp-cotia-usucapiao-extraordinaria-terreno-irmao-falecido-compromisso-compra-venda-1992",
   "titulo": "Juíza de Cotia reconhece usucapião extraordinária de terreno herdado de compromisso de compra e venda de 1992.",
+  "titulo_seo": "Usucapião de terreno herdado (Cotia)",
   "subtitulo": "Ocupante que quitou o financiamento em 2009 e pagou IPTU e contas comprovou mais de 30 anos de posse, segundo a sentença.",
   "descricao": "A 1ª Vara Cível de Cotia (SP) declarou usucapião extraordinária de terreno de 266,98 m² ocupado por mais de três décadas.",
   "orgao": "TJSP",
@@ -9075,6 +9217,7 @@
  {
   "slug": "tjsp-praia-grande-condominio-fidc-promessa-cessao-taxas-resilicao-sem-multa-gratuidade-revogada",
   "titulo": "Juiz de Praia Grande nega multa a condomínio que antecipava taxas com fundo e revoga a gratuidade da Justiça.",
+  "titulo_seo": "Condomínio, FIDC e taxas antecipadas (SP)",
   "subtitulo": "Para a sentença, contrato com FIDC era promessa de cessão de créditos, e não serviço de cobrança com garantia de receita.",
   "descricao": "Sentença de Praia Grande (SP) entendeu que contrato entre condomínio e FIDC permitia ao fundo comprar ou não as taxas e encerrar o ajuste sem multa.",
   "orgao": "TJSP",
@@ -9137,6 +9280,7 @@
  {
   "slug": "stj-terceira-turma-milhas-aereas-transmissao-herdeiros-smiles-resp-2106293",
   "titulo": "STJ decide que milhas aéreas têm natureza patrimonial e podem ser transmitidas aos herdeiros.",
+  "titulo_seo": "Milhas aéreas vão para os herdeiros (STJ)",
   "subtitulo": "A Terceira Turma manteve como abusivas as cláusulas do programa Smiles que cancelavam os pontos com a morte do titular.",
   "descricao": "Em decisão unânime, a Terceira Turma do STJ entendeu que milhas de programas de fidelidade integram o patrimônio e podem passar aos herdeiros.",
   "orgao": "STJ",
@@ -9201,6 +9345,7 @@
  {
   "slug": "tjrs-vigesima-camara-indisponibilidade-cnib-herdeiro-registro-parcial-escritura-inventario",
   "titulo": "TJRS admite registro parcial de inventário quando indisponibilidade de bens atinge só um dos herdeiros.",
+  "titulo_seo": "Registro parcial do inventário (TJRS)",
   "subtitulo": "A 20ª Câmara Cível entendeu que a ordem lançada na CNIB contra um herdeiro não impede o registro dos quinhões dos demais.",
   "descricao": "O TJRS decidiu que a indisponibilidade de bens de um herdeiro não barra todo o registro da escritura de inventário e partilha.",
   "orgao": "TJRS",
@@ -9264,6 +9409,7 @@
  {
   "slug": "tjmt-terceira-camara-direito-privado-alienacao-fiduciaria-edital-leilao-endereco-desatualizado",
   "titulo": "TJMT libera leilão de imóvel alienado e valida intimação por edital de devedor que não atualizou endereço.",
+  "titulo_seo": "Leilão e endereço desatualizado (TJMT)",
   "subtitulo": "A 3ª Câmara de Direito Privado revogou liminar que suspendia leilões extrajudiciais; a análise definitiva fica para a primeira instância.",
   "descricao": "O TJMT entendeu, em decisão provisória, que o edital é válido quando o oficial do registro certifica diligências reiteradas sem localizar o devedor.",
   "orgao": "TJMT",
@@ -9326,6 +9472,7 @@
  {
   "slug": "pl-2103-2026-camara-art-108-codigo-civil-escritura-publica-limite-60-salarios-minimos",
   "titulo": "Projeto na Câmara propõe dobrar para 60 salários mínimos o limite que dispensa escritura pública na compra de imóveis.",
+  "titulo_seo": "Escritura pública: limite de 60 salários",
   "subtitulo": "O PL 2.103/2026 altera o art. 108 do Código Civil e aguarda parecer do relator na CCJC; o registro em cartório continuaria obrigatório.",
   "descricao": "Projeto em tramitação na Câmara quer ampliar de 30 para 60 salários mínimos o valor até o qual imóveis podem ser transmitidos por instrumento particular.",
   "orgao": "Câmara dos Deputados",
@@ -9367,6 +9514,7 @@
  {
   "slug": "stj-corte-especial-tema-1254-prescricao-habilitacao-herdeiros-vista-herman-benjamin",
   "titulo": "STJ suspende por pedido de vista julgamento sobre prazo para habilitação de herdeiros em processos (Tema 1.254).",
+  "titulo_seo": "Habilitação de herdeiros: Tema 1.254",
   "subtitulo": "A Corte Especial ouviu apenas o voto do relator, que propõe que a morte da parte não inicie automaticamente a prescrição.",
   "descricao": "O STJ começou a julgar se há prazo prescricional para herdeiros se habilitarem em processo de parte falecida; o julgamento está suspenso.",
   "orgao": "STJ",
@@ -9431,6 +9579,7 @@
  {
   "slug": "stj-segunda-turma-bem-de-familia-sem-residencia-previa-penhora-resp-2295147",
   "titulo": "STJ: bem de família legal não exige residência ou locação anterior à penhora, decide a Segunda Turma.",
+  "titulo_seo": "Bem de família sem residência prévia (STJ)",
   "subtitulo": "Em embargos à execução fiscal, o colegiado afastou um requisito que a lei não prevê, ressalvadas as hipóteses de má-fé, fraude ou abuso.",
   "descricao": "A Segunda Turma do STJ entendeu que a impenhorabilidade do bem de família legal não depende de o devedor morar ou alugar o imóvel antes da penhora.",
   "orgao": "STJ",
@@ -9498,6 +9647,7 @@
  {
   "slug": "stj-quarta-turma-lucros-cessantes-atraso-entrega-imovel-deposito-judicial-aresp-2838845",
   "titulo": "STJ: lucros cessantes por atraso na entrega do imóvel contam do depósito judicial do preço, decide a Quarta Turma.",
+  "titulo_seo": "Atraso na entrega e lucros cessantes (STJ)",
   "subtitulo": "Se a entrega dependia só da quitação e o comprador a fez por depósito judicial, a construtora está em mora desde essa data.",
   "descricao": "A Quarta Turma do STJ fixou o depósito judicial das parcelas devidas como termo inicial dos lucros cessantes por atraso na entrega de imóvel.",
   "orgao": "STJ",
@@ -9562,6 +9712,7 @@
  {
   "slug": "stj-quarta-turma-taxa-fruicao-lote-nao-edificado-lei-13786-aresp-2653658",
   "titulo": "STJ: taxa de fruição pode ser deduzida na desistência de lote sem construção, com teto de 0,75%, decide a Quarta Turma.",
+  "titulo_seo": "Taxa de fruição em lote: teto de 0,75%",
   "subtitulo": "Julgado por maioria, o caso envolve contrato regido pela Lei 13.786/2018 e dispensa prova de exploração econômica do lote.",
   "descricao": "A Quarta Turma do STJ admitiu a dedução da taxa de fruição na restituição ao comprador desistente de lote urbano não edificado, observado o teto legal.",
   "orgao": "STJ",
@@ -9629,6 +9780,7 @@
  {
   "slug": "tjrj-sexta-camara-direito-privado-locacao-temporada-idosa-multa-suspensa-tema-1443",
   "titulo": "TJ-RJ suspende multas contra idosa que aluga apartamento por temporada até o STJ julgar o Tema 1.443 (decisão provisória).",
+  "titulo_seo": "Aluguel por temporada: multas suspensas (RJ)",
   "subtitulo": "Em agravo de instrumento, a relatora considerou que proibir a prática exige deliberação do condomínio por quórum qualificado.",
   "descricao": "A 6ª Câmara de Direito Privado do TJ-RJ determinou a suspensão de multas por locação de curta temporada, enquanto o STJ não define o Tema 1.443.",
   "orgao": "TJRJ",
@@ -9696,6 +9848,7 @@
  {
   "slug": "tjsc-maternidade-socioafetiva-apos-morte-filha-herdeira-retificacao-registro-segredo-de-justica",
   "titulo": "Justiça de SC reconhece maternidade socioafetiva após a morte da mãe e declara a filha herdeira.",
+  "titulo_seo": "Maternidade socioafetiva após a morte (SC)",
   "subtitulo": "Com a concordância da mãe biológica e dos pais da falecida, a sentença mandou retificar o registro civil e colocou a jovem em igualdade com os demais herdeiros.",
   "descricao": "Decisão catarinense reconheceu o vínculo materno-filial construído desde o nascimento, depois do falecimento da mãe socioafetiva, com efeito sobre a sucessão.",
   "orgao": "TJSC",
@@ -9760,6 +9913,7 @@
  {
   "slug": "tjsc-barra-velha-retificacao-sobrenome-mae-certidoes-viabiliza-inventario-extrajudicial",
   "titulo": "Justiça de SC manda corrigir sobrenome da mãe em três certidões para viabilizar inventário extrajudicial.",
+  "titulo_seo": "Sobrenome errado trava inventário (SC)",
   "subtitulo": "O erro, repetido em certidões de nascimento, casamento e óbito, só apareceu quando o viúvo reuniu os documentos para a partilha.",
   "descricao": "A 2ª Vara de Barra Velha autorizou a retificação dos registros civis de mulher falecida para que o inventário possa prosseguir.",
   "orgao": "TJSC",
@@ -9824,6 +9978,7 @@
  {
   "slug": "tjdft-doacao-conjunta-conjuges-direito-de-acrescer-itcmd-oficial-registro-averbacao-viuva",
   "titulo": "TJDFT: averbação de viuvez em imóvel doado ao casal exige comprovar o ITCMD ou a não incidência.",
+  "titulo_seo": "Imóvel doado ao casal e viuvez (TJDFT)",
   "subtitulo": "A 5ª Turma Cível entendeu que, na dúvida registrária, cabe à autoridade fiscal dizer se há imposto na doação conjunta; o cartório só fiscaliza o recolhimento.",
   "descricao": "Tribunal do DF manteve a exigência do registro de imóveis sobre o ITCMD após a morte de um dos cônjuges donatários.",
   "orgao": "TJDFT",
@@ -9891,6 +10046,7 @@
  {
   "slug": "tjsp-csm-inventario-cessao-gratuita-viuvo-indisponibilidade-anterior-prenotacao-registro-negado",
   "titulo": "TJSP: indisponibilidade averbada antes da prenotação barra registro de cessão gratuita feita em inventário.",
+  "titulo_seo": "Indisponibilidade barra cessão no inventário",
   "subtitulo": "O Conselho Superior da Magistratura entendeu que a escritura lavrada antes da restrição não afasta o óbice, mesmo sem fraude ou má-fé.",
   "descricao": "Decisão paulista manteve a recusa de registrar escritura em que o viúvo cedeu gratuitamente os direitos hereditários que lhe couberam.",
   "orgao": "TJSP",
@@ -9955,6 +10111,7 @@
  {
   "slug": "tjgo-uniao-estavel-data-exata-inicio-formalismo-excessivo-acao-partilha-meacao-decisao-monocratica",
   "titulo": "TJGO: falta de dia e mês exatos do início da união estável não justifica extinguir ação de partilha.",
+  "titulo_seo": "Início da união estável sem data exata",
   "subtitulo": "Em decisão monocrática, a 3ª Câmara Cível cassou sentença que encerrou o processo por exigência de precisão cronológica.",
   "descricao": "O TJGO entendeu que exigir já na petição inicial o dia e o mês de início da união estável é formalismo excessivo e mandou o processo seguir.",
   "orgao": "TJGO",
@@ -10019,6 +10176,7 @@
  {
   "slug": "tjrs-vigesima-camara-cnd-tributaria-registro-escritura-compra-venda-sancao-politica-lajeado",
   "titulo": "TJRS: registro de escritura de compra e venda não pode ser barrado por falta de CND tributária.",
+  "titulo_seo": "Registro de escritura sem CND (TJRS)",
   "subtitulo": "A 20ª Câmara Cível entendeu que exigir a certidão é sanção política e autorizou o registro em Lajeado (RS).",
   "descricao": "O TJRS julgou improcedente dúvida registral e autorizou o registro de compra e venda sem a CND tributária da vendedora.",
   "orgao": "TJRS",
@@ -10083,6 +10241,7 @@
  {
   "slug": "tjms-primeira-camara-alienacao-fiduciaria-purgacao-mora-saldo-devedor-vencimento-antecipado-liminar-negada",
   "titulo": "TJMS: purgar a mora em alienação fiduciária pode exigir o saldo devedor total, se houver vencimento antecipado.",
+  "titulo_seo": "Purga da mora e saldo devedor (TJMS)",
   "subtitulo": "A 1ª Câmara Cível negou tutela para suspender consolidação e leilões de imóvel em Bandeirantes (MS).",
   "descricao": "O TJMS manteve a negativa de tutela de urgência e considerou lícita a intimação para pagar todo o saldo devedor com cláusula de vencimento antecipado.",
   "orgao": "TJMS",
@@ -10151,6 +10310,7 @@
  {
   "slug": "tjsp-17-vara-civel-arrematante-sucede-devedor-divida-condominial-propter-rem-intimacao-previa-multa-afastada",
   "titulo": "TJSP: arrematante responde por dívida condominial no mesmo processo, mas precisa ser intimado antes da multa.",
+  "titulo_seo": "Arrematante e dívida de condomínio (TJSP)",
   "subtitulo": "Juíza da 17ª Vara Cível de São Paulo manteve o comprador de leilão na execução, mas excluiu multa e honorários e mandou refazer o cálculo.",
   "descricao": "Decisão de 1ª instância em SP: edital que transfere dívidas propter rem permite incluir o arrematante na execução, com intimação prévia de 15 dias.",
   "orgao": "TJSP",
