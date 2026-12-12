@@ -347,7 +347,7 @@ def capa(a, hero=False):
 
 # ---------- validação e páginas ----------
 def palavras(a):
-    blocos_ = list(a['abertura'])
+    blocos_ = list(a.get('resposta', [])) + list(a['abertura'])
     for sec in a['secoes']: blocos_ += [x[2:] if x.startswith('> ') else x[3:].replace('|', ' ') if x.startswith('|| ') else x for x in sec['paragrafos']]
     blocos_ += [a.get('destaque', '')]
     return len(re.sub(r'\s+', ' ', plain(' '.join(blocos_))).split())
@@ -368,7 +368,12 @@ def validar(items, noticias):
         if not 3 <= len(a['secoes']) <= 5: erros.append(f'{s}: precisa de 3 a 5 seções')
         if any(sum(1 for x in sec['paragrafos'] if not x.startswith(('> ', '|| '))) < 2 for sec in a['secoes']): erros.append(f'{s}: cada seção precisa de ao menos 2 parágrafos (texto corrido)')
         n = palavras(a)
-        if not 700 <= n <= 1300: erros.append(f'{s}: {n} palavras (esperado 700 a 1300)')
+        teto = 1600 if a['formato'] == 'guia' else 1300
+        if not 700 <= n <= teto: erros.append(f'{s}: {n} palavras (esperado 700 a {teto})')
+        if a['formato'] == 'guia' and not a.get('resposta'): erros.append(f'{s}: guia prático precisa de "resposta" (resposta rápida)')
+        if a['formato'] == 'guia' and not a.get('pagina_area'): erros.append(f'{s}: guia prático precisa de "pagina_area"')
+        pa = a.get('pagina_area')
+        if pa and not (DIST / pa.get('arquivo', '')).is_file(): erros.append(f'{s}: pagina_area inexistente: {pa.get("arquivo")}')
         if not all(f['url'].startswith('https://') for f in a['fontes']): erros.append(f'{s}: fontes precisam de https')
         for r in a.get('relacionadas', []):
             if r not in slugs_n: erros.append(f'{s}: notícia relacionada inexistente: {r}')
@@ -471,15 +476,16 @@ def main():
                   data='2026-10-17'),
              dict(arq='artigo-cohab-belem-ananindeua-regularizacao.html', capa='capa-cohab-belem-ananindeua-regularizacao-hero.svg', cat='registro de imóveis',
                   gerar=dict(slug='cohab-belem-ananindeua-regularizacao', formato='guia', area='Regularização de imóveis', titulo_capa='Casa da COHAB: já é sua no papel?', titulo='', hero_local='Belém e Ananindeua', hero_titulo='Casa da COHAB'),
-                  meta='REGISTRO DE IMÓVEIS · GUIA', titulo='Casa da COHAB em Belém e Ananindeua: como saber se ela já é sua no papel.',
-                  data='2026-11-29')]
+                  meta='REGISTRO DE IMÓVEIS · GUIA', titulo='Casa da COHAB em Belém e Ananindeua: ela já é sua no papel? Como saber e como regularizar.',
+                  data='2026-11-29', atualizado='2026-12-12',
+                  perguntas=[{'pergunta': 'Casa da COHAB tem escritura?', 'resposta': 'Algumas têm: as que já receberam o título e o registraram na matrícula. Muitas outras ficaram no contrato ou na quitação. Para saber, peça a certidão da matrícula no cartório de registro de imóveis: só ela mostra em nome de quem a casa está.'}, {'pergunta': 'Termo de quitação da COHAB é escritura?', 'resposta': 'Não. O termo ou recibo de quitação prova que a dívida acabou, mas não transfere a propriedade. Depois da quitação, ainda é preciso obter o título, quando falta, e registrá-lo na matrícula, como prevê o art. 1.245 do Código Civil.'}, {'pergunta': 'Casa da COHAB pode ser vendida?', 'resposta': 'Pode. Se está registrada em nome do vendedor, a venda é normal, por escritura e registro. Se está só no contrato ou quitada sem registro, o vendedor transfere direitos, e o comprador precisa regularizar depois. Há um guia específico sobre a venda neste site.'}, {'pergunta': 'O mutuário da COHAB faleceu. A casa fica quitada?', 'resposta': 'Em regra, o seguro habitacional do contrato quita o saldo devedor na data do óbito, na proporção da renda do falecido. A quitação não transfere a casa: os herdeiros ainda precisam do inventário para registrá-la em seu nome.'}, {'pergunta': 'Comprei a casa de outra pessoa, por contrato de gaveta. Dá para regularizar?', 'resposta': 'Na maioria dos casos, sim. A COHAB-PA tem procedimento de regularização patrimonial para casas repassadas a terceiros, e, conforme os documentos, cabem cessão formal, adjudicação compulsória ou usucapião. O primeiro passo é reunir a cadeia de contratos e recibos.'}, {'pergunta': 'Como acompanhar um processo na COHAB-PA?', 'resposta': 'Se já existe processo aberto na companhia, o andamento pode ser consultado pela consulta pública do Processo Administrativo Eletrônico (PAE) do Estado, como indica a página de perguntas frequentes da COHAB-PA. Guarde sempre o número do protocolo.'}])]
     gerados = set(x['arq'] for x in FIXOS)
     for x in FIXOS:  # dados estruturados nas páginas-guia feitas à mão
         f = DIST / x['arq']; pg = f.read_text(encoding='utf-8')
         desc = re.search(r'<meta name="description" content="([^"]*)"', pg).group(1)
         capa_og = f'og-{x["capa"].removesuffix("-hero.svg")}.png'
         capa_og = capa_og if (DIST / capa_og).exists() else x['capa']
-        novo = geo.trocar_ld(pg, geo.ld_guia(x['arq'], x['titulo'], html.unescape(desc), x['data'], capa_og))
+        novo = geo.trocar_ld(pg, geo.ld_guia(x['arq'], x['titulo'], html.unescape(desc), x['data'], capa_og, x.get('perguntas'), x.get('atualizado')))
         if novo != pg: f.write_text(novo, encoding='utf-8')
     for x in FIXOS:
         if 'gerar' in x:
@@ -542,7 +548,7 @@ def main():
     convite = (f'<p class="eyebrow">LEITURA COM CONTEXTO</p>\n<h2>{html.escape(u["titulo"])}</h2>\n<p>{html.escape(u["subtitulo"])}</p>\n'
                f'<a class="inline-link" href="artigo-{u["slug"]}.html">Leia o artigo <span>↗</span>\n</a>\n')
     trocar(DIST / 'noticias.html', '<!-- CONVITE:START -->', '<!-- CONVITE:END -->', convite)
-    ver = {'analise': 'Ler análise', 'explicativo': 'Ler explicação', 'debate': 'Ler debate', 'caso': 'Ler caso', 'roteiro': 'Ler roteiro'}
+    ver = {'analise': 'Ler análise', 'explicativo': 'Ler explicação', 'debate': 'Ler debate', 'caso': 'Ler caso', 'roteiro': 'Ler roteiro', 'guia': 'Ler guia'}
     feed = ''
     for x in items[:2]:
         minutos = max(1, round(palavras(x) / 200))
@@ -552,7 +558,7 @@ def main():
     mapa = DIST / 'sitemap.xml'
     t = re.sub(r'[ \t]*<url><loc>' + re.escape(ORIGIN) + r'/artigo-[^<]*</loc>(?:<lastmod>[^<]*</lastmod>)?</url>\n', '', mapa.read_text(encoding='utf-8'))
     datas = {f'artigo-{x["slug"]}.html': x.get('data_atualizacao', x['data_publicacao']) for x in items}
-    datas.update({x['arq']: x['data'] for x in FIXOS})
+    datas.update({x['arq']: x.get('atualizado', x['data']) for x in FIXOS})
     t = t.replace('</urlset>', ''.join(f'  <url><loc>{ORIGIN}/{x}</loc>' + (f'<lastmod>{datas[x]}</lastmod>' if x in datas else '') + '</url>\n' for x in sorted(gerados)) + '</urlset>')
     longos = [x['slug'] for x in items if len(geo.titulo_busca(x)) > 55]
     if longos: print('Aviso: crie "titulo_seo" (até 50 caracteres) para: ' + ', '.join(longos))

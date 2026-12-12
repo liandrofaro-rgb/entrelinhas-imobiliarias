@@ -94,3 +94,5 @@ mark.kw { padding: .05em .25em; color: inherit; background: linear-gradient(tran
 .art-area p { margin: 0; }
 .art-area a { color: #07172f; font: 700 20px/1.4 "Manrope", Arial, sans-serif; }
 .art-area .art-area-sub { margin-top: .4em; color: #5d6c7a; font-size: 15px; }
+.art-area p + p { margin-top: .35em; }
+.art-area .art-area-sub a { font: inherit; text-decoration: underline; }
