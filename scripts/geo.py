@@ -169,10 +169,14 @@ def identidade():
     h = home.read_text(encoding='utf-8')
     antigo = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
     dados = json.dumps({'@context': 'https://schema.org', '@graph': [AUTOR, ESCRITORIO, SITE]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    if antigo and antigo.group(1) != dados:
+    if antigo:
         cab = DIST / '_headers'
         hv = cab.read_text(encoding='utf-8')
         dig = lambda s: 'sha256-' + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode()
-        hv = hv.replace(dig(antigo.group(1)), dig(dados))
-        cab.write_text(hv, encoding='utf-8')
-        home.write_text(h[:antigo.start(1)] + dados + h[antigo.end(1):], encoding='utf-8')
+        if dig(dados) not in hv:
+            hashes = set(re.findall(r"sha256-[A-Za-z0-9+/=]+", hv))
+            alvo = dig(antigo.group(1)) if dig(antigo.group(1)) in hv else (hashes.pop() if len(hashes) == 1 else None)
+            if alvo:
+                cab.write_text(hv.replace(alvo, dig(dados)), encoding='utf-8')
+        if antigo.group(1) != dados:
+            home.write_text(h[:antigo.start(1)] + dados + h[antigo.end(1):], encoding='utf-8')
