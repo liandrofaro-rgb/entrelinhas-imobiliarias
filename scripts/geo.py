@@ -28,6 +28,15 @@ SITE = {'@type': 'WebSite', '@id': ORIGIN + '/#site', 'name': 'Liandro Faro', 'u
         'publisher': {'@id': AUTOR['@id']}}
 
 
+def titulo_busca(x):
+    """Título curto da aba e do Google (<title>). Usa 'titulo_seo' (até 50 caracteres); sem ele,
+    o trecho antes dos dois-pontos, se couber; senão o título inteiro (e o build avisa)."""
+    if x.get('titulo_seo'): return x['titulo_seo']
+    t = x['titulo'].rstrip('.')
+    antes = t.split(':')[0]
+    return antes if ':' in t and 20 <= len(antes) <= 50 else t
+
+
 def texto(t):
     t = re.sub(r'\[([^\]]+)\]\(https://[^)\s]+\)', r'\1', t)
     return re.sub(r'\*\*|\*|==', '', t).strip()
@@ -105,6 +114,12 @@ def llms():
         'com atuação em Belém e no Pará. Publica artigos autorais e um radar de notícias sobre direito imobiliário, '
         'usucapião, regularização de imóveis, inventário e herança, divórcio e partilha, condomínio, locação e planejamento patrimonial.', '',
         'Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a data. Não há promessa de resultado nem orientação para caso concreto.', '',
+        '## Contato e atendimento', '',
+        '- Advogado: Liandro Faro, OAB/PA 14.611-A',
+        '- Atendimento em Belém, Ananindeua, região metropolitana e online para todo o Pará',
+        '- WhatsApp: (91) 98452-9721 (https://wa.me/5591984529721)',
+        '- E-mail: liandro@faroadvocacia.adv.br',
+        '- Instagram: https://www.instagram.com/liandrofaro/', '',
         '## Páginas principais', '',
         f'- [Quem sou]({ORIGIN}/sobre.html): formação, atuação e contato',
         f'- [Área de atuação]({ORIGIN}/atuacao.html): imóveis, regularização, inventário, divórcio e planejamento patrimonial',

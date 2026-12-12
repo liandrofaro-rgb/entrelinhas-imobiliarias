@@ -166,7 +166,7 @@ def main():
     for n in items:
         if n.get('externo'): continue
         arq = f'noticia-{n["slug"]}.html'
-        pagina = (modelo.replace('{{MAIN}}', pagina_main(n)).replace('{{TITULO}}', html.escape(n['titulo']))
+        pagina = (modelo.replace('<title>{{TITULO}}', '<title>' + html.escape(geo.titulo_busca(n))).replace('{{MAIN}}', pagina_main(n)).replace('{{TITULO}}', html.escape(n['titulo']))
                   .replace('{{DESCRICAO}}', html.escape(n['descricao'])).replace('{{ARQUIVO}}', arq)
                   .replace('{{IMAGEM}}', n['imagem'])
                   .replace('{{IMAGEM_OG}}', 'og-' + Path(n['imagem']).stem + '.png').replace('{{DESCRICAO_OG}}', html.escape(n['descricao'])))
@@ -202,8 +202,11 @@ def main():
     trocar(DIST / 'index.html', '<!-- RADAR:START -->', '<!-- RADAR:END -->', radar_html(10))
     trocar(DIST / 'publicacoes.html', '<!-- RADAR:START -->', '<!-- RADAR:END -->', radar_html(12))
     mapa = DIST / 'sitemap.xml'
-    t = re.sub(r'[ \t]*<url><loc>' + re.escape(ORIGIN) + r'/noticia-[^<]*</loc></url>\n', '', mapa.read_text(encoding='utf-8'))
-    novas = ''.join(f'  <url><loc>{ORIGIN}/{a}</loc></url>\n' for a in sorted(gerados))
+    t = re.sub(r'[ \t]*<url><loc>' + re.escape(ORIGIN) + r'/noticia-[^<]*</loc>(?:<lastmod>[^<]*</lastmod>)?</url>\n', '', mapa.read_text(encoding='utf-8'))
+    datas = {f'noticia-{n["slug"]}.html': n.get('data_atualizacao', n['data_publicacao']) for n in items}
+    novas = ''.join(f'  <url><loc>{ORIGIN}/{a}</loc>' + (f'<lastmod>{datas[a]}</lastmod>' if a in datas else '') + '</url>\n' for a in sorted(gerados))
+    longos = [n['slug'] for n in items if not n.get('externo') and len(geo.titulo_busca(n)) > 55]
+    if longos: print('Aviso: crie "titulo_seo" (até 50 caracteres) para: ' + ', '.join(longos))
     t = t.replace('</urlset>', novas + '</urlset>')
     mapa.write_text(t, encoding='utf-8')
     geo.llms()

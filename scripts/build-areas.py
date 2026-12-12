@@ -83,7 +83,7 @@ def main_html(a, artigos, noticias):
         leia = ('<section class="sb-section" aria-labelledby="leia">\n<div class="sb-wrap sb-split">\n<h2 id="leia">Leia também</h2>\n<ul class="sb-checks">\n'
                 + ''.join(f'<li><a class="sb-text-link" href="{u}">{html.escape(plain(t))}</a></li>\n' for t, u in links) + '</ul>\n</div>\n</section>\n\n')
     base = '; '.join(a['base_legal'])
-    return f'''<section class="sb-hero">
+    return f'''<section class="sb-hero sb-hero-area">
 <div class="sb-wrap sb-hero-grid">
 <div class="sb-hero-copy">
 <p class="sb-kicker">{html.escape(a["kicker"])}</p>
