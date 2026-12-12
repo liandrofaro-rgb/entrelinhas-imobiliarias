@@ -29,7 +29,7 @@ AUTOR = {
     'description': 'Advogado em Belém (OAB/PA 14.611-A), mestre e doutor em Direito pela UFPA e professor universitário. '
                    'Atua em direito imobiliário e patrimonial, regularização fundiária (terrenos de marinha, ITERPA, CODEM, COHAB, REURB), '
                    'usucapião, inventário, divórcio e partilha.',
-    'sameAs': ['https://www.instagram.com/liandrofaro/', 'https://www.facebook.com/liandrofaro/', 'https://br.linkedin.com/in/liandro-faro-32b138292', 'https://www.escavador.com/sobre/8574977/liandro-moreira-da-cunha-faro'],
+    'sameAs': ['https://www.instagram.com/liandrofaro/', 'https://www.facebook.com/liandrofaro/', 'https://br.linkedin.com/in/liandro-faro-32b138292', 'https://www.escavador.com/sobre/8574977/liandro-moreira-da-cunha-faro', 'http://lattes.cnpq.br/4901845729722660', 'https://busca-cv-lattes.cnpq.br/curriculo/4901845729722660'],
     'subjectOf': {'@type': 'WebPage', 'name': 'Defesa de tese do discente Liandro Moreira da Cunha Faro (PPGD/UFPA)', 'url': 'https://www.ppgd.propesp.ufpa.br/index.php/br/programa/noticias/todas/467-defesa-de-tese-do-discente-liandro-moreira-da-cunha-faro'},
     'worksFor': {'@id': ORIGIN + '/#faro'},
     'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidade Federal do Pará', 'sameAs': 'https://www.ufpa.br/'},
