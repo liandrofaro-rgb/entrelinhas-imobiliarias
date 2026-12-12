@@ -52,7 +52,7 @@ class Page(HTMLParser):
                 digest = base64.b64encode(hashlib.sha256(self.ld_text.encode()).digest()).decode()
                 if 'sha256-' + digest not in (ROOT / '_headers').read_text():
                     errors.append('JSON-LD CSP hash mismatch')
-            elif self.path.name.startswith(('artigo-', 'noticia-')) and '@graph' not in dados:
+            elif self.path.name.startswith(('artigo-', 'noticia-', 'advogado-')) and '@graph' not in dados:
                 errors.append(f'{self.path.name}: JSON-LD sem @graph')
             self.ld_text, self.ld = '', False
     def handle_data(self, data):
@@ -80,7 +80,7 @@ for loc in tree.findall('.//{*}loc'):
 for p in ROOT.glob('*'):
     if p.suffix in ('.html', '.xml', '.txt', '.js', '.css') and 'chatgpt.site' in p.read_text():
         errors.append(f'{p.name}: old domain')
-for p in sorted(ROOT.glob('noticia-*.html')) + sorted(ROOT.glob('artigo-*.html')):
+for p in sorted(ROOT.glob('noticia-*.html')) + sorted(ROOT.glob('artigo-*.html')) + sorted(ROOT.glob('advogado-*.html')):
     if 'application/ld+json' not in p.read_text():
         errors.append(f'{p.name}: sem dados estruturados (JSON-LD)')
 llms = ROOT / 'llms.txt'
