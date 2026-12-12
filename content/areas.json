@@ -44,16 +44,24 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Quem pode pedir a REURB?",
-    "resposta": "A lei permite que o pedido seja feito pelo poder público, pelos próprios moradores, de forma individual ou coletiva, por associações e cooperativas, pelo proprietário da área, pelo loteador, pela Defensoria Pública e pelo Ministério Público. Em núcleos grandes, a associação costuma ser o caminho mais prático."
-   },
-   {
-    "pergunta": "Qual a diferença entre REURB-S e REURB-E?",
+    "pergunta": "REURB-S e REURB-E: qual a diferença?",
     "resposta": "A REURB-S é a de interesse social, para núcleos ocupados predominantemente por população de baixa renda, e tem isenção de custas e emolumentos em vários atos de registro. A REURB-E é a de interesse específico, aplicada aos demais casos, com custos pagos pelos interessados."
    },
    {
-    "pergunta": "A REURB serve para uma casa só?",
-    "resposta": "A REURB foi pensada para núcleos urbanos informais, ou seja, conjuntos de imóveis. Para um imóvel isolado, costumam ser mais adequados outros caminhos, como usucapião, adjudicação compulsória ou a regularização da cadeia de vendas. A escolha depende dos documentos."
+    "pergunta": "Regularização fundiária é o mesmo que escritura?",
+    "resposta": "Não. Na REURB, o município aprova a regularização e emite a Certidão de Regularização Fundiária com o título de cada ocupante, que é levada direto ao cartório de registro de imóveis. O morador recebe matrícula em seu nome sem precisar de escritura de compra e venda."
+   },
+   {
+    "pergunta": "Legitimação fundiária pode vender?",
+    "resposta": "Sim. A legitimação fundiária é forma originária de aquisição da propriedade (Lei 13.465/2017, art. 23). Depois de registrada, o beneficiário é proprietário e pode vender, doar ou financiar o imóvel como qualquer dono."
+   },
+   {
+    "pergunta": "Legitimação fundiária x usucapião: qual a diferença?",
+    "resposta": "A usucapião depende de provar posse por prazo legal, em cartório ou na Justiça. A legitimação fundiária é concedida pelo poder público dentro da REURB, para núcleos urbanos informais consolidados, sem exigir prova individual de prazo nos mesmos moldes."
+   },
+   {
+    "pergunta": "Quem pode pedir a REURB?",
+    "resposta": "A lei permite que o pedido seja feito pelo poder público, pelos próprios moradores, de forma individual ou coletiva, por associações e cooperativas, pelo proprietário da área, pelo loteador, pela Defensoria Pública e pelo Ministério Público. Em núcleos grandes, a associação costuma ser o caminho mais prático."
    },
    {
     "pergunta": "Terreno de marinha pode entrar na REURB?",
@@ -130,8 +138,16 @@
     "resposta": "A matrícula do imóvel costuma indicar se o terreno é da União, e a consulta ao cadastro da SPU pelo endereço ou pelo número do RIP confirma o regime e quem é o responsável. Carnês de taxa de ocupação ou de foro também são um sinal claro."
    },
    {
-    "pergunta": "Quanto é o laudêmio na venda de terreno de marinha?",
-    "resposta": "O Decreto-Lei 2.398/1987 fixa o laudêmio em 5% do valor atualizado do domínio pleno do terreno, excluídas as benfeitorias. Ele é pago antes da transferência e é condição para a SPU emitir a Certidão de Autorização de Transferência."
+    "pergunta": "Terreno de marinha pode ser vendido?",
+    "resposta": "Sim. O que se vende é o direito sobre o terreno (domínio útil, no aforamento, ou a inscrição de ocupação), e não a propriedade da União. A venda exige o pagamento do laudêmio e a Certidão de Autorização de Transferência (CAT) da SPU antes da escritura."
+   },
+   {
+    "pergunta": "Laudêmio: quem paga, comprador ou vendedor?",
+    "resposta": "Pelo Decreto-Lei 2.398/1987, o laudêmio é pago pelo vendedor, antes da transferência, no valor de 5% do domínio pleno do terreno atualizado, excluídas as benfeitorias. Nada impede que as partes combinem outra divisão no contrato."
+   },
+   {
+    "pergunta": "Terreno de marinha pode ser usucapido?",
+    "resposta": "O terreno, que é bem da União, não pode ser usucapido. Em alguns casos, a Justiça admite discutir a usucapião do domínio útil de terreno já aforado a particular. Cada situação depende do regime cadastrado na SPU."
    },
    {
     "pergunta": "Dá para deixar de pagar a taxa de ocupação?",
@@ -206,12 +222,16 @@
   ],
   "perguntas": [
    {
-    "pergunta": "O que a CODEM tem a ver com o meu terreno?",
+    "pergunta": "CODEM Belém: o que é?",
     "resposta": "A CODEM administra bens imobiliários do município de Belém e guarda os registros de terrenos aforados pela Prefeitura. Se o seu terreno tem origem em aforamento municipal, atos como venda e transferência podem depender de providências e certidões junto a ela."
    },
    {
     "pergunta": "Terreno aforado pode ser vendido?",
     "resposta": "Sim. O foreiro pode vender o domínio útil, mas a operação exige as providências próprias do aforamento, como o pagamento do laudêmio quando devido e a atualização de quem é o foreiro. Sem isso, a escritura e o registro costumam travar."
+   },
+   {
+    "pergunta": "Primeira Légua Patrimonial de Belém: o que é?",
+    "resposta": "É a área de terras doada à Câmara de Belém no período colonial, que o município passou a conceder em aforamento a particulares. Muitos terrenos antigos da cidade têm essa origem, e por isso podem ter registros de aforamento municipal."
    },
    {
     "pergunta": "Dá para acabar com o aforamento?",
@@ -288,12 +308,16 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Como conseguir título de terra do ITERPA?",
+    "pergunta": "Título de terra no Pará: como conseguir pelo ITERPA?",
     "resposta": "O pedido é feito ao ITERPA quando a área é estadual. O instituto analisa a ocupação, o tamanho da área, o tempo de posse e o uso da terra, e exige documentos pessoais, provas da posse e levantamento da área. O primeiro passo é confirmar que a terra é estadual."
    },
    {
-    "pergunta": "Georreferenciamento é obrigatório?",
+    "pergunta": "Georreferenciamento é obrigatório a partir de quantos hectares?",
     "resposta": "A Lei 10.267/2001 exige o georreferenciamento certificado para atos de registro de imóveis rurais, como desmembramento, unificação e transferência, com prazos escalonados pelo tamanho da área definidos em regulamento. Na prática, o cartório informa se o seu caso já está alcançado."
+   },
+   {
+    "pergunta": "CCIR e ITR são a mesma coisa?",
+    "resposta": "Não. O CCIR é o certificado de cadastro do imóvel no INCRA, exigido para vender, desmembrar ou financiar. O ITR é o imposto territorial rural, cobrado pela Receita Federal. Os dois são documentos distintos e costumam ser pedidos juntos."
    },
    {
     "pergunta": "Posso vender um sítio sem título?",
@@ -363,15 +387,19 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Quanto tempo de posse precisa para usucapião?",
+    "pergunta": "Usucapião: quanto tempo morando na casa?",
     "resposta": "Depende da modalidade. A extraordinária exige 15 anos, ou 10 com moradia ou obras; a ordinária, 10 anos com justo título e boa-fé; a especial urbana, 5 anos em imóvel de até 250 m² usado como moradia; a familiar, 2 anos. Cada uma tem requisitos próprios."
    },
    {
-    "pergunta": "Usucapião em cartório é mais rápida?",
-    "resposta": "Costuma ser, quando a documentação está completa e não há oposição dos confrontantes ou do titular registrado. Se alguém impugnar, o procedimento pode ser remetido à Justiça. Por isso a análise prévia da matrícula e dos vizinhos é importante."
+    "pergunta": "Usucapião em cartório: quanto tempo demora e quanto custa?",
+    "resposta": "Depende da documentação, da planta e do memorial, das notificações aos confrontantes e da agenda do cartório. O custo reúne emolumentos do cartório de notas e do registro de imóveis, segundo a tabela do Pará, e honorários. Prazo e valor só podem ser estimados depois da análise do caso."
    },
    {
-    "pergunta": "Herdeiro pode fazer usucapião do imóvel da família?",
+    "pergunta": "Usucapião extrajudicial precisa de advogado?",
+    "resposta": "Sim. A Lei de Registros Públicos (art. 216-A) exige que o pedido de usucapião no cartório seja feito por meio de advogado, que reúne a ata notarial, a planta, o memorial descritivo e as certidões e acompanha o procedimento até o registro."
+   },
+   {
+    "pergunta": "Usucapião de herdeiro que mora na casa: é possível?",
     "resposta": "Pode, em situações específicas: quando exerce posse exclusiva, como dono, por todo o prazo legal, sem reconhecer o direito dos outros herdeiros. Morar sozinho no imóvel não basta. O tema é decidido caso a caso pelos tribunais."
    },
    {
@@ -440,20 +468,28 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Qual o prazo para abrir o inventário?",
-    "resposta": "O Código de Processo Civil prevê a abertura em até 2 meses do falecimento. Passado esse prazo, o inventário ainda pode ser feito, mas a lei estadual do imposto pode prever multa sobre o ITCMD pelo atraso."
+    "pergunta": "Inventário extrajudicial precisa de advogado?",
+    "resposta": "Sim. O Código de Processo Civil exige que as partes estejam assistidas por advogado na escritura de inventário em cartório. Um só advogado pode atender todos os herdeiros, se houver acordo entre eles."
    },
    {
-    "pergunta": "Inventário em cartório pode ter herdeiro menor?",
+    "pergunta": "Inventário: quanto custa?",
+    "resposta": "O custo reúne o ITCMD, imposto estadual sobre a herança, os emolumentos do cartório ou as custas judiciais, o registro da partilha no cartório de imóveis e os honorários. O valor depende do patrimônio e da via escolhida, por isso só é calculado depois do levantamento dos bens."
+   },
+   {
+    "pergunta": "Inventário extrajudicial com menor é possível?",
     "resposta": "Desde a Resolução CNJ 571/2024, sim, desde que cumpridos os requisitos da norma, que incluem a proteção da parte do menor e a participação do Ministério Público. Antes dela, a presença de menor obrigava o inventário judicial."
    },
    {
-    "pergunta": "Um herdeiro pode vender o imóvel antes do inventário?",
+    "pergunta": "Imóvel sem escritura pode fazer inventário?",
+    "resposta": "Dá, mas a irregularidade aparece na partilha. Às vezes é possível inventariar os direitos sobre o imóvel e depois regularizar; em outros casos, convém resolver antes, por usucapião ou adjudicação. A escolha depende dos documentos."
+   },
+   {
+    "pergunta": "Cessão de direitos hereditários antes do inventário: pode?",
     "resposta": "Antes da partilha, o herdeiro tem uma fração ideal da herança, não um bem específico. Ele pode ceder seus direitos hereditários por escritura pública, respeitando a preferência dos coerdeiros, mas não pode vender o imóvel inteiro como se fosse só dele."
    },
    {
-    "pergunta": "O imóvel do falecido não tem escritura. Dá para fazer o inventário?",
-    "resposta": "Dá, mas a irregularidade aparece na partilha. Às vezes é possível inventariar os direitos sobre o imóvel e depois regularizar; em outros casos, convém resolver antes, por usucapião ou adjudicação. A escolha depende dos documentos."
+    "pergunta": "Qual o prazo para abrir o inventário?",
+    "resposta": "O Código de Processo Civil prevê a abertura em até 2 meses do falecimento. Passado esse prazo, o inventário ainda pode ser feito, mas a lei estadual do imposto pode prever multa sobre o ITCMD pelo atraso."
    }
   ],
   "base_legal": [
@@ -513,16 +549,24 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Imóvel financiado: como fica no divórcio?",
+    "pergunta": "Divórcio com filho menor pode ser feito em cartório?",
+    "resposta": "Pela Resolução CNJ 571/2024, sim, desde que as questões de guarda, visitação e alimentos dos filhos já estejam resolvidas judicialmente. A escritura trata então do divórcio e, se houver acordo, da partilha dos bens."
+   },
+   {
+    "pergunta": "Divórcio no cartório precisa de advogado?",
+    "resposta": "Sim. O Código de Processo Civil (art. 733) exige que os cônjuges estejam assistidos por advogado, comum ou de cada um, na escritura de divórcio consensual."
+   },
+   {
+    "pergunta": "Partilha de imóvel financiado no divórcio: como fica?",
     "resposta": "Em regra, na comunhão parcial, divide-se o que foi pago durante a união, considerando entrada, parcelas e eventual uso de FGTS. O saldo devedor também precisa ser resolvido: um assume a dívida e compensa o outro, ou o imóvel é vendido. Cada caso depende dos comprovantes."
+   },
+   {
+    "pergunta": "Imóvel de herança entra na partilha do divórcio?",
+    "resposta": "Na comunhão parcial, não. Bens recebidos por herança ou doação ficam fora da partilha (Código Civil, art. 1.659, I). O que pode ser discutido são benfeitorias feitas com esforço comum durante a união."
    },
    {
     "pergunta": "União estável dá direito à metade do imóvel?",
     "resposta": "Sem contrato escrito, aplica-se à união estável o regime da comunhão parcial. Assim, o imóvel comprado onerosamente durante a convivência tende a ser dividido, mesmo que esteja no nome de um só, desde que se prove a união e a data da compra."
-   },
-   {
-    "pergunta": "Posso fazer o divórcio em cartório tendo filhos menores?",
-    "resposta": "Pela Resolução CNJ 571/2024, sim, desde que as questões de guarda, visitação e alimentos dos filhos já estejam resolvidas judicialmente. A escritura trata então do divórcio e, se houver acordo, da partilha dos bens."
    },
    {
     "pergunta": "Imóvel comprado antes do casamento entra na partilha?",
@@ -588,20 +632,28 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Condômino inadimplente pode perder o apartamento?",
-    "resposta": "Pode. A dívida de condomínio é ligada ao imóvel, e a jurisprudência admite a penhora até do imóvel de moradia da família para pagá-la, pela exceção da Lei 8.009/1990. Antes disso, costuma haver cobrança e oportunidade de acordo."
-   },
-   {
-    "pergunta": "O condomínio pode proibir Airbnb?",
-    "resposta": "O STJ entendeu que, em condomínio residencial, a oferta de unidades para hospedagem por plataformas pode depender de previsão na convenção ou de deliberação dos condôminos. A análise depende da convenção do seu prédio e da forma de uso."
-   },
-   {
-    "pergunta": "Quanto pago de multa se sair do aluguel antes?",
+    "pergunta": "Multa de rescisão do aluguel é proporcional?",
     "resposta": "A Lei do Inquilinato prevê multa proporcional ao período que falta para o fim do contrato. Se o contrato prevê três aluguéis de multa e você cumpriu metade do prazo, a multa tende a ser a metade. Há exceções, como transferência pelo empregador."
    },
    {
-    "pergunta": "Quanto tempo demora uma ação de despejo?",
+    "pergunta": "Ação de despejo por falta de pagamento: quanto tempo demora?",
     "resposta": "Depende do motivo, da garantia do contrato e da agenda da vara. A lei prevê liminar de desocupação em 15 dias em hipóteses específicas, como falta de pagamento em contrato sem garantia. Quando não cabe liminar, o processo segue o rito comum."
+   },
+   {
+    "pergunta": "Despejo pode ser no Juizado Especial?",
+    "resposta": "Em parte. A Lei 9.099/1995 admite no Juizado Especial Cível a ação de despejo para uso próprio. O despejo por falta de pagamento segue, em regra, na vara cível, pelo rito da Lei do Inquilinato."
+   },
+   {
+    "pergunta": "Como cobrar taxa de condomínio atrasada?",
+    "resposta": "Primeiro com cobrança e acordo. Sem pagamento, o condomínio pode executar a dívida diretamente, porque a contribuição condominial aprovada em assembleia é título executivo pelo Código de Processo Civil. Em último caso, o próprio imóvel pode ser penhorado."
+   },
+   {
+    "pergunta": "Airbnb em condomínio: pode proibir?",
+    "resposta": "O STJ entendeu que, em condomínio residencial, a oferta de unidades para hospedagem por plataformas pode depender de previsão na convenção ou de deliberação dos condôminos. A análise depende da convenção do seu prédio e da forma de uso."
+   },
+   {
+    "pergunta": "Condômino inadimplente pode perder o apartamento?",
+    "resposta": "Pode. A dívida de condomínio é ligada ao imóvel, e a jurisprudência admite a penhora até do imóvel de moradia da família para pagá-la, pela exceção da Lei 8.009/1990. Antes disso, costuma haver cobrança e oportunidade de acordo."
    }
   ],
   "base_legal": [
@@ -668,19 +720,23 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Quanto a construtora pode reter no distrato?",
+    "pergunta": "Multa no distrato de imóvel na planta: quanto a construtora pode reter?",
     "resposta": "A Lei 4.591/1964 permite reter até 25% do valor pago, além da comissão de corretagem. Se o empreendimento está em patrimônio de afetação, a retenção pode chegar a 50%. Valores acima disso, ou cobranças extras, podem ser questionados."
    },
    {
-    "pergunta": "A construtora pode atrasar a obra?",
+    "pergunta": "Atraso na entrega do imóvel: 180 dias é permitido?",
     "resposta": "A lei admite tolerância de até 180 dias corridos se o contrato prever isso de forma clara e destacada. Passado esse prazo, o comprador pode pedir indenização ou a rescisão, conforme a situação e o que o contrato prevê."
+   },
+   {
+    "pergunta": "Atraso na entrega do imóvel gera lucros cessantes?",
+    "resposta": "Em regra, sim. O STJ entende que, passado o prazo de tolerância, o atraso gera presunção de prejuízo, e o comprador pode pedir lucros cessantes, como o valor de aluguel que deixou de receber ou que precisou pagar, além da multa contratual, conforme o caso."
    },
    {
     "pergunta": "Atrasei o financiamento: o banco pode tomar o imóvel?",
     "resposta": "No financiamento com alienação fiduciária, sim, após notificação para pagar as parcelas em atraso. Se o pagamento não ocorre no prazo, o banco pode consolidar a propriedade e levar o imóvel a leilão. Agir ao receber a notificação amplia as alternativas."
    },
    {
-    "pergunta": "Comprar imóvel em leilão vale a pena?",
+    "pergunta": "Imóvel arrematado ocupado: como desocupar?",
     "resposta": "Pode valer, mas exige análise do edital e da matrícula: ocupação do imóvel, dívidas que passam ao arrematante, ações judiciais e condições de pagamento. A desocupação de imóvel ocupado pode exigir ação própria."
    }
   ],
@@ -748,12 +804,20 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Doação com usufruto evita inventário?",
+    "pergunta": "Doação de imóvel para filhos em vida com usufruto: evita inventário?",
     "resposta": "Para o imóvel doado, sim: ele já pertence aos donatários, e com a morte do doador o usufruto se extingue por averbação no cartório. Os bens que não forem doados continuam sujeitos a inventário."
    },
    {
-    "pergunta": "Holding familiar vale a pena para imóveis?",
+    "pergunta": "Doação com usufruto pode ser revogada?",
+    "resposta": "Não por simples mudança de ideia. A lei admite a revogação da doação por ingratidão do donatário, nas hipóteses do Código Civil (art. 557), ou pelo descumprimento de encargo, se houver. Por isso o desenho da doação precisa ser pensado antes."
+   },
+   {
+    "pergunta": "Holding familiar: a partir de quanto vale a pena?",
     "resposta": "Depende do tamanho do patrimônio, da quantidade de imóveis, da renda de aluguéis e dos objetivos da família. Há custos de abertura, contabilidade e tributos que precisam ser comparados com os de uma doação ou de um inventário."
+   },
+   {
+    "pergunta": "Holding familiar ou doação com usufruto?",
+    "resposta": "A doação com usufruto é mais simples e barata para poucos imóveis. A holding pode compensar com muitos imóveis, renda de aluguéis e necessidade de gestão conjunta, mas tem custos fixos. A comparação deve considerar ITCMD, ITBI, imposto de renda e manutenção."
    },
    {
     "pergunta": "Posso deixar todos os meus bens para um só filho?",
@@ -830,11 +894,15 @@
     "resposta": "É o meio de obter a transferência do imóvel quando o comprador já pagou o preço e o vendedor não outorga a escritura. A propriedade passa ao comprador por decisão judicial ou por procedimento no cartório de registro de imóveis, sem a assinatura do vendedor."
    },
    {
-    "pergunta": "Dá para fazer adjudicação compulsória em cartório?",
+    "pergunta": "Adjudicação compulsória pode ser feita em cartório?",
     "resposta": "Sim. Desde a Lei 14.382/2022, o art. 216-B da Lei de Registros Públicos permite o procedimento no registro de imóveis, com notificação prévia do vendedor, ata notarial que comprove o pagamento, certidões e recolhimento do ITBI. Havendo disputa, o caminho é judicial."
    },
    {
-    "pergunta": "O vendedor morreu. Ainda cabe adjudicação?",
+    "pergunta": "Adjudicação compulsória extrajudicial ou usucapião: qual escolher?",
+    "resposta": "A adjudicação cabe quando há contrato de compra e o preço foi pago: o que falta é a assinatura do vendedor. A usucapião se baseia na posse prolongada e serve quando não há contrato ou quitação provada. A escolha depende dos documentos que você tem."
+   },
+   {
+    "pergunta": "Escritura definitiva de imóvel quitado: o vendedor morreu, e agora?",
     "resposta": "Cabe. O pedido é feito contra o espólio ou os herdeiros do vendedor, que sucedem a obrigação de passar a escritura. A documentação do falecimento e dos sucessores entra no procedimento."
    },
    {
@@ -905,16 +973,24 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Contrato de gaveta tem validade?",
+    "pergunta": "Contrato de gaveta tem validade jurídica?",
     "resposta": "Tem validade entre comprador e vendedor e serve de base para regularizar. Mas não transfere a propriedade: pela lei, o imóvel só passa a ser do comprador com o registro no cartório. Até lá, quem aparece na matrícula continua sendo o dono."
    },
    {
-    "pergunta": "Como passar para o meu nome um imóvel de gaveta?",
-    "resposta": "Se o vendedor colabora, com escritura pública e registro. Se ele não colabora e o preço foi pago, por adjudicação compulsória, em cartório ou na Justiça. Se faltam documentos mas há posse longa, pode caber usucapião. A escolha depende dos papéis."
+    "pergunta": "Imóvel com contrato de gaveta pode ser penhorado?",
+    "resposta": "Pode. Enquanto o imóvel continua registrado em nome do vendedor, credores dele podem pedir a penhora. O comprador pode se defender com embargos de terceiro, mas o risco existe. Regularizar o registro elimina esse problema."
    },
    {
-    "pergunta": "Quais os riscos de ficar só com o contrato?",
-    "resposta": "O imóvel pode ser penhorado por dívidas do vendedor, entrar no inventário dele se ele falecer ou até ser vendido de novo a outra pessoa. Também não pode ser financiado nem vendido com segurança pelo comprador."
+    "pergunta": "Contrato de gaveta registrado em cartório tem validade?",
+    "resposta": "Reconhecer firma ou registrar o contrato em cartório de títulos dá data certa e prova do negócio, mas não transfere a propriedade. Só o registro no cartório de imóveis, com escritura, adjudicação ou usucapião, faz do comprador o dono."
+   },
+   {
+    "pergunta": "Contrato de gaveta é crime?",
+    "resposta": "Não. É um contrato válido entre as partes. O problema é jurídico: sem registro, o comprador não é dono perante terceiros. Se o imóvel é financiado, a cessão sem anuência do banco também pode violar o contrato de financiamento."
+   },
+   {
+    "pergunta": "Como regularizar imóvel adquirido por contrato de gaveta?",
+    "resposta": "Se o vendedor colabora, com escritura pública e registro. Se ele não colabora e o preço foi pago, por adjudicação compulsória, em cartório ou na Justiça. Se faltam documentos mas há posse longa, pode caber usucapião. A escolha depende dos papéis."
    },
    {
     "pergunta": "O imóvel ainda é financiado no nome do vendedor. E agora?",
@@ -986,16 +1062,16 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Preciso de escritura ou o contrato particular basta?",
+    "pergunta": "Contrato de compra e venda de imóvel sem escritura tem validade?",
     "resposta": "O contrato particular serve para fixar o negócio, como na promessa de compra e venda. Mas, para transferir a propriedade de imóvel acima de 30 salários mínimos, o Código Civil exige escritura pública, que depois precisa ser registrada no cartório de imóveis."
    },
    {
-    "pergunta": "Quais certidões pedir antes de comprar um imóvel?",
+    "pergunta": "Certidões necessárias para comprar um imóvel: quais são?",
     "resposta": "A matrícula atualizada com ônus, certidões dos distribuidores cíveis, fiscais e trabalhistas do vendedor, a certidão de débitos de IPTU e a declaração de débitos condominiais. Em Belém, convém verificar também se o terreno é de marinha ou aforado."
    },
    {
-    "pergunta": "O que é sinal ou arras?",
-    "resposta": "É o valor pago no início do negócio para confirmá-lo. Conforme o contrato, se quem pagou desistir, perde o sinal; se quem recebeu desistir, devolve em dobro. As regras estão nos arts. 417 a 420 do Código Civil."
+    "pergunta": "Devolução de sinal na compra de imóvel que não foi concluída: como fica?",
+    "resposta": "Depende de quem desistiu e do contrato. Pelas regras das arras (Código Civil, arts. 417 a 420), quem deu o sinal e desistiu o perde; quem recebeu e desistiu devolve em dobro. Se o negócio não se concluiu sem culpa de ninguém, o sinal deve ser devolvido."
    },
    {
     "pergunta": "Dá para vender parcelado sem banco com segurança?",
@@ -1063,12 +1139,12 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Posso vender unidades antes do registro da incorporação?",
-    "resposta": "Não. A Lei 4.591/1964 condiciona a venda das futuras unidades ao registro do memorial de incorporação no cartório de imóveis. O registro é o que dá publicidade e segurança ao empreendimento."
+    "pergunta": "Memorial de incorporação: o que é?",
+    "resposta": "É o conjunto de documentos que o incorporador registra no cartório de imóveis antes de vender as unidades: título do terreno, projeto aprovado, quadro de áreas, certidões e minuta da convenção. A Lei 4.591/1964 condiciona a venda das futuras unidades a esse registro."
    },
    {
-    "pergunta": "O que é patrimônio de afetação?",
-    "resposta": "É a separação do empreendimento do restante do patrimônio da incorporadora, prevista no art. 31-A da Lei 4.591/1964. Os bens e recursos daquela obra ficam vinculados a ela, o que protege os compradores e permite o regime especial de tributação."
+    "pergunta": "Patrimônio de afetação é obrigatório?",
+    "resposta": "Não. É uma opção do incorporador (Lei 4.591/1964, art. 31-A). Mas ele protege os compradores, influencia as regras de distrato e é condição para o Regime Especial de Tributação, o RET."
    },
    {
     "pergunta": "Como funciona o RET da incorporação?",
@@ -1077,6 +1153,10 @@
    {
     "pergunta": "Loteamento ou condomínio de lotes?",
     "resposta": "O loteamento, pela Lei 6.766/1979, cria lotes e transfere ruas e áreas públicas ao município. No condomínio de lotes, do Código Civil, as áreas comuns permanecem dos condôminos. A escolha muda aprovação, custos de manutenção e regras de uso."
+   },
+   {
+    "pergunta": "Posso vender unidades antes do registro da incorporação?",
+    "resposta": "Não. A Lei 4.591/1964 condiciona a venda das futuras unidades ao registro do memorial de incorporação no cartório de imóveis. O registro é o que dá publicidade e segurança ao empreendimento."
    }
   ],
   "base_legal": [
@@ -1143,20 +1223,28 @@
   ],
   "perguntas": [
    {
-    "pergunta": "Invadiram meu terreno. O que fazer primeiro?",
+    "pergunta": "Invasão de terreno: o que fazer?",
     "resposta": "Registre provas da invasão e da data, como fotos, vídeos e boletim de ocorrência, e procure orientação rápida. Se a ação for proposta em até ano e dia da invasão, é possível pedir liminar de reintegração logo no início do processo."
    },
    {
-    "pergunta": "Qual a diferença entre reintegração e reivindicatória?",
+    "pergunta": "Reintegração de posse: quanto tempo demora?",
+    "resposta": "Depende de haver liminar, da defesa do ocupante e da vara. Com liminar em posse nova, a desocupação pode ocorrer no início do processo; sem ela, o caso segue até a sentença. Conflitos coletivos tendem a ser mais longos."
+   },
+   {
+    "pergunta": "Reintegração de posse x imissão na posse: qual a diferença?",
+    "resposta": "A reintegração é de quem tinha a posse e a perdeu para o invasor. A imissão na posse é de quem adquiriu o imóvel, por compra ou arrematação, e nunca chegou a ter a posse. A escolha errada da ação atrasa o processo."
+   },
+   {
+    "pergunta": "Invasão de terreno particular é crime?",
+    "resposta": "Pode ser. O Código Penal (art. 161, § 1º, II) prevê o crime de esbulho possessório quando a invasão de terreno alheio ocorre com violência, grave ameaça ou concurso de mais de duas pessoas. Além da via criminal, cabe a ação possessória para retomar o imóvel."
+   },
+   {
+    "pergunta": "Ação reivindicatória ou reintegração de posse?",
     "resposta": "A reintegração protege a posse perdida e discute quem possuía o imóvel. A reivindicatória protege a propriedade: o dono, com título registrado, pede o bem de volta de quem o possui sem direito, mesmo que nunca tenha morado nele."
    },
    {
-    "pergunta": "Comprei um imóvel e o ocupante não sai. Qual ação?",
+    "pergunta": "Imissão na posse de imóvel arrematado: como funciona?",
     "resposta": "Em regra, a imissão na posse, que serve a quem adquiriu o imóvel, por compra ou arrematação, e não recebeu a posse. Em imóvel arrematado em leilão de alienação fiduciária, a lei prevê procedimento próprio de desocupação."
-   },
-   {
-    "pergunta": "Quanto tempo demora uma reintegração de posse?",
-    "resposta": "Depende de haver liminar, da defesa do ocupante e da vara. Com liminar em posse nova, a desocupação pode ocorrer no início do processo; sem ela, o caso segue até a sentença. Conflitos coletivos tendem a ser mais longos."
    }
   ],
   "base_legal": [
