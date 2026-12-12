@@ -76,6 +76,19 @@ def ld_noticia(n):
     return bloco({'@context': 'https://schema.org', '@graph': [nw, migalhas('Notícias', arq, n['titulo']), AUTOR, SITE]})
 
 
+def ld_guia(arq, titulo, descricao, data, capa):
+    art = {'@type': 'Article', '@id': f'{ORIGIN}/{arq}#artigo', 'headline': titulo[:110], 'description': descricao,
+           'inLanguage': 'pt-BR', 'datePublished': data, 'dateModified': data, 'author': {'@id': AUTOR['@id']},
+           'publisher': {'@id': AUTOR['@id']}, 'isPartOf': {'@id': SITE['@id']}, 'mainEntityOfPage': f'{ORIGIN}/{arq}',
+           'image': f'{ORIGIN}/{capa}', 'genre': 'Guia prático'}
+    return bloco({'@context': 'https://schema.org', '@graph': [art, migalhas('Artigos', arq, titulo), AUTOR, SITE]})
+
+
+def trocar_ld(pagina, ld):
+    pagina = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', pagina, flags=re.S)
+    return no_head(pagina, ld)
+
+
 def no_head(pagina, ld):
     return pagina.replace('</head>', ld + '</head>', 1)
 

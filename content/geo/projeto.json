@@ -5,6 +5,7 @@
  "areas_prioritarias": [
   "Direito imobiliário em geral (compra e venda, contratos, escritura e registro)",
   "Usucapião e posse",
+  "COHAB e habitação popular (COHAB-PA, conjuntos de Belém e Ananindeua como Marambaia, Cidade Nova, Guajará, PAAR e JJB; quitação, termo de quitação, registro, contrato de gaveta, herança de casa da COHAB, FCVS)",
   "Regularização de imóveis (sem escritura, COHAB, terrenos de marinha)",
   "Inventário e herança",
   "Divórcio, união estável e partilha de bens",
@@ -114,7 +115,17 @@
   "terreno em Mosqueiro ou Outeiro é da União",
   "comprei lote em loteamento irregular o que fazer",
   "reintegração de posse quanto tempo demora",
-  "titulação de território quilombola no Pará como funciona"
+  "titulação de território quilombola no Pará como funciona",
+  "casa da COHAB quitada como tirar a escritura",
+  "termo de quitação da COHAB serve como escritura",
+  "comprei casa da COHAB de gaveta como regularizar",
+  "casa da COHAB de pais falecidos inventário",
+  "regularização Cidade Nova Ananindeua COHAB",
+  "regularização conjunto Marambaia COHAB",
+  "título PAAR COHAB Iterpa como conseguir",
+  "COHAB Pará segunda via do contrato",
+  "FCVS quitação do financiamento COHAB",
+  "advogado para regularizar casa da COHAB em Belém"
  ],
  "concorrentes": [],
  "concorrentes_observacao": "Preenchido pela rotina semanal com os sites de escritórios que aparecem nas perguntas monitoradas. O Liandro pode fixar ou remover nomes aqui.",
@@ -122,5 +133,11 @@
   "email": "liandrofaro@gmail.com",
   "palavra": "APROVO"
  },
- "regra_pauta": "Cobrir todo o nicho, com peso especial para o eixo fundiário (REURB, terrenos de marinha e SPU, CODEM, ITERPA, INCRA, registro de imóveis), que é a especialidade de maior autoridade do Liandro. Variar a área a cada semana e não repetir a mesma área duas semanas seguidas. Dar prioridade às perguntas monitoradas em que o site não aparece. Tema com dado oficial que muda (valores, alíquotas, prazos, procedimentos de órgão) só com fonte oficial atual lida por completo."
+ "regra_pauta": "Cobrir todo o nicho, com peso especial para o eixo fundiário (REURB, terrenos de marinha e SPU, CODEM, ITERPA, INCRA, registro de imóveis), que é a especialidade de maior autoridade do Liandro. Variar a área a cada semana e não repetir a mesma área duas semanas seguidas. Dar prioridade às perguntas monitoradas em que o site não aparece. Tema com dado oficial que muda (valores, alíquotas, prazos, procedimentos de órgão) só com fonte oficial atual lida por completo. Quando o artigo tratar de área que tem página pilar (paginas_pilar), cite a página pilar uma vez no texto, com link no formato [texto](URL), para concentrar autoridade nela. Os estudos já publicados (como o guia da COHAB) são ponto de partida: aprofunde subtemas deles (um conjunto, uma situação, um documento) em vez de repetir o guia.",
+ "paginas_pilar": {
+  "COHAB e habitação popular": "https://liandrofaro.adv.br/artigo-cohab-belem-ananindeua-regularizacao.html",
+  "Usucapião": "https://liandrofaro.adv.br/artigo-usucapiao-quando-cabe.html",
+  "Regularização de imóveis": "https://liandrofaro.adv.br/regularizacao-imovel.html",
+  "Terrenos de marinha": "https://liandrofaro.adv.br/artigo-terreno-de-marinha-belem-regua-1831.html"
+ }
 }

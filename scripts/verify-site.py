@@ -81,7 +81,7 @@ for p in ROOT.glob('*'):
     if p.suffix in ('.html', '.xml', '.txt', '.js', '.css') and 'chatgpt.site' in p.read_text():
         errors.append(f'{p.name}: old domain')
 for p in sorted(ROOT.glob('noticia-*.html')) + sorted(ROOT.glob('artigo-*.html')):
-    if p.name not in ('artigo-usucapiao-quando-cabe.html', 'artigo-cohab-belem-ananindeua-regularizacao.html') and 'application/ld+json' not in p.read_text():
+    if 'application/ld+json' not in p.read_text():
         errors.append(f'{p.name}: sem dados estruturados (JSON-LD)')
 llms = ROOT / 'llms.txt'
 if not llms.is_file() or not llms.read_text().startswith('# '): errors.append('llms.txt ausente ou inválido')

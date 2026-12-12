@@ -458,6 +458,13 @@ def main():
                   meta='REGISTRO DE IMÓVEIS · GUIA', titulo='Casa da COHAB em Belém e Ananindeua: como saber se ela já é sua no papel.',
                   data='2026-11-29')]
     gerados = set(x['arq'] for x in FIXOS)
+    for x in FIXOS:  # dados estruturados nas páginas-guia feitas à mão
+        f = DIST / x['arq']; pg = f.read_text(encoding='utf-8')
+        desc = re.search(r'<meta name="description" content="([^"]*)"', pg).group(1)
+        capa_og = f'og-{x["capa"].removesuffix("-hero.svg")}.png'
+        capa_og = capa_og if (DIST / capa_og).exists() else x['capa']
+        novo = geo.trocar_ld(pg, geo.ld_guia(x['arq'], x['titulo'], html.unescape(desc), x['data'], capa_og))
+        if novo != pg: f.write_text(novo, encoding='utf-8')
     for x in FIXOS:
         if 'gerar' in x:
             g = x['gerar']
