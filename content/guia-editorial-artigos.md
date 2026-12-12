@@ -35,6 +35,35 @@ Parágrafos curtos (uma ideia cada); negrito só em termos-chave; marca-texto (`
 - Caso hipotético: sempre marcado como hipotético, sem nomes reais.
 - Direitos autorais: tudo reescrito; imagens só as geradas no projeto.
 
+## Guia prático (formato `guia`): artigos que respondem dúvidas de busca
+Usado para as perguntas que as pessoas fazem no Google sobre as áreas de atuação (pauta em `content/geo/projeto.json`, `sugestoes_google`). O objetivo é **resolver a dúvida por inteiro**, com a identidade visual e o rigor dos demais artigos. Não exige tese nem opinião: o foco é a solução. Base: guias do Google (conteúdo útil, 2026; busca com IA, mai/2026) e do Bing/Copilot (out/2025).
+
+**Tese só quando existe.** Se a pergunta tem uma resposta que contraria o senso comum ("o termo de quitação não é escritura"), o título e o destaque a afirmam. Se a pergunta é prática ("documentos, prazo e custo"), não se inventa tese.
+
+**Anatomia (blocos opcionais entre colchetes):**
+1. **Título** com a pergunta nas palavras de quem busca, seguida da resposta curta quando couber: "Casa da COHAB pode ser vendida? Pode, mas o termo de quitação não basta". `titulo_seo` com até 50 caracteres.
+2. **Subtítulo** de uma frase e **descrição** coerentes com o título (os três dizem a mesma coisa).
+3. **`resposta`**: 2 ou 3 frases que respondem logo, já com o "depende de quê". Aparece no topo, em "Resposta rápida".
+4. **`abertura`**: 1 ou 2 parágrafos curtos de contexto. Sem repetir a resposta.
+5. **3 a 5 seções** com **intertítulo em forma de pergunta**, tirado das buscas reais. A primeira frase de cada seção responde; o resto explica. Frases que se sustentam sozinhas (podem ser citadas fora do contexto).
+6. **Seção "Em Belém e no Pará"** sempre que houver particularidade local (órgão, cartório, imposto, prática). É o diferencial do site: usar a experiência do Liandro e fontes locais.
+7. [**Quadro de dados**]: tabela (`|| `), passo a passo (`1. `) ou itens (`- `) **só quando houver dado real**: prazos, documentos, custos, etapas, comparação. Fora disso, prosa.
+8. [**Citações literais**]: lei ou decisão, em `> “texto” | autor (processo)`. Só com conferência na fonte original; na dúvida, cita-se apenas a lei.
+9. [**Destaque**]: frase-chave em destaque, se houver.
+10. [**"Nas entrelinhas"**]: só quando há controvérsia real ou ponto de atenção relevante; no máximo 2 parágrafos. Não é obrigatório.
+11. **`perguntas`**: 3 a 6, nas palavras de quem busca (regras abaixo).
+12. **`pagina_area`**: link obrigatório para a página da área (`{"arquivo": "advogado-...-belem.html", "rotulo": "...", "texto": "..."}`).
+13. Rodapé: fontes, base legal, decisões; `data_atualizacao` quando o texto mudar de fato.
+
+**Regras específicas:**
+- Não repetir a página da área: a página descreve o serviço; o artigo aprofunda **uma** dúvida. Conferir a página antes de escrever.
+- Números que mudam (alíquotas, custas, prazos, valores) só com fonte oficial e data.
+- Sem promessa de resultado e sem orientação para caso concreto (Provimento 205/2021 da OAB). "Quando procurar um advogado" é informativo, sem apelo comercial.
+- Tamanho: o necessário para responder por inteiro, sem enchimento (o Google não tem número ideal de palavras). Em geral, 800 a 1.500 palavras.
+- Sem repetir palavra-chave artificialmente; usar sinônimos e as variações que as pessoas digitam.
+- Links internos com texto descritivo: página da área e 1 ou 2 artigos ou notícias relacionados.
+- Capa isométrica exclusiva, como nos demais.
+
 ## Perguntas frequentes (busca e IAs)
 Todo artigo novo traz o campo `perguntas`: de **3 a 6** pares `{"pergunta": "...?", "resposta": "..."}`, exibidos no fim do texto e enviados ao Google e às IAs como dados estruturados (FAQPage).
 - As perguntas usam as palavras de quem pesquisa ("Quanto tempo demora a usucapião em cartório no Pará?"), não juridiquês.

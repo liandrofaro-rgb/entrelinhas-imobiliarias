@@ -44,8 +44,17 @@ def tabela(p):
     return f'<div class="art-table-wrap"><table class="art-table"><thead><tr>{th}</tr></thead>\n<tbody>\n{tr}</tbody></table></div>\n'
 
 
+def lista(p):
+    # passo a passo: linhas "1. ...", "2. ..."; itens: linhas "- ..."
+    linhas = [l.strip() for l in p.split('\n') if l.strip()]
+    if linhas[0].startswith('1. '):
+        return '<ol class="art-passos">\n' + ''.join(f'<li>{inline(l.split(". ", 1)[1])}</li>\n' for l in linhas) + '</ol>\n'
+    return '<ul class="art-itens">\n' + ''.join(f'<li>{inline(l[2:])}</li>\n' for l in linhas) + '</ul>\n'
+
+
 def para(p):
     if p.startswith('|| '): return tabela(p)
+    if p.startswith('1. ') or p.startswith('- '): return lista(p)
     # citação literal em destaque: "> “texto” | Min. Fulano, relator (REsp 0)"
     if p.startswith('> '):
         texto, _, autor = p[2:].partition(' | ')
@@ -377,9 +386,12 @@ CONTATOS = '<section class="cv-contact" id="contatos">\n<span class="cv-kicker">
 def pagina_main(a, noticias):
     n = palavras(a)
     minutos = max(1, round(n / 200))
-    meta = f'Por Liandro Faro · {curta(a["data_publicacao"])} · Leitura de {minutos} minutos'
+    atual = f' · Atualizado em {curta(a["data_atualizacao"])}' if a.get('data_atualizacao') and a['data_atualizacao'] != a['data_publicacao'] else ''
+    meta = f'Por Liandro Faro · {curta(a["data_publicacao"])}{atual} · Leitura de {minutos} minutos'
     nav = [(f's{i+1}', sec['titulo']) for i, sec in enumerate(a['secoes'])] + ([('perguntas', 'Perguntas frequentes')] if a.get('perguntas') else []) + [('fontes', 'Fontes e leitura relacionada')]
     aside = ''.join(f'<a href="#{i}">{html.escape(t)}</a>\n' for i, t in nav)
+    resposta = (f'<div class="art-resposta" id="resposta">\n<span class="label">RESPOSTA RÁPIDA</span>\n{paras(a["resposta"])}</div>\n'
+                if a.get('resposta') else '')
     out = f'''<div class="reading-head wrap">
 <a class="back-link" href="artigos.html">← Artigos</a>
 <p class="label">{html.escape((FORMATOS[a["formato"]] + " · " + a["area"]).upper())}</p>
@@ -404,7 +416,7 @@ def pagina_main(a, noticias):
 <span class="label">NESTE ARTIGO</span>
 {aside}</aside>
 <article class="article-body art-essay cv-article">
-<div class="art-lead">
+{resposta}<div class="art-lead">
 {paras(a["abertura"])}</div>
 '''
     apos = a.get('destaque_apos_secao', 1)
@@ -415,6 +427,10 @@ def pagina_main(a, noticias):
     if a.get('perguntas'):
         out += '<section id="perguntas" class="art-faq">\n<h2>Perguntas frequentes</h2>\n' + ''.join(
             f'<h3>{html.escape(plain(p["pergunta"]))}</h3>\n<p>{inline(p["resposta"])}</p>\n' for p in a['perguntas']) + '</section>\n'
+    if a.get('pagina_area'):
+        pa = a['pagina_area']
+        out += (f'<aside class="art-area">\n<span class="label">ÁREA DE ATUAÇÃO</span>\n<p><a href="{html.escape(pa["arquivo"])}">{html.escape(pa["rotulo"])}</a></p>\n'
+                f'<p class="art-area-sub">{html.escape(pa.get("texto", "Veja como funciona o atendimento nesta área, com as dúvidas mais comuns."))}</p>\n</aside>\n')
     out += CONTATOS
     out += '<section class="source-box art-fontes" id="fontes">\n<span class="label">FONTES E LEITURA RELACIONADA</span>\n'
     if a.get('decisoes'):
@@ -426,7 +442,7 @@ def pagina_main(a, noticias):
     if a.get('base_legal'):
         out += '<span class="label art-legal">BASE LEGAL</span>\n<ul>\n' + ''.join(f'<li>{inline(l)}</li>\n' for l in a['base_legal']) + '</ul>\n'
     out += '</section>\n'
-    aviso = 'Conteúdo informativo e opinativo. Não substitui a análise individual de uma situação concreta.'
+    aviso = ('Conteúdo informativo. ' if a['formato'] == 'guia' else 'Conteúdo informativo e opinativo. ') + 'Não substitui a análise individual de uma situação concreta.'
     if a.get('hipotetico'): aviso = 'Os casos descritos neste artigo são hipotéticos, criados para ilustrar o tema. ' + aviso
     out += f'<p class="art-aviso">{html.escape(aviso)}</p>\n<div class="art-autor"><strong>Liandro Faro</strong><span>Advogado e professor · Belém, Pará · OAB/PA 14.611-A</span><a href="sobre.html">Quem sou →</a></div>\n'
     out += '<a class="text-link" href="artigos.html">Veja outros artigos <span>→</span>\n</a>\n</article>\n</div>'

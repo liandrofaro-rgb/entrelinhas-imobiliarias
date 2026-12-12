@@ -77,3 +77,20 @@ mark.kw { padding: .05em .25em; color: inherit; background: linear-gradient(tran
   .art-table tbody th { width: 100%; background: #07172f; color: #fff; }
   .art-table td::before { content: attr(data-label); display: block; margin-bottom: 2px; color: #1e5e91; font: 700 11px/1.4 "DM Sans", Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
 }
+
+/* Guia prático: resposta rápida, passo a passo, itens e página da área */
+.art-resposta { margin: 0 0 1.8em; padding: 22px 26px; background: #f3f7fa; border-top: 4px solid #c8a154; border-radius: 0 0 6px 6px; }
+.art-resposta .label { display: block; margin-bottom: .6em; color: #806324; }
+.art-resposta p { margin: 0 0 .6em; color: #07172f; font-size: 19px; line-height: 1.65; }
+.art-resposta p:last-child { margin-bottom: 0; }
+.art-passos { counter-reset: passo; margin: 1.6em 0; padding: 0; list-style: none; }
+.art-passos li { counter-increment: passo; position: relative; margin: 0 0 .9em; padding: 2px 0 0 48px; line-height: 1.65; }
+.art-passos li::before { content: counter(passo); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #07172f; color: #fff; font: 700 15px/32px "DM Sans", Arial, sans-serif; text-align: center; }
+.art-itens { margin: 1.4em 0; padding-left: 1.2em; }
+.art-itens li { margin: 0 0 .6em; line-height: 1.65; }
+.art-itens li::marker { color: #c8a154; }
+.art-area { margin: 2.4em 0 1.6em; padding: 20px 24px; border: 1px solid rgba(7, 23, 47, .18); border-left: 4px solid #1e5e91; border-radius: 0 6px 6px 0; }
+.art-area .label { display: block; margin-bottom: .4em; }
+.art-area p { margin: 0; }
+.art-area a { color: #07172f; font: 700 20px/1.4 "Manrope", Arial, sans-serif; }
+.art-area .art-area-sub { margin-top: .4em; color: #5d6c7a; font-size: 15px; }
