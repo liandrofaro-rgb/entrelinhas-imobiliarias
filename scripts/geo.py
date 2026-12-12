@@ -118,12 +118,13 @@ def ld_noticia(n):
     return bloco({'@context': 'https://schema.org', '@graph': [nw, migalhas('Notícias', arq, n['titulo']), AUTOR, ESCRITORIO, SITE]})
 
 
-def ld_guia(arq, titulo, descricao, data, capa):
+def ld_guia(arq, titulo, descricao, data, capa, perguntas=None, atualizado=None):
     art = {'@type': 'Article', '@id': f'{ORIGIN}/{arq}#artigo', 'headline': titulo[:110], 'description': descricao,
-           'inLanguage': 'pt-BR', 'datePublished': data, 'dateModified': data, 'author': {'@id': AUTOR['@id']},
+           'inLanguage': 'pt-BR', 'datePublished': data, 'dateModified': atualizado or data, 'author': {'@id': AUTOR['@id']},
            'publisher': {'@id': AUTOR['@id']}, 'isPartOf': {'@id': SITE['@id']}, 'mainEntityOfPage': f'{ORIGIN}/{arq}',
            'image': f'{ORIGIN}/{capa}', 'genre': 'Guia prático'}
-    return bloco({'@context': 'https://schema.org', '@graph': [art, migalhas('Artigos', arq, titulo), AUTOR, ESCRITORIO, SITE]})
+    grafo = [art, migalhas('Artigos', arq, titulo)] + ([faq(perguntas)] if perguntas else []) + [AUTOR, ESCRITORIO, SITE]
+    return bloco({'@context': 'https://schema.org', '@graph': grafo})
 
 
 def trocar_ld(pagina, ld):
