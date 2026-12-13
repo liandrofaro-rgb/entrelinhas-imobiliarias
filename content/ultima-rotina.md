@@ -1,21 +1,20 @@
-# Última rotina — 2026-12-11 10:07 (UTC)
+# Última rotina — 2026-12-13 (UTC)
 
-## Publicado (4)
-- **TJGO: falta de dia e mês exatos do início da união estável não justifica extinguir ação de partilha.** — `tjgo-uniao-estavel-data-exata-inicio-formalismo-excessivo-acao-partilha-meacao-decisao-monocratica` — IBDFAM https://ibdfam.org.br/noticias/tjgo-afasta-exigencia-de-data-exata-de-inicio-da-uniao-estavel-e-permite-prosseguimento-de-acao-de-partilha
-- **TJRS: registro de escritura de compra e venda não pode ser barrado por falta de CND tributária.** — `tjrs-vigesima-camara-cnd-tributaria-registro-escritura-compra-venda-sancao-politica-lajeado` — IRIB https://www.irib.org.br/compra-e-venda-escritura-publica-cnd-tributaria-exigencia-sancao-politica-inconstitucionalidade/
-- **TJMS: purgar a mora em alienação fiduciária pode exigir o saldo devedor total...** — `tjms-primeira-camara-alienacao-fiduciaria-purgacao-mora-saldo-devedor-vencimento-antecipado-liminar-negada` — IRIB https://www.irib.org.br/consolidacao-de-propriedade-fiduciaria-notificacao-extrajudicial-purgacao-da-mora-totalidade-do-saldo-devedor-pagamento-exigencia-clausula-de-vencimento-antecipado-legalidade/
-- **TJSP: arrematante responde por dívida condominial no mesmo processo, mas precisa ser intimado antes da multa.** — `tjsp-17-vara-civel-arrematante-sucede-devedor-divida-condominial-propter-rem-intimacao-previa-multa-afastada` — ConJur https://conjur.com.br/2026-dez-10/arrematante-sucede-antigo-dono-na-execucao-mas-deve-ser-intimado-a-pagar/
+## Publicado (5)
+- STJ adia para 2027 o julgamento do Tema 1.443 (Airbnb em condomínios) — `stj-segunda-secao-tema-1443-airbnb-condominio-julgamento-adiado-2027` — Migalhas https://www.migalhas.com.br/quentes/470200/2-secao-do-stj-adia-para-2027-julgamento-sobre-airbnb-em-condominios (+ STJ oficial)
+- Juiz de SP mantém ITCMD de R$ 43,1 mi sobre trusts no exterior — `tjsp-12-vara-fazenda-itcmd-trusts-exterior-doacao-r-43-milhoes-mandado-seguranca-denegado` — Migalhas https://www.migalhas.com.br/quentes/470353/doacao-no-exterior-juiz-mantem-cobranca-de-r-43-mi-de-itcmd
+- TJSP (CSM): usucapião extrajudicial com herdeira interditada e conflito com a curadora — `tjsp-csm-usucapiao-extrajudicial-herdeira-interditada-conflito-curadora-via-judicial` — IRIB https://www.irib.org.br/usucapiao-extrajudicial-pessoa-interditada-ministerio-publico-intervencao-via-judicial/
+- Liminar paralisa clube na Ilha Rasa (Búzios) — `trf2-1-vara-federal-sao-pedro-da-aldeia-liminar-ilha-rasa-buzios-nas-rocas-club-imovel-da-uniao` — ConJur https://conjur.com.br/2026-dez-12/justica-federal-paralisa-obras-de-clube-de-luxo-na-ilha-rasa-em-buzios/
+- PL 3.359/2026: herdeiro preterido e holdings — `pl-3359-2026-camara-art-1824-codigo-civil-herdeiro-preterido-holdings-termo-inicial-ciencia` — IRIB https://www.irib.org.br/pl-busca-proteger-herdeiro-excluido-da-divisao-de-bens-ocultos-nos-casos-de-holdings/
 
 ## Descartados
-- CAR/MGI notificações (ADPF 743, via IRIB): imóveis rurais/cadastro ambiental, tangencial às áreas.
-- Artigos de opinião do IRIB (preferência na locação, venda rompe locação) e itens de IBDFAM sobre filiação/adoção/pensão: fora do formato ou das áreas.
-- ConJur: tema 1.285 (impenhorabilidade), CBS/tributação de consumo: fora das áreas.
+- IBDFAM usucapião Cotia: já publicado (tjsp-cotia...). IRIB "Responde" (casas geminadas, união estável, usucapião/saisine): conteúdo restrito a associados. Artigo de opinião (estrangeiros), CAR/MGI, FMP rural, itens trabalhistas/CBS: fora do formato/áreas.
 
 ## Fontes consultadas
-IBDFAM, IRIB, ConJur, Migalhas, ANOREG (páginas iniciais). WebSearch devolveu só material antigo; STJ/STF/TJPA sem itens novos verificados.
+IRIB, IBDFAM, ConJur, Migalhas, ANOREG (inicial), STJ (notícia Airbnb). WebSearch trouxe pouco material novo; TJPA sem item novo verificado.
 
 ## Atenção do dono
-- Meta de 5 não atingida (4): poucos itens novos verificáveis.
-- Itens IRIB baseiam-se só na ementa; datas de divulgação = data de publicação no site do IRIB.
-- TJGO: nome da relatora não informado na fonte; decisão monocrática.
-- TJSP (ConJur): decisão de 1ª instância; não se sabe se houve recurso. Revise os parágrafos 'Nas entrelinhas'.
+- Airbnb: a página do STJ (datada de 04/12) já informa o adiamento; data da notícia usada = Migalhas (09/12).
+- ITCMD: sentença de 1ª instância; data da sentença e eventual recurso não informados; revise a síntese do raciocínio sobre EC 132.
+- Búzios: liminar; alegações são do MPF; datas da decisão não informadas; defesa não consta da fonte.
+- CSM usucapião: baseado na ementa do IRIB. PL 3.359: só a página do IRIB (sem acesso à Agência Câmara). Revise os parágrafos "Nas entrelinhas".
