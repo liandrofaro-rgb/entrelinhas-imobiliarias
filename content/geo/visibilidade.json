@@ -1,3 +1,510 @@
 {
- "rodadas": []
+ "rodadas": [
+  {
+   "data": "2026-12-14",
+   "metodo": "WebSearch",
+   "resultados": [
+    {
+     "pergunta": "advogado imobiliário em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de usucapião em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado para regularizar imóvel em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de inventário em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "vlvadvogados.com"
+     ]
+    },
+    {
+     "pergunta": "advogado de divórcio com partilha de bens em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "vlvadvogados.com"
+     ]
+    },
+    {
+     "pergunta": "advogado de condomínio em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de locação e despejo em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado para distrato de imóvel na planta em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "toexceed.com.br"
+     ]
+    },
+    {
+     "pergunta": "advogado para leilão de imóvel em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de planejamento sucessório em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "nradvocacia.com.br",
+      "machadomeyer.com.br",
+      "velloza.com.br"
+     ]
+    },
+    {
+     "pergunta": "como passar escritura de imóvel em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "contrato de gaveta tem validade",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "como fazer usucapião em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "quanto tempo demora usucapião em cartório no Pará",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "vlvadvogados.com"
+     ]
+    },
+    {
+     "pergunta": "como regularizar imóvel sem escritura em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "casa da COHAB em Belém como passar para o meu nome",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "terreno de marinha em Belém como regularizar",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "inventário em cartório em Belém quanto custa",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "garrastazu.adv.br",
+      "ribeirocavalcante.com.br",
+      "toexceed.com.br"
+     ]
+    },
+    {
+     "pergunta": "prazo para abrir inventário multa ITCMD Pará",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "ribeirocavalcante.com.br"
+     ]
+    },
+    {
+     "pergunta": "herdeiro pode vender imóvel antes do inventário",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "divórcio com imóvel financiado como fica a partilha",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "união estável dá direito a metade do imóvel",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "condomínio pode proibir Airbnb",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "condômino inadimplente pode perder o apartamento",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "inquilino pode sair antes do fim do contrato multa",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "quanto tempo demora uma ação de despejo",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "rosenbaum.adv.br",
+      "srslegal.pt"
+     ]
+    },
+    {
+     "pergunta": "atraso na entrega do imóvel na planta indenização",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "distrato de imóvel na planta quanto a construtora pode reter",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "atrasei o financiamento o banco pode tomar o imóvel",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "comprar imóvel em leilão vale a pena riscos",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "como é calculado o ITBI em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "ITCMD Pará alíquota doação de imóvel",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "nradvocacia.com.br"
+     ]
+    },
+    {
+     "pergunta": "doação de imóvel com usufruto para os filhos",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "nradvocacia.com.br"
+     ]
+    },
+    {
+     "pergunta": "holding familiar vale a pena para imóveis",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "desapropriação valor da indenização como contestar",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de regularização fundiária em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado terreno de marinha Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de direito agrário no Pará",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "o que é REURB e quem tem direito",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "REURB em Belém como pedir",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "legitimação fundiária como funciona",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "regularização fundiária custa quanto para o morador",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "nradvocacia.com.br"
+     ]
+    },
+    {
+     "pergunta": "como saber se meu imóvel é terreno de marinha em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "taxa de ocupação SPU como deixar de pagar",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "laudêmio SPU quando é cobrado na venda",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "como transformar ocupação em aforamento na SPU",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "certidão de autorização de transferência SPU CAT como tirar",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "remição de foro terreno de marinha",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "CODEM Belém como regularizar terreno",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "laudêmio CODEM Belém como pagar",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "resgate de foro CODEM",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "Primeira Légua Patrimonial Belém o que é",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "programa Chão Legal Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "título de terra ITERPA como conseguir",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "regularizar terra no Pará ITERPA",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "como regularizar terreno rural no Pará",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "georreferenciamento SIGEF quando é obrigatório",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "CCIR e CAR para vender imóvel rural",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "retificação de área de imóvel em cartório",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "lageportilhojardim.com.br",
+      "machadomeyer.com.br"
+     ]
+    },
+    {
+     "pergunta": "como averbar construção na matrícula em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "garrastazu.adv.br"
+     ]
+    },
+    {
+     "pergunta": "advogado para regularizar casa da COHAB em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado adjudicação compulsória Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado para contrato de compra e venda de imóvel em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de incorporação imobiliária em Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "lageportilhojardim.com.br"
+     ]
+    },
+    {
+     "pergunta": "advogado reintegração de posse Belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "vlvadvogados.com"
+     ]
+    },
+    {
+     "pergunta": "advogado imobiliário belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado imobiliario belem pará",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado imobiliário perto de mim",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "nradvocacia.com.br"
+     ]
+    },
+    {
+     "pergunta": "advogado imobiliário quanto custa",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "nradvocacia.com.br",
+      "vlvadvogados.com",
+      "juliomartins.net"
+     ]
+    },
+    {
+     "pergunta": "advogado inventario belem",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado de divórcio em belém",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "vlvadvogados.com"
+     ]
+    },
+    {
+     "pergunta": "advogado em belém do pará",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado civil em belem",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    },
+    {
+     "pergunta": "advogado especialista em reintegração de posse",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": [
+      "vlvadvogados.com",
+      "advocaciareis.adv.br",
+      "rosenbaum.adv.br",
+      "nradvocacia.com.br"
+     ]
+    },
+    {
+     "pergunta": "advogado especialista em direito agrário",
+     "site_aparece": false,
+     "posicao": null,
+     "concorrentes": []
+    }
+   ],
+   "resumo": "75 perguntas verificadas (posições 0 a 59 do rodízio e todas as que começam com 'advogado'). O site liandrofaro.adv.br não apareceu em nenhuma. Escritórios com domínio próprio mais frequentes: vlvadvogados.com (7 perguntas) e nradvocacia.com.br (7). Nas buscas 'advogado ... em Belém' predominam páginas de diretório do Jusbrasil; nas perguntas do eixo fundiário (REURB, SPU, CODEM, ITERPA) predominam gov.br, tribunais e repositórios acadêmicos, sem escritório local com site próprio. A ferramenta WebSearch se declara restrita aos EUA, então as posições podem diferir do Google Brasil."
+  }
+ ]
 }

@@ -5,8 +5,10 @@
    "area": "COHAB",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-11"
+   "status": "publicado",
+   "data": "2026-12-11",
+   "slug": "casa-cohab-pode-ser-vendida",
+   "publicado_em": "2026-12-12"
   },
   {
    "pergunta": "Casa da COHAB tem escritura? Termo de quitação não é escritura",
@@ -21,32 +23,40 @@
    "area": "COHAB",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-11"
+   "status": "publicado",
+   "data": "2026-12-11",
+   "slug": "cohab-quitacao-morte-mutuario",
+   "publicado_em": "2026-12-12"
   },
   {
    "pergunta": "Terreno de marinha pode ser vendido? Laudêmio, CAT e quem paga",
    "area": "Terrenos de marinha",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-11"
+   "status": "publicado",
+   "data": "2026-12-11",
+   "slug": "terreno-de-marinha-venda-laudemio-cat",
+   "publicado_em": "2026-12-12"
   },
   {
    "pergunta": "Regularização fundiária é o mesmo que escritura?",
    "area": "REURB",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-11"
+   "status": "publicado",
+   "data": "2026-12-11",
+   "slug": "regularizacao-fundiaria-reurb-escritura",
+   "publicado_em": "2026-12-12"
   },
   {
    "pergunta": "Imóvel sem escritura pode fazer inventário?",
    "area": "Inventário",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-11"
+   "status": "publicado",
+   "data": "2026-12-11",
+   "slug": "imovel-sem-escritura-inventario",
+   "publicado_em": "2026-12-12"
   },
   {
    "pergunta": "Usucapião em cartório: quanto tempo demora e quanto custa",
@@ -63,6 +73,47 @@
    "intencao": "informativa",
    "status": "sugerida",
    "data": "2026-12-11"
+  },
+  {
+   "pergunta": "Georreferenciamento é obrigatório a partir de quantos hectares?",
+   "area": "ITERPA / rural",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'georreferenciamento SIGEF quando é obrigatório' sem o site nos resultados (14/12/2026)",
+   "intencao": "informativa",
+   "status": "rascunho",
+   "slug": "georreferenciamento-quantos-hectares-prazo-2029",
+   "data": "2026-12-14"
+  },
+  {
+   "pergunta": "Averbação de construção sem habite-se: quando o cartório aceita",
+   "area": "Registro de imóveis",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'como averbar construção na matrícula em Belém' sem o site nos resultados (14/12/2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-14"
+  },
+  {
+   "pergunta": "Isenção da taxa de ocupação da SPU: quem tem direito e como pedir",
+   "area": "Terrenos de marinha",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'taxa de ocupação SPU como deixar de pagar' sem o site nos resultados (14/12/2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-14"
+  },
+  {
+   "pergunta": "Laudêmio municipal: quando a CODEM cobra em Belém e quem paga",
+   "area": "CODEM",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'laudêmio CODEM Belém como pagar' sem o site nos resultados (14/12/2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-14"
+  },
+  {
+   "pergunta": "Despejo pode ser no juizado especial?",
+   "area": "Locação",
+   "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'quanto tempo demora uma ação de despejo' sem o site nos resultados (14/12/2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-14"
   }
  ]
 }

@@ -311,7 +311,10 @@
   "advogado especialista em reintegração de posse",
   "advogado especialista em direito agrário"
  ],
- "concorrentes": [],
+ "concorrentes": [
+  "vlvadvogados.com",
+  "nradvocacia.com.br"
+ ],
  "concorrentes_observacao": "Preenchido pela rotina semanal com os sites de escritórios que aparecem nas perguntas monitoradas. O Liandro pode fixar ou remover nomes aqui.",
  "aprovacao": {
   "email": "liandrofaro@gmail.com",
@@ -537,7 +540,7 @@
  },
  "monitoramento": {
   "por_semana": 60,
-  "proxima_posicao": 0,
+  "proxima_posicao": 60,
   "regra": "A cada semana, verificar 60 perguntas de perguntas_monitoradas em rodízio, começando em proxima_posicao e voltando ao início ao chegar ao fim; depois atualizar proxima_posicao. Todas as perguntas que começam com 'advogado' entram toda semana, fora do rodízio."
  }
 }
