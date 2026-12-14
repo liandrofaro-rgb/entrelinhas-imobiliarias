@@ -2515,26 +2515,26 @@
   "titulo": "Inventário em cartório ou na Justiça: qual cabe, quanto tempo leva e o que muda quando há herdeiro menor.",
   "titulo_seo": "Inventário em cartório ou na Justiça?",
   "titulo_capa": "Inventário: cartório ou Justiça?",
-  "subtitulo": "Desde 2024, o cartório aceita inventário com herdeiro menor e com testamento. O que decide a via hoje é o acordo entre a família, e não mais só a idade dos herdeiros.",
+  "subtitulo": "O acordo é necessário, mas não basta em todos os casos. Veja os requisitos quando há herdeiro menor ou incapaz, testamento e ITCMD a recolher.",
   "descricao": "Inventário extrajudicial ou judicial: quando cabe cada um, o que mudou com a Resolução CNJ 571/2024 (herdeiro menor e testamento), prazos, custos e documentos. Guia para Belém e o Pará.",
   "area": "Inventário",
   "formato": "guia",
   "resposta": [
-   "O inventário pode ser feito **em cartório** quando todos os herdeiros estão de acordo e assistidos por advogado. Desde a Resolução CNJ 571/2024, isso vale também quando há **herdeiro menor ou incapaz** (com manifestação favorável do Ministério Público) e quando há **testamento**.",
-   "Havendo desacordo, o caminho é o **inventário judicial**. Em cartório, depois de reunidos os documentos e recolhido o imposto, a escritura costuma sair em semanas; na Justiça, o tempo depende da complexidade e das disputas."
+   "O inventário pode ser feito **em cartório** quando os interessados concordam, estão assistidos por advogado e cumprem os requisitos aplicáveis. Se houver interessado menor ou incapaz, há regras para preservar sua parte e é necessária manifestação favorável do Ministério Público. Com **testamento válido e eficaz**, o acordo não basta: é necessária autorização expressa do juízo sucessório em sentença transitada em julgado, além dos demais requisitos.",
+   "Se não houver acordo, a via é judicial. Para lavrar a escritura em cartório, não é preciso comprovar o pagamento prévio do **ITCMD**. O imposto continua devido quando incide. A escritura e o registro da partilha no Registro de Imóveis são etapas distintas."
   ],
   "abertura": [
    "Durante anos, a resposta para “dá para fazer no cartório?” era curta: só se todos fossem maiores, capazes e estivessem de acordo. Bastava um neto menor entre os herdeiros para a família ter de enfrentar o processo judicial.",
-   "Essa regra mudou em agosto de 2024. Hoje, a pergunta que decide a via é outra: **há consenso?**"
+   "Essa regra mudou em agosto de 2024. Hoje, o primeiro passo é verificar **se há consenso**. Depois, é preciso conferir se há menor ou incapaz, testamento ou outra situação que exija providências específicas."
   ],
   "secoes": [
    {
     "titulo": "Quando o inventário pode ser feito em cartório?",
     "paragrafos": [
      "O Código de Processo Civil (art. 610) permite o inventário por escritura pública quando os interessados são concordes e estão assistidos por advogado. A Resolução CNJ 35/2007 regulamentou esse caminho, e a Resolução CNJ 571, de 26.08.24, ampliou o seu alcance em dois pontos.",
-     "O primeiro é o **herdeiro menor ou incapaz**. A escritura passou a ser possível, desde que a parte dele seja paga em fração ideal de cada bem inventariado e que o Ministério Público se manifeste a favor. A norma é expressa:",
+     "O primeiro é o **interessado menor ou incapaz**. Sua parte deve ser atribuída em fração ideal de cada bem inventariado, sem atos de disposição sobre seus bens ou direitos. A eficácia da escritura depende de manifestação favorável do Ministério Público:",
      "> “A eficácia da escritura pública do inventário com interessado menor ou incapaz dependerá da manifestação favorável do Ministério Público” | Resolução CNJ 35/2007, art. 12-A, § 3º, com a redação da Resolução CNJ 571/2024",
-     "O segundo é o **testamento**: havendo testamento, o inventário também pode correr em cartório, observados os requisitos da norma. Se o Ministério Público ou um terceiro interessado impugnar, o caso vai ao juiz."
+     "O segundo é o **testamento**. Se for válido e eficaz, o art. 12-B exige autorização expressa do juízo sucessório, em sentença transitada em julgado na ação de abertura e cumprimento de testamento, além dos demais requisitos. A escritura é vedada se o testamento contiver reconhecimento de filho ou outra declaração irrevogável. Havendo impugnação do Ministério Público ou de terceiro interessado, o procedimento é submetido ao juízo competente."
     ]
    },
    {
@@ -2547,16 +2547,16 @@
    {
     "titulo": "Quanto tempo demora cada um?",
     "paragrafos": [
-     "No cartório, a maior parte do tempo vai para reunir documentos, avaliar os bens e recolher o ITCMD, o imposto estadual sobre a herança. Com tudo pronto, a escritura costuma ser lavrada em poucas semanas. Quando há herdeiro menor, soma-se o prazo de análise do Ministério Público.",
+     "No cartório, o tempo depende dos documentos, da avaliação dos bens e das providências exigidas no caso. Quando houver interessado menor ou incapaz, é preciso considerar a análise do Ministério Público. O pagamento prévio do ITCMD não é requisito para lavrar a escritura.",
      "Na Justiça, o prazo varia muito: um arrolamento consensual pode terminar em meses, enquanto um inventário com disputas, avaliações e recursos pode levar anos. Em qualquer via, o Código de Processo Civil (art. 611) prevê a abertura em até **2 meses** do falecimento, e o atraso pode gerar multa no imposto, conforme a lei estadual.",
-     "|| Ponto | Cartório (extrajudicial) | Justiça (judicial)\nRequisito central | Acordo de todos os herdeiros | Cabe com ou sem acordo\nHerdeiro menor ou incapaz | Possível, com fração ideal e aval do Ministério Público | Possível\nTestamento | Possível, conforme a Resolução CNJ 571/2024 | Possível\nAdvogado | Obrigatório | Obrigatório\nTempo típico | Semanas, depois dos documentos e do imposto | Meses a anos\nResultado | Escritura pública, levada ao registro de imóveis | Formal de partilha ou carta de adjudicação"
+     "|| Ponto | Cartório (extrajudicial) | Justiça (judicial)\nRequisito central | Acordo de todos os herdeiros | Cabe com ou sem acordo\nHerdeiro menor ou incapaz | Possível, com fração ideal e aval do Ministério Público | Possível\nTestamento | Possível nas hipóteses do art. 12-B; testamento válido e eficaz exige autorização judicial definitiva | Possível\nAdvogado | Obrigatório | Obrigatório\nO que influencia o prazo | Documentos e providências exigidas no caso | Complexidade, avaliações, disputas e recursos\nResultado | Escritura pública, levada ao registro de imóveis | Formal de partilha ou carta de adjudicação"
     ]
    },
    {
     "titulo": "Quanto custa e o que entra na conta?",
     "paragrafos": [
      "Nas duas vias, a conta tem os mesmos itens principais: o **ITCMD**, calculado pela lei do Estado; os **emolumentos** do cartório de notas ou as **custas** judiciais; o **registro** da partilha no cartório de imóveis; e os **honorários**. Não existe um preço fixo, porque quase tudo depende do valor do patrimônio.",
-     "O ponto que mais surpreende as famílias é o imposto. Em agosto de 2026, o CNJ decidiu que a escritura de inventário não depende do pagamento prévio do ITCMD (Pedido de Providências 0008622-24.2025.2.00.0000), mas o imposto continua devido. O site já tratou desse tema em outro artigo, e vale lê-lo antes de planejar o caixa da família."
+     "A **Resolução CNJ 695/2026** alterou o art. 15 da Resolução 35/2007: o tabelionato pode lavrar a escritura de inventário e partilha sem comprovação do pagamento prévio do ITCMD. O imposto continua devido quando incide, conforme a legislação aplicável. A escritura registra a ciência das partes sobre as obrigações fiscais; se não houve pagamento prévio, o tabelião comunica a lavratura ao fisco. Já o registro da partilha no Registro de Imóveis é uma etapa distinta, com exigências fiscais próprias."
     ]
    },
    {
@@ -2567,12 +2567,12 @@
     ]
    }
   ],
-  "destaque": "Desde 2024, o que decide entre cartório e Justiça é o acordo entre os herdeiros, e não apenas a idade deles.",
+  "destaque": "O acordo é o ponto de partida. A presença de interessado menor ou incapaz ou de testamento exige verificar requisitos adicionais.",
   "destaque_apos_secao": 2,
   "perguntas": [
    {
     "pergunta": "Inventário extrajudicial com menor é possível?",
-    "resposta": "Sim, desde a Resolução CNJ 571/2024. A parte do herdeiro menor ou incapaz deve ser paga em fração ideal de cada bem, e a escritura só produz efeito com manifestação favorável do Ministério Público. Se houver impugnação, o caso segue para o juiz."
+    "resposta": "Sim. A parte do interessado menor ou incapaz deve ser atribuída em fração ideal de cada bem, sem atos de disposição sobre seus bens ou direitos. A escritura só produz efeito com manifestação favorável do Ministério Público. Se houver impugnação, o procedimento é submetido ao juízo competente."
    },
    {
     "pergunta": "Inventário extrajudicial precisa de advogado?",
@@ -2580,21 +2580,25 @@
    },
    {
     "pergunta": "Inventário extrajudicial demora quanto tempo?",
-    "resposta": "Depois de reunidos os documentos, avaliados os bens e recolhido o imposto, a escritura costuma ser lavrada em poucas semanas. Com herdeiro menor, soma-se o prazo de análise do Ministério Público. O registro no cartório de imóveis vem em seguida."
+    "resposta": "Não há prazo único. O tempo depende dos documentos, da avaliação dos bens e, quando exigida, da análise do Ministério Público. Comprovar pagamento prévio do ITCMD não é condição para lavrar a escritura. O registro da partilha é uma etapa posterior."
    },
    {
     "pergunta": "Qual a diferença entre inventário extrajudicial e judicial?",
-    "resposta": "O extrajudicial é feito por escritura em cartório e exige acordo de todos os herdeiros. O judicial corre na Justiça e cabe com ou sem acordo. Ambos exigem advogado e o pagamento do ITCMD; o cartório costuma ser mais rápido."
+    "resposta": "O extrajudicial é feito por escritura no tabelionato de notas e depende de consenso e dos requisitos aplicáveis. O judicial tramita na Justiça e cabe com ou sem acordo. O ITCMD é devido quando incide, mas a escritura não depende de comprovação de pagamento prévio."
    },
    {
     "pergunta": "Pode fazer inventário em cartório com testamento?",
-    "resposta": "Pode. A Resolução CNJ 571/2024 passou a admitir o inventário extrajudicial mesmo quando há testamento, desde que todos estejam de acordo e cumpridos os requisitos da norma. Havendo impugnação, o procedimento vai ao juiz competente."
+    "resposta": "Pode, se atendidos os requisitos do art. 12-B da Resolução CNJ 35/2007. Com testamento válido e eficaz, exige-se autorização expressa do juízo sucessório em sentença transitada em julgado. O acordo entre os herdeiros, por si só, não basta."
    }
   ],
   "fontes": [
    {
     "rotulo": "CNJ · Resolução 571/2024 (altera a Resolução 35/2007) ↗",
     "url": "https://atos.cnj.jus.br/atos/detalhar/5705"
+   },
+   {
+    "rotulo": "CNJ · Resolução 695/2026 (ITCMD e lavratura da escritura) ↗",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/7010"
    },
    {
     "rotulo": "CNJ · Texto da Resolução 571/2024 (PDF) ↗",
@@ -2611,7 +2615,7 @@
   ],
   "base_legal": [
    "**Código de Processo Civil**, art. 610 (inventário judicial e por escritura pública), art. 611 (prazo de abertura) e arts. 659 a 667 (arrolamento)",
-   "**Resolução CNJ 35/2007**, art. 12-A e demais dispositivos, com a redação da **Resolução CNJ 571/2024**"
+   "**Resolução CNJ 35/2007**, arts. 12-A e 12-B (menor, incapaz e testamento), incluídos pela **Resolução CNJ 571/2024**, e art. 15 (ITCMD e escritura), alterado pela **Resolução CNJ 695/2026**"
   ],
   "relacionadas": [
    "cnj-inventario-cartorio-itcmd",
@@ -2622,7 +2626,8 @@
    "rotulo": "Inventário e herança em Belém",
    "texto": "Como funciona o inventário em cartório e na Justiça, com as dúvidas mais comuns dos herdeiros."
   },
-  "data_publicacao": "2026-12-12"
+  "data_publicacao": "2026-12-12",
+  "data_atualizacao": "2026-12-14"
  },
  {
   "slug": "regularizacao-fundiaria-reurb-escritura",
