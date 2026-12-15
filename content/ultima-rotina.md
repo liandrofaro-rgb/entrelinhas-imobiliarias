@@ -1,20 +1,19 @@
-# Última rotina — 2026-12-13 (UTC)
+# Última rotina — 2026-12-15 10:08 (UTC)
 
-## Publicado (5)
-- STJ adia para 2027 o julgamento do Tema 1.443 (Airbnb em condomínios) — `stj-segunda-secao-tema-1443-airbnb-condominio-julgamento-adiado-2027` — Migalhas https://www.migalhas.com.br/quentes/470200/2-secao-do-stj-adia-para-2027-julgamento-sobre-airbnb-em-condominios (+ STJ oficial)
-- Juiz de SP mantém ITCMD de R$ 43,1 mi sobre trusts no exterior — `tjsp-12-vara-fazenda-itcmd-trusts-exterior-doacao-r-43-milhoes-mandado-seguranca-denegado` — Migalhas https://www.migalhas.com.br/quentes/470353/doacao-no-exterior-juiz-mantem-cobranca-de-r-43-mi-de-itcmd
-- TJSP (CSM): usucapião extrajudicial com herdeira interditada e conflito com a curadora — `tjsp-csm-usucapiao-extrajudicial-herdeira-interditada-conflito-curadora-via-judicial` — IRIB https://www.irib.org.br/usucapiao-extrajudicial-pessoa-interditada-ministerio-publico-intervencao-via-judicial/
-- Liminar paralisa clube na Ilha Rasa (Búzios) — `trf2-1-vara-federal-sao-pedro-da-aldeia-liminar-ilha-rasa-buzios-nas-rocas-club-imovel-da-uniao` — ConJur https://conjur.com.br/2026-dez-12/justica-federal-paralisa-obras-de-clube-de-luxo-na-ilha-rasa-em-buzios/
-- PL 3.359/2026: herdeiro preterido e holdings — `pl-3359-2026-camara-art-1824-codigo-civil-herdeiro-preterido-holdings-termo-inicial-ciencia` — IRIB https://www.irib.org.br/pl-busca-proteger-herdeiro-excluido-da-divisao-de-bens-ocultos-nos-casos-de-holdings/
+## Publicado (3)
+- STJ: falta de matrícula individualizada não impede usucapião — `stj-terceira-turma-usucapiao-matricula-individualizada-desnecessaria-aresp-3026652-df` — IRIB https://www.irib.org.br/usucapiao-matricula-individualizada-desnecessidade/ (+ acórdão em PDF)
+- TJGO mantém liminar que suspende parcelas de lote após atraso do loteamento — `tjgo-desembargador-loteamento-atraso-obras-suspensao-parcelas-lei-9514-tema-1095-liminar` — Migalhas https://www.migalhas.com.br/quentes/469558/desembargador-mantem-suspensao-de-parcelas-apos-atraso-em-loteamento
+- Turma Recursal do DF: Airbnb responde por imóvel em condições precárias — `turma-recursal-tjdft-airbnb-responde-condicoes-inadequadas-imovel-reservado-plataforma` — ConJur https://conjur.com.br/2026-dez-14/plataforma-de-hospedagem-responde-por-condicoes-inadequadas-de-imovel/
 
 ## Descartados
-- IBDFAM usucapião Cotia: já publicado (tjsp-cotia...). IRIB "Responde" (casas geminadas, união estável, usucapião/saisine): conteúdo restrito a associados. Artigo de opinião (estrangeiros), CAR/MGI, FMP rural, itens trabalhistas/CBS: fora do formato/áreas.
+- Já publicados: STJ imóvel submerso (REsp 2.230.789), área de risco no DF, partilha TJSC, usucapião Cotia (IBDFAM), Airbnb Tema 1.443.
+- Opinião/análise: ConJur Tema 1.348 (ITBI), Migalhas sobre direito de preferência. Conteúdo restrito a associados: IRIB Responde (cessão de herança, união estável). Institucionais/fora de área: ANOREG reforma tributária, PGR/Provimento 227, retrospectiva STJ (compilação).
+- Informativo STJ 909: item de banco financiador de obra já publicado.
 
 ## Fontes consultadas
-IRIB, IBDFAM, ConJur, Migalhas, ANOREG (inicial), STJ (notícia Airbnb). WebSearch trouxe pouco material novo; TJPA sem item novo verificado.
+IRIB, IBDFAM, ConJur, Migalhas, STJ (notícias e Informativos), STF (via buscas), CNJ/ANOREG e TJPA (buscas; sem item novo verificado). Meta de 5 não atingida: poucos itens novos e verificáveis.
 
 ## Atenção do dono
-- Airbnb: a página do STJ (datada de 04/12) já informa o adiamento; data da notícia usada = Migalhas (09/12).
-- ITCMD: sentença de 1ª instância; data da sentença e eventual recurso não informados; revise a síntese do raciocínio sobre EC 132.
-- Búzios: liminar; alegações são do MPF; datas da decisão não informadas; defesa não consta da fonte.
-- CSM usucapião: baseado na ementa do IRIB. PL 3.359: só a página do IRIB (sem acesso à Agência Câmara). Revise os parágrafos "Nas entrelinhas".
+- Usucapião/STJ: baseada na página do IRIB e no acórdão (PDF) lido por completo; data de divulgação = IRIB (14/12).
+- TJGO: liminar em recurso; mérito pendente; defesa só via argumentos do recurso. Revise "Nas entrelinhas".
+- Airbnb DF: decisão de Juizado (Turma Recursal), tema de consumo ligado a imóveis/locação por temporada; área limítrofe, avalie se mantém. A frase sobre outros casos em que plataformas não foram responsabilizadas baseia-se apenas em títulos de matérias relacionadas listadas no ConJur.

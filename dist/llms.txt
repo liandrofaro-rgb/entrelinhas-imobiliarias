@@ -81,6 +81,8 @@ Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a da
 
 ## Notícias recentes
 
+- [STJ: falta de matrícula individualizada do imóvel não impede o reconhecimento da usucapião.](https://liandrofaro.adv.br/noticia-stj-terceira-turma-usucapiao-matricula-individualizada-desnecessaria-aresp-3026652-df.html) (2026-12-14, STJ)
+- [Turma Recursal do DF mantém condenação do Airbnb por imóvel reservado em condições precárias.](https://liandrofaro.adv.br/noticia-turma-recursal-tjdft-airbnb-responde-condicoes-inadequadas-imovel-reservado-plataforma.html) (2026-12-14, TJDFT)
 - [Liminar da Justiça Federal paralisa obras de clube na Ilha Rasa, em Búzios, e exige livre acesso às praias.](https://liandrofaro.adv.br/noticia-trf2-1-vara-federal-sao-pedro-da-aldeia-liminar-ilha-rasa-buzios-nas-rocas-club-imovel-da-uniao.html) (2026-12-12, Justiça Federal (RJ))
 - [Juiz de SP mantém cobrança de R$ 43,1 milhões de ITCMD sobre patrimônio repassado a três irmãos por trusts no exterior.](https://liandrofaro.adv.br/noticia-tjsp-12-vara-fazenda-itcmd-trusts-exterior-doacao-r-43-milhoes-mandado-seguranca-denegado.html) (2026-12-11, TJSP)
 - [TJSP: usucapião extrajudicial não segue quando a curadora, que pede o imóvel só para si, anui em nome de herdeira interditada.](https://liandrofaro.adv.br/noticia-tjsp-csm-usucapiao-extrajudicial-herdeira-interditada-conflito-curadora-via-judicial.html) (2026-12-11, TJSP)
@@ -102,6 +104,7 @@ Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a da
 - [Projeto na Câmara propõe dobrar para 60 salários mínimos o limite que dispensa escritura pública na compra de imóveis.](https://liandrofaro.adv.br/noticia-pl-2103-2026-camara-art-108-codigo-civil-escritura-publica-limite-60-salarios-minimos.html) (2026-12-02, Câmara dos Deputados)
 - [Justiça de SC manda corrigir sobrenome da mãe em três certidões para viabilizar inventário extrajudicial.](https://liandrofaro.adv.br/noticia-tjsc-barra-velha-retificacao-sobrenome-mae-certidoes-viabiliza-inventario-extrajudicial.html) (2026-12-02, TJSC)
 - [TJSP: indisponibilidade averbada antes da prenotação barra registro de cessão gratuita feita em inventário.](https://liandrofaro.adv.br/noticia-tjsp-csm-inventario-cessao-gratuita-viuvo-indisponibilidade-anterior-prenotacao-registro-negado.html) (2026-12-02, TJSP)
+- [TJGO mantém liminar que suspende parcelas de lote após atraso na entrega das obras do loteamento.](https://liandrofaro.adv.br/noticia-tjgo-desembargador-loteamento-atraso-obras-suspensao-parcelas-lei-9514-tema-1095-liminar.html) (2026-12-02, TJGO)
 - [STJ afasta usucapião em área de inflamáveis no DF ocupada há mais de 20 anos.](https://liandrofaro.adv.br/noticia-stj-terceira-turma-usucapiao-afastada-setor-inflamaveis-sul-df-area-risco-resp-2102586.html) (2026-12-01, STJ)
 - [STJ admite ação rescisória contra decisão que deu posse de fazenda errada por falha em perícia.](https://liandrofaro.adv.br/noticia-stj-terceira-turma-acao-rescisoria-decisao-interlocutoria-imissao-posse-fazenda-errada-resp-2270619.html) (2026-12-01, STJ)
 - [STJ: bem de família legal não exige residência ou locação anterior à penhora, decide a Segunda Turma.](https://liandrofaro.adv.br/noticia-stj-segunda-turma-bem-de-familia-sem-residencia-previa-penhora-resp-2295147.html) (2026-12-01, STJ)
@@ -138,9 +141,6 @@ Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a da
 - [TJPR: venda de imóvel rural a brasileiros pode ser registrada mesmo que a compra anterior por estrangeira não tivesse autorização do Incra.](https://liandrofaro.adv.br/noticia-tjpr-duvida-registral-imovel-rural-aquisicao-estrangeira-sem-autorizacao-incra-venda-a-brasileiros.html) (2026-11-16, TJPR)
 - [TRF-2 mantém ordem para União, Prefeitura do Rio e Banco do Brasil garantirem moradia no Minha Casa, Minha Vida.](https://liandrofaro.adv.br/noticia-trf2-minha-casa-minha-vida-jacarepagua-invasoes-uniao-municipio-banco-do-brasil-moradia.html) (2026-11-15, TRF-2)
 - [TRF-1: preferência do coproprietário só vale na arrematação, e não autoriza adjudicação antes do leilão.](https://liandrofaro.adv.br/noticia-trf1-coproprietario-preferencia-arrematacao-nao-autoriza-adjudicacao-antecipada-execucao-fiscal.html) (2026-11-13, TRF-1)
-- [TJGO: ação sobre Tabela Price não autoriza trocar o pagamento das parcelas por depósito judicial.](https://liandrofaro.adv.br/noticia-tjgo-tabela-price-revisional-deposito-judicial-nao-substitui-parcelas-incorporadora.html) (2026-11-13, TJGO)
-- [STF afasta imunidade penal em crimes patrimoniais entre familiares; modulação dos efeitos fica para 18 de novembro.](https://liandrofaro.adv.br/noticia-stf-adpf-1185-1241-escusas-absolutorias-art-181-codigo-penal-violencia-patrimonial-familiares-modulacao.html) (2026-11-13, STF)
-- [TJDFT: curador não pode doar bem do curatelado nem com alvará, mesmo que a intenção seja anterior à interdição.](https://liandrofaro.adv.br/noticia-tjdft-doacao-imovel-curatelado-alvara-judicial-vedacao-curador-intencao-anterior-interdicao.html) (2026-11-13, TJDFT)
 
 ## Optional
 
