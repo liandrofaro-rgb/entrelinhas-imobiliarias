@@ -1,19 +1,22 @@
-# Última rotina — 2026-12-15 10:08 (UTC)
+# Última rotina — 2026-12-17 (UTC)
 
-## Publicado (3)
-- STJ: falta de matrícula individualizada não impede usucapião — `stj-terceira-turma-usucapiao-matricula-individualizada-desnecessaria-aresp-3026652-df` — IRIB https://www.irib.org.br/usucapiao-matricula-individualizada-desnecessidade/ (+ acórdão em PDF)
-- TJGO mantém liminar que suspende parcelas de lote após atraso do loteamento — `tjgo-desembargador-loteamento-atraso-obras-suspensao-parcelas-lei-9514-tema-1095-liminar` — Migalhas https://www.migalhas.com.br/quentes/469558/desembargador-mantem-suspensao-de-parcelas-apos-atraso-em-loteamento
-- Turma Recursal do DF: Airbnb responde por imóvel em condições precárias — `turma-recursal-tjdft-airbnb-responde-condicoes-inadequadas-imovel-reservado-plataforma` — ConJur https://conjur.com.br/2026-dez-14/plataforma-de-hospedagem-responde-por-condicoes-inadequadas-de-imovel/
+## Publicado (5)
+- STJ: relator vota que doação de imóvel antes da ação de alimentos não é fraude à execução; vista — `stj-terceira-turma-doacao-imovel-filha-fraude-execucao-alimentos-vista-resp-2305450` — IBDFAM https://ibdfam.org.br/noticias/stj-analisa-penhora-de-imovel-doado-a-filha-antes-de-acao-de-alimentos
+- TJDFT: extinção de condomínio pro indiviso após partilha de união estável — `tjdft-oitava-turma-civel-extincao-condominio-pro-indiviso-partilha-uniao-estavel-alienacao-judicial` — IRIB https://www.irib.org.br/partilha-uniao-estavel-dissolucao-condominio-pro-indiviso-extincao-alienacao-judicial/
+- TJMG: usucapião extraordinária em parcelamento irregular — `tjmg-segunda-camara-civel-usucapiao-extraordinaria-parcelamento-irregular-nova-lima` — IRIB https://www.irib.org.br/usucapiao-extraordinaria-parcelamento-irregular-do-solo-aquisicao-originaria-da-propriedade-previa-regularizacao-urbanistica-desnecessidade/
+- TJAL/CNJ: Moradia Legal entrega 200 títulos em Batalha (AL) — `tjal-moradia-legal-batalha-200-titulos-regularizacao-fundiaria` — CNJ https://www.cnj.jus.br/moradia-legal-200-familias-sao-beneficiadas-no-municipio-de-batalha-al/
+- Porto Alegre: juíza anula guias de ITBI aplicando Tema 1.348 — `tjrs-8-vara-fazenda-porto-alegre-itbi-imunidade-integralizacao-capital-arbitramento-fisco` — ConJur https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/
 
 ## Descartados
-- Já publicados: STJ imóvel submerso (REsp 2.230.789), área de risco no DF, partilha TJSC, usucapião Cotia (IBDFAM), Airbnb Tema 1.443.
-- Opinião/análise: ConJur Tema 1.348 (ITBI), Migalhas sobre direito de preferência. Conteúdo restrito a associados: IRIB Responde (cessão de herança, união estável). Institucionais/fora de área: ANOREG reforma tributária, PGR/Provimento 227, retrospectiva STJ (compilação).
-- Informativo STJ 909: item de banco financiador de obra já publicado.
+- Já publicados: TJSC neto/pai desaparecido, STJ ex-cônjuge/imóvel incomunicável, STJ sobreposição de matrículas (Tocantins), Airbnb Tema 1.443, bem de família REsp 2.295.147.
+- Opinião: ConJur sobre escritura x usucapião extrajudicial. Restritos a associados: IRIB Responde (ITCMD em formal de partilha; incorporação). 
+- Fora de área/institucional: Provimento CNJ 259/2026 (finanças de cartórios), paternidade/avós (Corte Especial), pets, PL 3.024/2026, Cofeci (decisão antiga).
 
 ## Fontes consultadas
-IRIB, IBDFAM, ConJur, Migalhas, STJ (notícias e Informativos), STF (via buscas), CNJ/ANOREG e TJPA (buscas; sem item novo verificado). Meta de 5 não atingida: poucos itens novos e verificáveis.
+IBDFAM, IRIB, ConJur, Migalhas, ANOREG, CNJ, STJ (buscas; Informativos 910/911 não abriram pelo curl), TJPA (sem item de dezembro).
 
 ## Atenção do dono
-- Usucapião/STJ: baseada na página do IRIB e no acórdão (PDF) lido por completo; data de divulgação = IRIB (14/12).
-- TJGO: liminar em recurso; mérito pendente; defesa só via argumentos do recurso. Revise "Nas entrelinhas".
-- Airbnb DF: decisão de Juizado (Turma Recursal), tema de consumo ligado a imóveis/locação por temporada; área limítrofe, avalie se mantém. A frase sobre outros casos em que plataformas não foram responsabilizadas baseia-se apenas em títulos de matérias relacionadas listadas no ConJur.
+- TJDFT e TJMG: baseados na ementa publicada pelo IRIB (acórdão completo não lido). data_publicacao = DJe (11/12 e 30/11), pois o IRIB não mostra data de postagem.
+- STJ (doação): julgamento em andamento, só o voto do relator; "Nas entrelinhas" é interpretação.
+- TJAL/CNJ: fato institucional, não decisão; avalie se mantém.
+- ITBI Porto Alegre: sentença de 1º grau; a ConJur não informa data da sentença nem se houve recurso.
