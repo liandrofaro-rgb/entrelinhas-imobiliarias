@@ -11204,5 +11204,275 @@
     "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/"
    }
   ]
+ },
+ {
+  "slug": "stj-segunda-turma-desapropriacao-desvalorizacao-presumida-area-remanescente-resp-1856160",
+  "titulo": "STJ: desvalorização apenas presumida da área que sobra após desapropriação não entra na indenização.",
+  "titulo_seo": "Desapropriação: STJ afasta desvalorização presumida",
+  "subtitulo": "A Segunda Turma manteve a exclusão do valor e lembrou que prejuízo que ainda não ocorreu pode ser cobrado depois, em ação própria, se se concretizar.",
+  "descricao": "Em desapropriação parcial de propriedade rural para uma estação de tratamento de esgoto, o STJ negou incluir na indenização a desvalorização futura e presumida do restante da área.",
+  "orgao": "STJ",
+  "area": "Desapropriação e moradia",
+  "data_publicacao": "2026-12-15",
+  "imagem": "ilustracao-desapropriacao.svg",
+  "imagem_alt": "Ilustração de uma casa com uma faixa de terreno recortada e uma placa de obra pública ao lado",
+  "resumo": [
+   "A ==Segunda Turma do STJ== manteve fora da indenização a desvalorização apenas presumida do restante de um imóvel parcialmente desapropriado.",
+   "A área foi desapropriada para a construção de uma ==estação de tratamento de esgoto==.",
+   "Segundo o relator, perdas ==que ainda não ocorreram== não podem ser indenizadas agora, mas podem ser cobradas depois em ação própria, se de fato acontecerem.",
+   "O STJ também não reexaminou provas nem aceitou nulidades levantadas fora de hora.",
+   "A notícia relata decisão unânime, relatada pelo ministro Afrânio Vilela (REsp 1.856.160)."
+  ],
+  "aconteceu": [
+   "Parte de uma **propriedade rural** foi desapropriada para a construção de uma **estação de tratamento de esgoto**. Na primeira instância, a indenização incluiu também a **desvalorização da área remanescente**, isto é, do pedaço do imóvel que continuou com o dono.",
+   "O **TJSP** retirou esse valor. Para o tribunal paulista, perdas futuras não podem ser presumidas; o proprietário poderia, se elas ocorressem, pedir a reparação depois.",
+   "O dono recorreu ao STJ. Argumentou que deixar o prejuízo para outro processo violaria a exigência de indenização **justa, prévia e em dinheiro**. Também sustentou que defeitos do processo deveriam ter sido reconhecidos pelo tribunal de ofício, na remessa necessária, embora ele próprio não tivesse recorrido da sentença."
+  ],
+  "lei": [
+   "Decreto-lei 3.365/1941 (lei geral das desapropriações), citado pelo recorrente.",
+   "Súmula 282 do STF e Súmula 7 do STJ, aplicadas ao recurso."
+  ],
+  "decisao_titulo": "O que o STJ decidiu",
+  "decisao": [
+   "Segundo a Migalhas, a **Segunda Turma acompanhou por unanimidade** o relator, ministro **Afrânio Vilela**, e manteve a exclusão da desvalorização presumida. O ministro afirmou que prejuízos que ainda não aconteceram não podem ser indenizados agora, mas podem ser reclamados depois, em ação própria, caso se concretizem.",
+   "Quanto às questões processuais, o proprietário **não tinha legitimidade** para invocar a remessa necessária, já que esse mecanismo não pode piorar a situação da Fazenda. As nulidades, por sua vez, devem ser alegadas na primeira oportunidade, sob pena de preclusão.",
+   "O pedido de nova perícia de engenharia esbarrou na falta de prequestionamento (Súmula 282 do STF) e na proibição de reexaminar fatos e provas em recurso especial (Súmula 7 do STJ). A notícia não informa a data do julgamento."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas: indenização cobre o dano que se prova, não o que se teme",
+  "entrelinhas": [
+   "**O conflito de fundo.** Na desapropriação parcial, o proprietário teme que a obra pública reduza o valor do que sobrou. O poder público, por sua vez, só deve pagar por prejuízo real. A decisão fica do lado de exigir demonstração do dano.",
+   "**Presumir não é provar.** Segundo o relator, uma desvalorização apenas esperada, sem ter acontecido, não entra no cálculo. A exigência de indenização justa e prévia, nesse entendimento, não alcança prejuízo hipotético.",
+   "**A porta não se fecha.** O próprio relator observou que, se a perda futura se concretizar, ela pode ser cobrada depois, em ação própria. Isso muda o ônus: quem alega precisa esperar e comprovar.",
+   "**Limites.** É decisão de turma sobre um caso específico, e parte do recurso nem chegou ao mérito por razões processuais. Cada desapropriação depende da perícia e das provas do respectivo processo."
+  ],
+  "sintese": "Em uma frase: **o STJ manteve fora da indenização a desvalorização apenas presumida do restante do imóvel, lembrando que o dano futuro, se vier, pode ser cobrado depois.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Segunda Turma"
+   ],
+   [
+    "Relator",
+    "Ministro Afrânio Vilela"
+   ],
+   [
+    "Processo",
+    "REsp 1.856.160"
+   ],
+   [
+    "Votação",
+    "Unânime, segundo a Migalhas"
+   ],
+   [
+    "Divulgação pela fonte",
+    "15 de dezembro de 2026 (Migalhas)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Migalhas ↗",
+    "url": "https://www.migalhas.com.br/quentes/470643/stj-afasta-indenizacao-por-desvalorizacao-presumida-em-desapropriacao"
+   }
+  ]
+ },
+ {
+  "slug": "stj-terceira-turma-arrematacao-perfeita-acordo-posterior-nao-desfaz-resp-2254552",
+  "titulo": "STJ: acordo entre credor e devedor feito depois da arrematação não desfaz a venda do imóvel em leilão judicial.",
+  "titulo_seo": "STJ: acordo posterior não desfaz arrematação",
+  "subtitulo": "A Terceira Turma entendeu que as assinaturas exigidas já estavam colhidas antes do acordo, de modo que a arrematação estava perfeita.",
+  "descricao": "A Terceira Turma do STJ manteve a arrematação de um imóvel em leilão judicial, mesmo com acordo posterior que quitaria a dívida da execução.",
+  "orgao": "STJ",
+  "area": "Direito imobiliário",
+  "data_publicacao": "2026-12-15",
+  "imagem": "ilustracao-balanca.svg",
+  "imagem_alt": "Ilustração de uma balança da justiça ao lado de uma casa e de um martelo de leilão",
+  "resumo": [
+   "A ==Terceira Turma do STJ== manteve a arrematação de um imóvel levado a leilão em execução judicial.",
+   "Depois da venda, credor e devedor fizeram ==acordo para quitar a dívida== e tentaram desfazê-la.",
+   "Pelo art. 903 do CPC, a arrematação fica ==perfeita, acabada e irretratável== com a assinatura do auto.",
+   "As assinaturas do leiloeiro, do arrematante e do juiz vieram ==antes do acordo==; a do juiz foi lançada em decisão que fez as vezes do auto.",
+   "A decisão foi unânime e o relator foi o ministro Ricardo Villas Bôas Cueva (REsp 2.254.552)."
+  ],
+  "aconteceu": [
+   "Em um processo de **execução**, um imóvel foi a **leilão judicial** e arrematado. Depois da arrematação, o credor e o devedor firmaram um **acordo** para quitar a dívida e tentaram desfazer a venda.",
+   "O **TJSP** entendeu que a arrematação já estava **perfeita e acabada** quando o acordo foi celebrado e afastou o desfazimento. Os recorrentes foram ao STJ questionando o cumprimento das formalidades legais: alegaram que a assinatura do juiz em uma decisão judicial não substituiria a assinatura do auto de arrematação.",
+   "A notícia não informa os valores, a identidade das partes nem as datas exatas do leilão e do acordo."
+  ],
+  "lei": [
+   "Código de Processo Civil, art. 903."
+  ],
+  "decisao_titulo": "O que o STJ decidiu",
+  "decisao": [
+   "A **Terceira Turma negou provimento** ao recurso especial, por unanimidade, e manteve o acórdão do TJSP. O relator, ministro **Ricardo Villas Bôas Cueva**, lembrou que, segundo o art. 903 do CPC, a arrematação se torna perfeita, acabada e irretratável depois da assinatura do auto pelo juiz, pelo arrematante e pelo leiloeiro.",
+   "Para o relator, as formalidades foram cumpridas: as assinaturas do leiloeiro e do arrematante e a do juiz, esta lançada em uma decisão que fez as vezes do auto, ocorreram **antes do acordo**.",
+   "Por isso, o acordo posterior **não produziu efeitos perante o arrematante**, preservando o direito que ele adquiriu com a compra em leilão. A notícia não traz a data do julgamento na sessão."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas: o leilão judicial depende de segurança para quem compra",
+  "entrelinhas": [
+   "**O conflito de fundo.** De um lado, credor e devedor, que podem querer resolver a dívida por acordo. Do outro, quem comprou o imóvel em leilão confiando no processo. A decisão protege esse terceiro.",
+   "**Há um momento em que a venda se fecha.** A lei diz que a arrematação fica irretratável com o auto assinado. Depois desse marco, segundo o STJ, um acordo entre as partes originais não volta no tempo para desfazê-la.",
+   "**A forma e a substância.** O relator considerou que a assinatura do juiz em uma decisão pôde suprir o auto de arrematação, desde que anterior ao acordo. O foco esteve em saber se a arrematação já estava concluída, não em um rótulo de documento.",
+   "**Limites.** É decisão de turma num caso concreto, e a notícia não detalha o acórdão. Situações com outros marcos temporais ou outras irregularidades podem ter resultado diferente."
+  ],
+  "sintese": "Em uma frase: **se as assinaturas da arrematação foram colhidas antes do acordo entre credor e devedor, o STJ entende que a venda do imóvel em leilão judicial permanece.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Terceira Turma"
+   ],
+   [
+    "Relator",
+    "Ministro Ricardo Villas Bôas Cueva"
+   ],
+   [
+    "Processo",
+    "REsp 2.254.552"
+   ],
+   [
+    "Votação",
+    "Unânime, segundo a Migalhas"
+   ],
+   [
+    "Divulgação pela fonte",
+    "15 de dezembro de 2026 (Migalhas)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Migalhas ↗",
+    "url": "https://www.migalhas.com.br/quentes/470614/stj-mantem-arrematacao-apesar-de-acordo-posterior-sobre-divida"
+   }
+  ]
+ },
+ {
+  "slug": "tjgo-setima-camara-civel-coproprietaria-execucao-divida-condominial-propter-rem-decisao-monocratica",
+  "titulo": "TJGO: coproprietária que assinou a promessa de compra e venda pode ser incluída em execução de dívida condominial, em decisão monocrática.",
+  "titulo_seo": "TJGO inclui coproprietária em execução condominial",
+  "subtitulo": "O relator afastou o art. 513, § 5º, do CPC e entendeu que, por a dívida ser propter rem, quem integrou o negócio não é terceiro estranho.",
+  "descricao": "O TJGO reformou decisão e admitiu incluir no polo passivo a coproprietária de imóvel com dívida de condomínio, que responderá só pelas despesas ligadas ao bem.",
+  "orgao": "TJGO",
+  "area": "Condomínio",
+  "data_publicacao": "2026-12-08",
+  "imagem": "ilustracao-predio.svg",
+  "imagem_alt": "Ilustração de um prédio residencial com uma balança ao lado",
+  "resumo": [
+   "Em decisão ==monocrática==, o TJGO admitiu incluir uma coproprietária no polo passivo da execução de dívida condominial.",
+   "Ela havia assinado, com o marido, a ==promessa de compra e venda== do imóvel, mas não participou da fase de conhecimento da cobrança.",
+   "O relator entendeu que a obrigação é ==propter rem== e afastou o art. 513, § 5º, do CPC.",
+   "Ela poderá impugnar a execução e responderá ==apenas pelas dívidas ligadas ao imóvel==, não por débitos pessoais do executado.",
+   "É decisão individual de relator em agravo de instrumento, sujeita a recurso."
+  ],
+  "aconteceu": [
+   "Um condomínio cobrou despesas condominiais de um homem. A **1ª Vara Cível de Caldas Novas (GO)** o condenou, e o TJGO manteve a condenação. Em outro processo, na **15ª Vara Cível de Curitiba**, o condomínio era executado por uma empresa de cobrança, credora por sub-rogação, e o juízo determinou a penhora no rosto dos autos da cobrança original.",
+   "Nessa execução, a empresa descobriu que uma mulher, que não fora parte da ação, era **coproprietária** do imóvel ao lado do executado: ela havia assinado com o marido a **promessa de compra e venda**. A empresa pediu a inclusão dela no polo passivo.",
+   "A primeira instância negou o pedido, com base no **art. 513, § 5º, do CPC**, por entender que a medida afastaria o contraditório de quem não participou da fase de conhecimento. A empresa recorreu por agravo de instrumento, sustentando que a dívida acompanha o imóvel."
+  ],
+  "lei": [
+   "Código Civil, arts. 1.336, I, e 1.345.",
+   "Código de Processo Civil, art. 513, § 5º."
+  ],
+  "decisao_titulo": "O que o TJGO decidiu",
+  "decisao": [
+   "O relator, juiz substituto em segundo grau **Ricardo Prata**, da 7ª Câmara Cível, decidiu **sozinho (decisão monocrática)** e afastou o art. 513, § 5º, do CPC. Segundo a ConJur, essa norma trata de fiador ou de quem assumiu obrigação de garantia, o que não é o caso: a obrigação da coproprietária é **propter rem**, ou seja, decorre da relação dela com o imóvel.",
+   "Ele citou precedentes do STJ (REsp 1.872.920 e AgInt no AREsp 3.053.008) admitindo incluir o titular do bem no polo passivo mesmo sem intimação na cobrança original. Para o relator, a coadquirente participou desde o início do negócio que gerou as despesas e, por isso, não é terceira estranha à relação que originou o débito.",
+   "Quanto ao contraditório, ela poderá **impugnar a execução** depois de intimada, alegando ilegitimidade, inexigibilidade ou excesso. E responderá **apenas pelas dívidas condominiais** vinculadas ao imóvel, não por débitos pessoais do executado, como honorários de sucumbência. Processo: 5843112-89.2026.8.09.0024."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas: quem compra junto pode responder junto pelo condomínio",
+  "entrelinhas": [
+   "**O conflito de fundo.** O condomínio, ou quem o sucedeu na cobrança, quer receber de quem é dono do imóvel. A coproprietária alegava não ter participado do processo em que a dívida foi reconhecida. A decisão pesou a natureza da dívida contra esse argumento.",
+   "**Dívida do imóvel, não só da pessoa.** Pela natureza propter rem, segundo o relator, a obrigação acompanha o bem e quem o adquiriu. Quem assinou o negócio que originou as despesas, na visão dele, não é um estranho.",
+   "**Defesa continua possível.** A inclusão não encerra o debate: ela poderá impugnar a execução e a responsabilidade ficou limitada às dívidas do imóvel, sem alcançar débitos pessoais do outro devedor.",
+   "**Limites.** É decisão individual do relator, sujeita a recurso, em caso com fatos específicos. Não é tese firmada pelo colegiado, e o resultado pode variar em outras situações."
+  ],
+  "sintese": "Em uma frase: **o TJGO admitiu incluir em execução condominial a coproprietária que assinou a promessa de compra e venda, por a dívida seguir o imóvel, preservando seu direito de se defender.**",
+  "dados": [
+   [
+    "Tribunal",
+    "TJGO · 7ª Câmara Cível (decisão monocrática)"
+   ],
+   [
+    "Relator",
+    "Juiz substituto em segundo grau Ricardo Prata"
+   ],
+   [
+    "Processo",
+    "5843112-89.2026.8.09.0024"
+   ],
+   [
+    "Divulgação pela fonte",
+    "8 de dezembro de 2026 (ConJur)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "ConJur ↗",
+    "url": "https://conjur.com.br/2026-dez-08/natureza-propter-rem-autoriza-incluir-coadquirente-na-execucao-de-condominio/"
+   }
+  ]
+ },
+ {
+  "slug": "tjmg-barbacena-2-vara-civel-despejo-escritorio-advocacia-inviolabilidade-prazo-retirada-bens",
+  "titulo": "Barbacena (MG): inviolabilidade do escritório de advocacia não impede despejo por falta de pagamento, mas juiz dá prazo para retirada de bens e documentos.",
+  "titulo_seo": "Despejo de escritório de advocacia: juiz dá 5 dias",
+  "subtitulo": "A 2ª Vara Cível reconheceu a prerrogativa do advogado, mas entendeu que ela não barra a restituição do imóvel aos locadores, desde que o sigilo seja preservado.",
+  "descricao": "Em ação de despejo de sala comercial sem pagamento desde 2023, a Justiça de Barbacena (MG) concedeu cinco dias para retirar documentos e bens do escritório antes de novo mandado.",
+  "orgao": "TJMG",
+  "area": "Locação",
+  "data_publicacao": "2026-12-10",
+  "imagem": "ilustracao-chave.svg",
+  "imagem_alt": "Ilustração de uma chave sobre um contrato de locação ao lado de uma sala comercial",
+  "resumo": [
+   "Um juiz da ==2ª Vara Cível de Barbacena (MG)== manteve a possibilidade de despejo de sala comercial onde funcionava um escritório de advocacia.",
+   "Os aluguéis estavam ==sem pagamento desde março de 2023==, segundo a ConJur.",
+   "Para o juiz, a ==inviolabilidade do escritório== (Lei 8.906/1994, art. 7º, II) não impede o despejo, desde que o sigilo profissional seja preservado.",
+   "Ele deu ==5 dias== para retirar documentos e bens; depois, será expedido novo mandado de despejo compulsório.",
+   "Pedido dos locadores para apreender documentos e enviá-los à polícia foi considerado imprudente."
+  ],
+  "aconteceu": [
+   "Dois proprietários de uma **sala comercial** ajuizaram ação contra o locatário, que deixou de pagar os aluguéis em **março de 2023**. O locatário alegou que o imóvel era ocupado por outro profissional com quem trabalhava e que ele só frequentava o local por causa dessa parceria. O juiz reconheceu a validade do contrato e a ocupação efetiva da sala pelo réu.",
+   "Em **setembro de 2026**, a sentença condenou o locatário a pagar aluguéis e encargos até a desocupação, rescindiu o contrato e decretou o despejo dele e dos demais ocupantes, com 15 dias para sair voluntariamente. Como a ordem não foi cumprida, foi expedido mandado de despejo compulsório, devolvido sem cumprimento.",
+   "Os oficiais de Justiça constataram que no imóvel funcionava um **escritório de advocacia**. Um dos advogados disse não fazer parte do processo e não ter onde guardar os bens e documentos. Os locadores pediram novo mandado."
+  ],
+  "lei": [
+   "Lei 8.906/1994 (Estatuto da Advocacia e da OAB), art. 7º, II."
+  ],
+  "decisao_titulo": "O que o juiz decidiu",
+  "decisao": [
+   "O juiz **Marcos Alves de Andrade** reconheceu que o escritório é protegido pela **inviolabilidade** prevista no art. 7º, II, do Estatuto da Advocacia. Para ele, porém, essa prerrogativa **não impede o despejo**, desde que a execução preserve o sigilo profissional. A ordem busca a restituição do imóvel aos locadores, e não a apreensão ou o exame de documentos.",
+   "Ele concedeu ao locatário e aos demais ocupantes **5 dias** para retirar documentos, equipamentos e bens ligados à advocacia. Encerrado o prazo, será expedido novo mandado de despejo compulsório. Segundo a ConJur, integrantes da Comissão de Prerrogativas da OAB de Barbacena se dispuseram a acompanhar a diligência.",
+   "O juiz também considerou **imprudente** o pedido dos locadores para apreender documentos e equipamentos profissionais e encaminhá-los à polícia, em razão do sigilo. A retirada e a guarda do acervo cabem aos profissionais responsáveis. Processo: 5002459-73.2023.8.13.0056."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas: proteger o sigilo sem travar a devolução do imóvel",
+  "entrelinhas": [
+   "**O conflito de fundo.** De um lado, o direito dos proprietários de reaver o imóvel de quem não paga. De outro, a proteção legal ao escritório de advocacia e ao sigilo dos clientes. A decisão tenta conciliar os dois.",
+   "**Prerrogativa não é imunidade contra o despejo.** Segundo o juiz, a inviolabilidade protege o sigilo, não impede que o locador receba o imóvel de volta depois de sentença.",
+   "**O prazo é o ponto prático.** Os cinco dias servem para que os próprios responsáveis retirem e guardem o acervo, evitando que oficiais de Justiça ou os locadores tenham contato com documentos sigilosos.",
+   "**Limites.** É decisão de primeira instância, num caso específico, e a ConJur não informa se houve recurso. Em outros contextos, o juiz poderia ponderar de outra forma."
+  ],
+  "sintese": "Em uma frase: **a Justiça de Barbacena entendeu que a inviolabilidade do escritório de advocacia não barra o despejo, mas deu prazo para retirar bens e documentos protegidos pelo sigilo.**",
+  "dados": [
+   [
+    "Juízo",
+    "TJMG · 2ª Vara Cível da Comarca de Barbacena"
+   ],
+   [
+    "Juiz",
+    "Marcos Alves de Andrade"
+   ],
+   [
+    "Processo",
+    "5002459-73.2023.8.13.0056"
+   ],
+   [
+    "Divulgação pela fonte",
+    "10 de dezembro de 2026 (ConJur)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "ConJur ↗",
+    "url": "https://conjur.com.br/2026-dez-10/inviolabilidade-de-escritorio-de-advocacia-nao-obsta-ordem-de-despejo/"
+   }
+  ]
  }
 ]
