@@ -89,8 +89,9 @@
    "area": "Registro de imóveis",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'como averbar construção na matrícula em Belém' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-14"
+   "status": "rascunho",
+   "data": "2026-12-14",
+   "slug": "averbacao-construcao-sem-habite-se"
   },
   {
    "pergunta": "Isenção da taxa de ocupação da SPU: quem tem direito e como pedir",
@@ -115,6 +116,38 @@
    "intencao": "informativa",
    "status": "sugerida",
    "data": "2026-12-14"
+  },
+  {
+   "pergunta": "Matrícula do imóvel é a mesma coisa que escritura? Não: a escritura é o contrato, a matrícula é o registro",
+   "area": "Registro de imóveis",
+   "evidencia": "preenchimento automático do Google: \"matrícula do imóvel é a mesma coisa que escritura\" (sugestoes_google, 11.12.2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-21"
+  },
+  {
+   "pergunta": "Legitimação fundiária x usucapião: qual a diferença e qual vale no meu caso",
+   "area": "REURB",
+   "evidencia": "preenchimento automático do Google: \"legitimação fundiária x usucapião\" (sugestoes_google, 11.12.2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-21"
+  },
+  {
+   "pergunta": "Doação com usufruto paga imposto? ITCMD no Pará sobre a doação aos filhos",
+   "area": "Doação e planejamento",
+   "evidencia": "preenchimento automático do Google (sugestoes_google, coletado em Belém em 11.12.2026); o site não apareceu na busca monitorada em 21.12.2026 (\"doação com usufruto paga imposto\")",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-21"
+  },
+  {
+   "pergunta": "RIP SPU consulta: como descobrir o número do imóvel em terreno de marinha e o que ele mostra",
+   "area": "Terrenos de marinha",
+   "evidencia": "preenchimento automático do Google: \"rip spu consulta\" (sugestoes_google, 11.12.2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-21"
   }
  ]
 }
