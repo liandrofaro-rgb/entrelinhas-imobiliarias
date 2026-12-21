@@ -89,9 +89,10 @@
    "area": "Registro de imóveis",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'como averbar construção na matrícula em Belém' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-14",
-   "slug": "averbacao-construcao-sem-habite-se"
+   "slug": "averbacao-construcao-sem-habite-se",
+   "publicado_em": "2026-12-21"
   },
   {
    "pergunta": "Isenção da taxa de ocupação da SPU: quem tem direito e como pedir",

@@ -3110,5 +3110,139 @@
    "texto": "Título de terra, CCIR, CAR, georreferenciamento e registro do imóvel rural."
   },
   "data_publicacao": "2026-12-21"
+ },
+ {
+  "slug": "averbacao-construcao-sem-habite-se",
+  "titulo": "Averbação de construção sem habite-se: o cartório só aceita nas exceções da lei, e fora delas o caminho passa pela prefeitura.",
+  "titulo_seo": "Averbação de construção sem habite-se",
+  "titulo_capa": "Averbação de construção sem habite-se",
+  "subtitulo": "A casa térrea de baixa renda pronta há mais de cinco anos e a edificação regularizada pela Reurb-S dispensam o documento; nos demais casos, a matrícula continua mostrando só o terreno.",
+  "descricao": "Averbação de construção sem habite-se: quando o cartório aceita (art. 247-A da Lei 6.015/1973 e art. 63 da Lei 13.465/2017), por que a regra geral exige o documento da prefeitura, o que decidiu a Corregedoria de SP e como a questão aparece em Belém.",
+  "area": "Registro de imóveis",
+  "formato": "guia",
+  "resposta": [
+   "Em regra, não. A averbação de construção na matrícula depende de documento da autoridade competente, que é o **habite-se** da prefeitura. A lei abre duas exceções: a **casa residencial térrea de uma só família**, concluída há mais de cinco anos em área predominantemente de baixa renda (art. 247-A da Lei 6.015/1973), e a **edificação em núcleo regularizado pela Reurb-S** (art. 63 da Lei 13.465/2017).",
+   "Fora dessas hipóteses, o caminho é regularizar a obra na prefeitura e só depois levar o documento ao cartório de registro de imóveis."
+  ],
+  "abertura": [
+   "É comum, em Belém e em todo o país, a casa existir há décadas e a matrícula descrever apenas um terreno. A diferença aparece na hora de vender, financiar, fazer inventário ou partilhar o imóvel: o comprador, o banco ou o herdeiro descobre que, para o registro, ali não há construção alguma.",
+   "O ato que corrige isso é a **averbação de construção**, isto é, a anotação na matrícula de que o terreno recebeu uma edificação. A dúvida que mais aparece nas buscas é se ela pode ser feita sem o habite-se. A resposta depende de a casa se encaixar em uma das duas exceções que a lei criou."
+  ],
+  "secoes": [
+   {
+    "titulo": "O cartório pode averbar a construção sem habite-se?",
+    "paragrafos": [
+     "Como regra, não pode. A Lei de Registros Públicos (Lei 6.015/1973) manda averbar na matrícula a edificação, a reconstrução e a demolição de imóveis (art. 167, II, item 4). O art. 246, § 1º, completa que essas averbações são feitas a requerimento dos interessados, com firma reconhecida, e instruídas com **documento comprobatório fornecido pela autoridade competente**. Para a construção, essa autoridade é a prefeitura, e o documento é o **habite-se**, também chamado de certificado de conclusão ou aceitação da obra, que atesta que a edificação seguiu a legislação municipal.",
+     "Os órgãos que fiscalizam os cartórios aplicam a regra com rigor. Em 03.12.2025, a Corregedoria Geral da Justiça de São Paulo julgou o Recurso Administrativo 1035590-68.2025.8.26.0576 (rel. Des. Francisco Loureiro, Corregedor Geral), de São José do Rio Preto, e manteve a recusa de uma averbação. A interessada alegava que uma sentença havia dispensado o habite-se, mas a Corregedoria entendeu que a sentença apenas mandara expedir o documento sem o pagamento do ISS, e não o substituía. A ementa resume:",
+     "> “A averbação de construção sem o “habite-se” é vedada” | CGJSP, Recurso Administrativo 1035590-68.2025.8.26.0576",
+     "A decisão vale para São Paulo, mas o raciocínio decorre da lei federal e serve de referência para cartórios de outros estados."
+    ]
+   },
+   {
+    "titulo": "Quando a lei dispensa o habite-se?",
+    "paragrafos": [
+     "A primeira exceção veio com a **Lei 13.865, de 08.08.2019**, que incluiu o art. 247-A na Lei de Registros Públicos:",
+     "> “É dispensado o habite-se expedido pela prefeitura municipal para a averbação de construção residencial urbana unifamiliar” | Lei 6.015/1973, art. 247-A, incluído pela Lei 13.865/2019",
+     "A dispensa exige quatro requisitos ao mesmo tempo: casa **residencial urbana**, **unifamiliar** (de uma só família), de **um só pavimento**, **concluída há mais de cinco anos** e situada em **área ocupada predominantemente por população de baixa renda**. A lei estende a dispensa ao registro ou à averbação decorrente de financiamento à moradia. Um sobrado, uma casa com ponto comercial ou um prédio de quitinetes ficam de fora.",
+     "A segunda exceção está na lei da regularização fundiária urbana. Na **Reurb-S**, a modalidade destinada a núcleos ocupados predominantemente por população de baixa renda, assim declarados pelo município (art. 13, I, da Lei 13.465/2017), a construção entra na matrícula por um procedimento simplificado:",
+     "> “No caso da Reurb-S, a averbação das edificações poderá ser efetivada a partir de mera notícia” | Lei 13.465/2017, art. 63",
+     "Basta um requerimento do interessado com a área construída e o número da unidade, sem habite-se e sem certidões negativas de tributos e de contribuições previdenciárias. O artigo menciona apenas a Reurb-S; na **Reurb-E**, aplicada às demais ocupações, valem as exigências comuns."
+    ]
+   },
+   {
+    "titulo": "E se a casa não se encaixa nas exceções?",
+    "paragrafos": [
+     "Nesse caso, o caminho passa primeiro pela prefeitura. Quem construiu sem alvará, ampliou a casa ou ergueu um segundo pavimento precisa pedir a regularização da obra no órgão municipal de urbanismo, que verifica se a edificação respeita o plano diretor e as normas de construção. Só com o habite-se, ou o documento equivalente que a prefeitura emitir, o cartório de registro de imóveis faz a averbação. Pode haver, ainda, cobrança de tributos ligados à obra, como o ISS, conforme a lei de cada município.",
+     "As exigências de certidões também variam. Em São Paulo, a Corregedoria editou em 2026 o Provimento CG 17/26, que, segundo análise publicada no Migalhas em 09.09.2026, afasta a apresentação de certidão negativa de débitos previdenciários como condição para averbar construções. O mesmo texto ressalva que a mudança não extingue eventuais obrigações tributárias ou previdenciárias da obra. A norma é paulista e não se aplica automaticamente aos cartórios do Pará, que seguem as orientações da Corregedoria do TJPA."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "Em Belém, o habite-se aparece até fora do registro. O Código de Posturas do Município (Lei municipal 7.055, de 30.12.1977) condiciona a licença de localização e funcionamento de construção nova, reforma ou ampliação destinada a indústria, comércio ou serviço à expedição do habite-se ou à aceitação da obra (art. 11). Quem mantém comércio no mesmo imóvel em que mora depende do documento para os dois fins. Para casas sem documento algum, a página sobre [regularização de imóveis em Belém](https://liandrofaro.adv.br/regularizacao-imovel.html) reúne os caminhos possíveis.",
+     "A regularização fundiária também tem escala na cidade. Em 26.06.2026, a Secretaria do Patrimônio da União (SPU), com a Prefeitura de Belém como parceira, entregou 264 títulos de propriedade a moradores dos bairros Condor, Jurunas, Fátima, Telégrafo e Pedreira, pelo programa Imóvel da Gente, segundo a Agência Gov. O processo deve abranger quase 197 mil lotes em 14 bairros. Quando a titulação se faz por Reurb-S, a casa pode ser levada à matrícula pela simples notícia do art. 63, sem habite-se; o título, por si só, cuida do terreno, e a construção precisa ser averbada."
+    ]
+   },
+   {
+    "titulo": "Nas entrelinhas",
+    "paragrafos": [
+     "O art. 247-A nasceu para reconhecer uma realidade: muitas casas populares foram erguidas sem projeto aprovado e jamais receberiam habite-se. A objeção é previsível. A lei não diz quem atesta que a área é ocupada predominantemente por população de baixa renda, nem como se prova que a obra terminou há mais de cinco anos. Há quem sustente, como Marcelo Silva Souza em artigo publicado no Jus.com.br em 2020, que cabe ao município emitir certidão específica e que a declaração do próprio morador não basta. Sem essa regulamentação local, a dispensa tende a depender da avaliação de cada cartório.",
+     "A posição mais segura é tratar as duas exceções como estreitas e verificar, antes de qualquer pedido, se a casa preenche todos os requisitos e se o núcleo foi formalmente classificado como Reurb-S. Fora disso, o habite-se continua sendo a porta de entrada da construção na matrícula. O limite desta leitura é que as normas das corregedorias e a interpretação dos registradores mudam, e o cartório da circunscrição do imóvel dá a palavra final sobre cada averbação."
+    ]
+   }
+  ],
+  "destaque": "O título da regularização cuida do terreno; a casa só aparece na matrícula com a averbação da construção.",
+  "destaque_apos_secao": 2,
+  "perguntas": [
+   {
+    "pergunta": "Averbação de construção sem habite-se é possível?",
+    "resposta": "Só nas exceções da lei. O art. 247-A da Lei 6.015/1973 dispensa o habite-se para a casa residencial urbana de uma família, térrea, concluída há mais de cinco anos em área predominantemente de baixa renda. O art. 63 da Lei 13.465/2017 dispensa o documento na Reurb-S. Nos demais casos, o cartório exige o habite-se da prefeitura."
+   },
+   {
+    "pergunta": "Como fazer a averbação de construção na matrícula do imóvel?",
+    "resposta": "O proprietário faz um requerimento ao cartório de registro de imóveis, com firma reconhecida, acompanhado do documento da autoridade competente que comprova a construção, em regra o habite-se emitido pela prefeitura (art. 246, § 1º, da Lei 6.015/1973). O cartório pode pedir outros documentos conforme as normas locais."
+   },
+   {
+    "pergunta": "Casa de baixa renda precisa de habite-se para averbar a construção?",
+    "resposta": "Não precisa quando cumpre todos os requisitos do art. 247-A da Lei 6.015/1973: casa residencial urbana, de uma só família, de um pavimento, concluída há mais de cinco anos e em área ocupada predominantemente por população de baixa renda. Sobrado ou imóvel com uso comercial ficam de fora."
+   },
+   {
+    "pergunta": "Na REURB precisa de habite-se para averbar a casa?",
+    "resposta": "Na Reurb-S, não. O art. 63 da Lei 13.465/2017 permite averbar a edificação por simples notícia, com a área construída e o número da unidade, sem habite-se e sem certidões negativas de tributos e de contribuições previdenciárias. O artigo trata só da Reurb-S; na Reurb-E valem as exigências comuns."
+   },
+   {
+    "pergunta": "O que acontece se a construção não for averbada?",
+    "resposta": "A matrícula continua descrevendo apenas o terreno. Isso costuma atrapalhar a venda, o financiamento bancário, o inventário e a partilha, porque o registro não reflete o imóvel real. A regularização da obra na prefeitura, seguida da averbação no cartório, alinha a matrícula com o que existe no local."
+   }
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Lei 6.015/1973, Lei de Registros Públicos (texto compilado) ↗",
+    "url": "https://planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei 13.865/2019 (dispensa do habite-se) ↗",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/Lei/L13865.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei 13.465/2017 (regularização fundiária) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2017/lei/l13465.htm"
+   },
+   {
+    "rotulo": "IRIB · CGJSP, Recurso Administrativo 1035590-68.2025.8.26.0576 ↗",
+    "url": "https://www.irib.org.br/?p=112295"
+   },
+   {
+    "rotulo": "Migalhas · Averbação de construções: CGJ/SP simplifica procedimentos (09.09.2026) ↗",
+    "url": "https://www.migalhas.com.br/depeso/464114/averbacao-de-construcoes-cgj-sp-simplifica-procedimentos-em-sp"
+   },
+   {
+    "rotulo": "Normas Brasil · Lei municipal de Belém 7.055/1977 (Código de Posturas) ↗",
+    "url": "https://www.normasbrasil.com.br/norma/lei-7055-1977-belem_172593.html"
+   },
+   {
+    "rotulo": "Agência Gov · Belém recebe mais 264 títulos de propriedade pelo programa Imóvel da Gente (30.06.2026) ↗",
+    "url": "https://agenciagov.ebc.com.br/noticias/202606/belem-recebe-mais-264-titulos-de-propriedade-pelo-programa-imovel-da-gente"
+   },
+   {
+    "rotulo": "Jus.com.br · Dispensa de habite-se: necessidade de atuação do município (2020) ↗",
+    "url": "https://jus.com.br/artigos/82734/dispensa-de-habite-se-necessidade-de-atuacao-do-municipio"
+   }
+  ],
+  "base_legal": [
+   "**Lei 6.015/1973**, art. 167, II, item 4, art. 246, § 1º, e art. 247-A (incluído pela **Lei 13.865/2019**)",
+   "**Lei 13.465/2017**, art. 13, I e II, e art. 63 (Reurb-S e averbação das edificações)",
+   "**Lei municipal de Belém 7.055/1977** (Código de Posturas), art. 11"
+  ],
+  "relacionadas": [
+   "justica-ma-sao-luis-reurb-s-novo-angelim-titulos",
+   "tjmg-segunda-camara-civel-usucapiao-extraordinaria-parcelamento-irregular-nova-lima"
+  ],
+  "pagina_area": {
+   "arquivo": "regularizacao-imovel.html",
+   "rotulo": "Regularização de imóveis em Belém",
+   "texto": "Imóvel sem escritura, sem registro ou com a matrícula desatualizada: os caminhos no cartório, na prefeitura e na Justiça."
+  },
+  "data_publicacao": "2026-12-21"
  }
 ]
