@@ -1,21 +1,20 @@
-# Última rotina — 2026-12-19 10:09 (UTC)
+# Última rotina — 2026-12-21 10:07 (UTC)
 
 ## Publicado (4)
-- STJ: desvalorização presumida da área remanescente fora da indenização — `stj-segunda-turma-desapropriacao-desvalorizacao-presumida-area-remanescente-resp-1856160` — Migalhas https://www.migalhas.com.br/quentes/470643/stj-afasta-indenizacao-por-desvalorizacao-presumida-em-desapropriacao
-- STJ: acordo posterior não desfaz arrematação — `stj-terceira-turma-arrematacao-perfeita-acordo-posterior-nao-desfaz-resp-2254552` — Migalhas https://www.migalhas.com.br/quentes/470614/stj-mantem-arrematacao-apesar-de-acordo-posterior-sobre-divida
-- TJGO: coproprietária em execução condominial (propter rem, monocrática) — `tjgo-setima-camara-civel-coproprietaria-execucao-divida-condominial-propter-rem-decisao-monocratica` — ConJur https://conjur.com.br/2026-dez-08/natureza-propter-rem-autoriza-incluir-coadquirente-na-execucao-de-condominio/
-- Barbacena (MG): despejo de escritório de advocacia — `tjmg-barbacena-2-vara-civel-despejo-escritorio-advocacia-inviolabilidade-prazo-retirada-bens` — ConJur https://conjur.com.br/2026-dez-10/inviolabilidade-de-escritorio-de-advocacia-nao-obsta-ordem-de-despejo/
+- TJSC (CSM): município não pode desafetar área institucional de loteamento — `tjsc-conselho-magistratura-area-institucional-loteamento-desafetacao-municipio-registro-negado-ararangua` — IRIB https://www.irib.org.br/parcelamento-do-solo-area-institucional-desafetacao-imutabilidade-da-destinacao-registro-impossibilidade-legalidade/
+- TJSP (CSM): formal de partilha de imóvel rural com descrição precária — `tjsp-csm-formal-partilha-imovel-rural-descricao-precaria-especialidade-objetiva-retificacao-previa-limeira` — IRIB https://www.irib.org.br/formal-de-partilha-imovel-rural-especialidade-objetiva-descricao-precaria-area-identificacao-inscricao-cadastral-municipal-insuficiente-retificacao-previa/
+- PL 3.024/2026 (Câmara): representação digital de direitos de imóveis no SREI — `pl-3024-2026-camara-texto-base-aprovado-representacao-digital-direitos-imoveis-art-221-a-lrp` — IRIB https://www.irib.org.br/pl-n-3-024-2026-tem-texto-base-aprovado-na-camara-dos-deputados/
+- PL 6.088/2023 (Senado): FMP rural de meio hectare — `pl-6088-2023-senado-aprova-fracao-minima-parcelamento-imoveis-rurais-meio-hectare-volta-camara` — IRIB https://www.irib.org.br/senado-federal-aprova-projeto-de-lei-n-6-088-2023/
 
 ## Descartados
-- Já publicados: ITCMD no inventário extrajudicial (CNJ), mútuo bancário/atraso (TJSP), nu-proprietário/despejo, usucapião de área submersa, Airbnb Tema 1.443, ITBI Tema 1.348.
-- Opinião/artigos: ConJur sobre usucapião extrajudicial e escritura (16/12), panorama imobiliário (11/12), holdings.
-- Fora de área ou sem fonte lida: Informativo CNJ 12/2026 (itens não imobiliários), TJPA (nada de dezembro), itens do IRIB só com título.
+- Já publicados: Joinville (partilha de terreno/casa), STJ usucapião após adjudicação trabalhista, Airbnb Tema 1.443, usucapião de área submersa, STJ penhora de imóvel doado.
+- Fora de área/escopo: IBDFAM pensão vitalícia (previdência), paternidade, esterilização; Provimento CNJ 259/2026 (finanças de cartórios); PMCMV (balanço de política pública).
+- Artigo de opinião: doação com direito de acrescer entre irmãos (IRIB/Migalhas); itens IRIB Responde restritos a associados.
 
 ## Fontes consultadas
-Migalhas, ConJur, STJ, CNJ (Informativo 12/2026), IBDFAM, IRIB, ANOREG, STF, TJPA (buscas). Houve poucas notícias novas após 15/12; meta de 5 não atingida.
+IRIB, IBDFAM, Migalhas, ConJur, STJ, TJPA, CNJ (buscas e listagens). WebSearch retornou pouco de dezembro; usei listagens via curl. Meta de 5 não atingida (4).
 
 ## Atenção do dono
-- Migalhas (desapropriação e arrematação) e ConJur foram lidas via WebFetch (resumo da página); acórdãos não lidos.
-- TJGO: decisão monocrática de juiz substituto em 2º grau; não é tese do colegiado.
-- Barbacena: primeira instância; a ConJur não informa recurso. Data de publicação é a da ConJur.
-- "Nas entrelinhas" de todas é interpretação.
+- Todas as 4 vêm do IRIB, lidas na íntegra, mas o TJSC e o TJSP são só ementas (acórdãos não lidos); TJSP: o conteúdo do subitem 10.1.1 das NSCGJ não consta da fonte e não foi explicado.
+- Os PLs: reproduzem o que a Agência Câmara/Senado disse segundo o IRIB; páginas das agências não foram lidas. Placar do Senado não informado.
+- Slug do TJSC foi gerado sem acento; "Nas entrelinhas" é interpretação.
