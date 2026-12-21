@@ -79,9 +79,10 @@
    "area": "ITERPA / rural",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'georreferenciamento SIGEF quando é obrigatório' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "slug": "georreferenciamento-quantos-hectares-prazo-2029",
-   "data": "2026-12-14"
+   "data": "2026-12-14",
+   "publicado_em": "2026-12-21"
   },
   {
    "pergunta": "Averbação de construção sem habite-se: quando o cartório aceita",
