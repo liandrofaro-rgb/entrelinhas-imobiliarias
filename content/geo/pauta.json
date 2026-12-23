@@ -111,8 +111,9 @@
    "area": "CODEM",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'laudêmio CODEM Belém como pagar' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-14"
+   "status": "rascunho",
+   "data": "2026-12-14",
+   "slug": "laudemio-municipal-codem-belem"
   },
   {
    "pergunta": "Despejo pode ser no juizado especial?",
