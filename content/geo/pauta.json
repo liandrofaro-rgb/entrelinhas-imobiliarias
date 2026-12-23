@@ -15,9 +15,10 @@
    "area": "COHAB",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-11",
-   "slug": "casa-cohab-tem-escritura-termo-de-quitacao"
+   "slug": "casa-cohab-tem-escritura-termo-de-quitacao",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "COHAB: quitação por morte do mutuário e como fica a casa",
@@ -64,18 +65,20 @@
    "area": "Usucapião",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-11",
-   "slug": "usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa"
+   "slug": "usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Contrato de gaveta de imóvel financiado pela Caixa: riscos e saída",
    "area": "Contrato de gaveta",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-11",
-   "slug": "contrato-de-gaveta-imovel-financiado-caixa"
+   "slug": "contrato-de-gaveta-imovel-financiado-caixa",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Georreferenciamento é obrigatório a partir de quantos hectares?",
@@ -102,72 +105,80 @@
    "area": "Terrenos de marinha",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'taxa de ocupação SPU como deixar de pagar' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-14",
-   "slug": "isencao-taxa-de-ocupacao-spu"
+   "slug": "isencao-taxa-de-ocupacao-spu",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Laudêmio municipal: quando a CODEM cobra em Belém e quem paga",
    "area": "CODEM",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'laudêmio CODEM Belém como pagar' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-14",
-   "slug": "laudemio-municipal-codem-belem"
+   "slug": "laudemio-municipal-codem-belem",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Despejo pode ser no juizado especial?",
    "area": "Locação",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'quanto tempo demora uma ação de despejo' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-14",
-   "slug": "despejo-pode-ser-no-juizado-especial"
+   "slug": "despejo-pode-ser-no-juizado-especial",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Matrícula do imóvel é a mesma coisa que escritura? Não: a escritura é o contrato, a matrícula é o registro",
    "area": "Registro de imóveis",
    "evidencia": "preenchimento automático do Google: \"matrícula do imóvel é a mesma coisa que escritura\" (sugestoes_google, 11.12.2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-21",
-   "slug": "matricula-do-imovel-e-escritura-diferenca"
+   "slug": "matricula-do-imovel-e-escritura-diferenca",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Legitimação fundiária x usucapião: qual a diferença e qual vale no meu caso",
    "area": "REURB",
    "evidencia": "preenchimento automático do Google: \"legitimação fundiária x usucapião\" (sugestoes_google, 11.12.2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-21",
-   "slug": "legitimacao-fundiaria-x-usucapiao"
+   "slug": "legitimacao-fundiaria-x-usucapiao",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Doação com usufruto paga imposto? ITCMD no Pará sobre a doação aos filhos",
    "area": "Doação e planejamento",
    "evidencia": "preenchimento automático do Google (sugestoes_google, coletado em Belém em 11.12.2026); o site não apareceu na busca monitorada em 21.12.2026 (\"doação com usufruto paga imposto\")",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-21",
-   "slug": "doacao-com-usufruto-paga-imposto-itcmd-para"
+   "slug": "doacao-com-usufruto-paga-imposto-itcmd-para",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "RIP SPU consulta: como descobrir o número do imóvel em terreno de marinha e o que ele mostra",
    "area": "Terrenos de marinha",
    "evidencia": "preenchimento automático do Google: \"rip spu consulta\" (sugestoes_google, 11.12.2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-21",
-   "slug": "rip-spu-consulta"
+   "slug": "rip-spu-consulta",
+   "publicado_em": "2026-12-23"
   },
   {
    "pergunta": "Reintegração de posse x imissão na posse: qual a diferença e quando usar cada uma",
    "area": "Ações possessórias",
    "evidencia": "preenchimento automático do Google (sugestoes_google, área Posse, 11.12.2026)",
    "intencao": "informativa",
-   "status": "rascunho",
+   "status": "publicado",
    "data": "2026-12-23",
-   "slug": "reintegracao-de-posse-x-imissao-na-posse"
+   "slug": "reintegracao-de-posse-x-imissao-na-posse",
+   "publicado_em": "2026-12-23"
   }
  ]
 }
