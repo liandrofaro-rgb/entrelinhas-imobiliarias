@@ -1,16 +1,85 @@
 {
- "atualizado_em": "2026-12-23 05:29 UTC",
+ "atualizado_em": "2026-12-23 06:19 UTC",
  "google": {
-  "status": "não configurado",
-  "falta": [
-   "GSC_SERVICE_ACCOUNT_JSON",
-   "GSC_SITE"
-  ]
+  "status": "erro",
+  "site": "sc-domain:liandrofaro.adv.br",
+  "periodo": {
+   "inicio": "2026-11-23",
+   "fim": "2026-12-20"
+  },
+  "erro_desempenho": "403 Client Error: Forbidden for url: https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Aliandrofaro.adv.br/searchAnalytics/query",
+  "erro_sitemaps": "403 Client Error: Forbidden for url: https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Aliandrofaro.adv.br/sitemaps",
+  "erro_inspecao": "403 Client Error: Forbidden for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+  "inspecao": {
+   "verificadas": 0,
+   "indexadas": 0,
+   "nao_indexadas": []
+  }
  },
  "bing": {
-  "status": "não configurado",
-  "falta": [
-   "BING_WEBMASTER_KEY"
-  ]
+  "status": "ok",
+  "site": "https://liandrofaro.adv.br/",
+  "por_dia": [
+   {
+    "data": "2026-12-13",
+    "cliques": 0,
+    "impressoes": 0
+   },
+   {
+    "data": "2026-12-14",
+    "cliques": 0,
+    "impressoes": 3
+   },
+   {
+    "data": "2026-12-15",
+    "cliques": 0,
+    "impressoes": 0
+   },
+   {
+    "data": "2026-12-16",
+    "cliques": 0,
+    "impressoes": 0
+   },
+   {
+    "data": "2026-12-17",
+    "cliques": 0,
+    "impressoes": 0
+   },
+   {
+    "data": "2026-12-18",
+    "cliques": 0,
+    "impressoes": 0
+   },
+   {
+    "data": "2026-12-19",
+    "cliques": 0,
+    "impressoes": 0
+   },
+   {
+    "data": "2026-12-20",
+    "cliques": 0,
+    "impressoes": 0
+   }
+  ],
+  "totais": {
+   "cliques": 0,
+   "impressoes": 3,
+   "periodo_dias": 28
+  },
+  "consultas": [
+   {
+    "consulta": "advogado especialista em direito imobiliário / extrajudicial em belém./brasil",
+    "cliques": 0,
+    "impressoes": 3,
+    "posicao_media": 10
+   }
+  ],
+  "rastreamento": {
+   "data": "2026-12-22",
+   "no_indice": 33,
+   "paginas_rastreadas": 19,
+   "erros_rastreamento": 0,
+   "bloqueadas_robots": 0
+  }
  }
 }
