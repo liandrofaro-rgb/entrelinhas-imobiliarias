@@ -12,8 +12,8 @@
   "Quem não sabe o RIP, ou nem sabe se o imóvel é da União, pode pedir à SPU a **declaração de domínio**, que diz se o terreno pertence ou não à União."
  ],
  "abertura": [
-  "Em Belém, o número do RIP costuma aparecer pela primeira vez numa cobrança de taxa de ocupação, numa exigência do cartório ou numa conversa sobre a venda do imóvel. Ele identifica o terreno de marinha, ou outro imóvel da União, no cadastro federal, da mesma forma que a matrícula identifica o imóvel no cartório de registro de imóveis.",
-  "Os dois cadastros convivem e nem sempre dizem a mesma coisa. Por isso, consultar o RIP é um passo comum antes de vender, comprar, fazer inventário ou contestar uma cobrança. A origem da demarcação dos terrenos de marinha na cidade está explicada no [artigo sobre a régua de 1831 em Belém](https://liandrofaro.adv.br/artigo-terreno-de-marinha-belem-regua-1831.html)."
+  "Em Belém, o número do RIP pode aparecer pela primeira vez numa cobrança de taxa de ocupação, numa exigência do cartório ou numa conversa sobre a venda do imóvel. Ele identifica o terreno de marinha, ou outro imóvel da União, no cadastro federal, da mesma forma que a matrícula identifica o imóvel no cartório de registro de imóveis.",
+  "Os dois cadastros convivem e nem sempre dizem a mesma coisa. Por isso, vale consultar o RIP antes de vender, comprar, fazer inventário ou contestar uma cobrança. A origem da demarcação dos terrenos de marinha na cidade está explicada no [artigo sobre a régua de 1831 em Belém](https://liandrofaro.adv.br/artigo-terreno-de-marinha-belem-regua-1831.html)."
  ],
  "secoes": [
   {
@@ -26,7 +26,7 @@
   {
    "titulo": "Como fazer a consulta do RIP no Portal SPU?",
    "paragrafos": [
-    "Os serviços ficam no portal gov.br e levam ao **Portal SPU**, no endereço sistema.patrimoniodetodos.gov.br. Em todos é preciso entrar com a conta gov.br de nível bronze, prata ou ouro, e todos são gratuitos. Os três mais usados são estes:",
+    "Os serviços ficam no portal gov.br e levam ao **Portal SPU**, no endereço sistema.patrimoniodetodos.gov.br. Em todos é preciso entrar com a conta gov.br de nível bronze, prata ou ouro, e todos são gratuitos. Três deles são estes:",
     "|| Serviço no gov.br | O que mostra ou faz | O que é preciso\nConsultar dados cadastrais de imóvel da União | Dados do cadastro, benfeitorias e utilizações | Conta gov.br e dados do formulário\nConsultar histórico financeiro de imóvel da União | Débitos lançados e a composição de cada cota | Número do RIP e conta gov.br\nEmitir DARF para pagamento de taxas | Guia de pagamento para impressão | Número do RIP e CPF ou CNPJ",
     "O histórico financeiro tem atendimento imediato, segundo a página do serviço, atualizada em 30.01.2026, e permite detalhar as cotas que formam cada débito. A consulta de dados cadastrais, atualizada em 29.01.2026, permite verificar o cadastro e explorar as informações sobre benfeitorias e utilizações. Se o sistema estiver fora do ar, a SPU atende pelo telefone 0800 978 9005, das 8h às 18h."
    ]
@@ -35,7 +35,7 @@
    "titulo": "Não sei o RIP. Como descobrir se o imóvel é da União?",
    "paragrafos": [
     "Quem já recebeu cobrança, certidão ou notificação da SPU costuma encontrar o número nesses documentos. Quem não tem nenhum deles, ou não sabe se o terreno é de marinha, pode pedir a **declaração de domínio**. Segundo a página do serviço, ela é uma declaração positiva ou negativa da SPU quanto à propriedade do imóvel, usada para registro, regularização ou comprovação de domínio.",
-    "Pessoa física pode pedir, com documento de identificação e algum documento que mostre a dimensão e a localização do imóvel, como planta, memorial descritivo, certidão do cartório de registro de imóveis ou imagem de satélite. O pedido é feito no Portal SPU, é gratuito e tem prazo de resposta de até 90 dias corridos. Cartórios também usam o serviço nos pedidos de usucapião extrajudicial, para saber se a área é da União."
+    "Pessoa física pode pedir, com documento de identificação e algum documento que mostre a dimensão e a localização do imóvel, como planta, memorial descritivo, certidão do cartório de registro de imóveis ou imagem de satélite. O pedido é feito no Portal SPU, é gratuito e tem prazo de resposta de até 90 dias corridos."
    ]
   },
   {
