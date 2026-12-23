@@ -11,7 +11,7 @@ Versão própria do que ferramentas como o ClickHunt fazem, rodando dentro deste
 | Aprovação | e-mail para liandrofaro@gmail.com; ele responde **APROVO** ou pede ajustes | Liandro |
 | Publicação | `python3 scripts/aprovar-artigo.py <slug>` + commit na main (a Cloudflare publica sozinha) | rotina diária |
 | Sinais técnicos | JSON-LD (Article, NewsArticle, FAQPage, autor), `dist/llms.txt`, sitemap | gerados por `build-articles.py` e `build-news.py` (`scripts/geo.py`) |
-| Aviso de indexação | `python3 scripts/indexnow.py` depois do push (Bing, que alimenta ChatGPT e Copilot) | rotinas |
+| Aviso de indexação | `.github/workflows/indexnow.yml`: a cada push na main que altera `dist/`, o GitHub espera a Cloudflare publicar e roda `scripts/indexnow.py` (Bing, que alimenta ChatGPT e Copilot). Envio geral: Actions > IndexNow > Run workflow, marcando "todas". As rotinas na nuvem não alcançam o IndexNow, por isso o envio saiu delas | GitHub Actions (automático) |
 | Monitoramento: o site aparece nas perguntas monitoradas? quem aparece no lugar? | `content/geo/visibilidade.json` | rotina semanal |
 
 ## Estados da pauta
