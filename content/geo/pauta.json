@@ -102,8 +102,9 @@
    "area": "Terrenos de marinha",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'taxa de ocupação SPU como deixar de pagar' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-14"
+   "status": "rascunho",
+   "data": "2026-12-14",
+   "slug": "isencao-taxa-de-ocupacao-spu"
   },
   {
    "pergunta": "Laudêmio municipal: quando a CODEM cobra em Belém e quem paga",
