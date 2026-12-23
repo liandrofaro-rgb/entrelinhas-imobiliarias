@@ -53,3 +53,16 @@ jobs:
             python3 scripts/indexnow.py | tee saida.txt
           fi
           if grep -q "falha" saida.txt; then exit 1; fi
+
+      - name: Diagnóstico (só quando o envio falha)
+        if: failure()
+        run: |
+          KEY=$(python3 -c "import sys; sys.path.insert(0,'scripts'); import geo; print(geo.INDEXNOW_KEY)")
+          echo "--- chave publicada (cabeçalhos):"
+          curl -sS -I "https://liandrofaro.adv.br/${KEY}.txt" | head -20
+          echo "--- chave vista com user-agent do Bing:"
+          curl -sS -A "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)" -o /dev/null -w "HTTP %{http_code}\n" "https://liandrofaro.adv.br/${KEY}.txt"
+          for EP in https://api.indexnow.org/indexnow https://www.bing.com/indexnow; do
+            echo "--- teste GET em $EP:"
+            curl -sS -i "$EP?url=https%3A%2F%2Fliandrofaro.adv.br%2F&key=${KEY}" | head -30
+          done
