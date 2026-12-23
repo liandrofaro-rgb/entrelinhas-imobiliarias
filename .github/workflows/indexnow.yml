@@ -1,0 +1,55 @@
+name: IndexNow (avisa o Bing das páginas novas)
+
+# As rotinas rodam na nuvem do Claude, onde a rede bloqueia api.indexnow.org.
+# Este workflow roda no GitHub, que tem acesso livre: a cada push na main que
+# altera dist/, espera a Cloudflare publicar e envia ao IndexNow as páginas alteradas.
+
+on:
+  push:
+    branches: [main]
+    paths: ['dist/**']
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: 'Enviar todas as páginas do sitemap (primeiro envio ou reenvio geral)'
+        type: boolean
+        default: false
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Esperar a Cloudflare publicar o site
+        run: sleep 180
+
+      - name: Conferir se a chave do IndexNow está no ar
+        run: |
+          KEY=$(python3 -c "import sys; sys.path.insert(0,'scripts'); import geo; print(geo.INDEXNOW_KEY)")
+          curl -fsS "https://liandrofaro.adv.br/${KEY}.txt" | grep -q "$KEY" && echo "Chave publicada."
+
+      - name: Enviar ao IndexNow
+        env:
+          ANTES: ${{ github.event.before }}
+          TODAS: ${{ inputs.todas }}
+        run: |
+          if [ "$TODAS" = "true" ]; then
+            python3 scripts/indexnow.py --todas | tee saida.txt
+          elif [ -n "$ANTES" ] && [ "$ANTES" != "0000000000000000000000000000000000000000" ] && git cat-file -e "$ANTES" 2>/dev/null; then
+            python3 scripts/indexnow.py --desde "$ANTES" | tee saida.txt
+          else
+            python3 scripts/indexnow.py | tee saida.txt
+          fi
+          if grep -q "falha" saida.txt; then exit 1; fi
