@@ -94,6 +94,11 @@ Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a da
 
 ## Notícias recentes
 
+- [TJES: adjudicação compulsória exige matrícula individualizada e prévio desmembramento do imóvel.](https://liandrofaro.adv.br/noticia-tjes-primeira-camara-civel-adjudicacao-compulsoria-imovel-sem-matricula-individualizada-nova-venecia.html) (2026-12-23, TJES)
+- [CCJC da Câmara aprova substitutivo ao PL 2.586/2021 que amplia o prazo da Reurb para núcleos informais; texto segue ao Senado.](https://liandrofaro.adv.br/noticia-pl-2586-2021-ccjc-camara-aprova-substitutivo-amplia-prazo-reurb-nucleos-urbanos-informais.html) (2026-12-23, Câmara dos Deputados)
+- [TRT-10: imóvel com nua-propriedade em nome dos filhos e usufruto dos pais devedores é fraude à execução.](https://liandrofaro.adv.br/noticia-trt10-terceira-turma-fraude-execucao-nua-propriedade-filhos-usufruto-pais-devedores.html) (2026-12-22, TRT-10)
+- [TJDFT: retificação de registro não serve para excluir coproprietário da matrícula quando não há erro no assento.](https://liandrofaro.adv.br/noticia-tjdft-quarta-turma-civel-retificacao-registro-exclusao-coproprietario-matricula-impossibilidade.html) (2026-12-21, TJDFT)
+- [Relatório no Senado sobre o novo Código Civil propõe herança digital, regime de bens personalizado e testamento eletrônico.](https://liandrofaro.adv.br/noticia-pl-4-2025-senado-relatorio-soraya-thronicke-codigo-civil-familias-sucessoes-heranca-digital-regime-bens.html) (2026-12-21, Senado Federal)
 - [TJSP: formal de partilha de imóvel rural com descrição precária não vai a registro sem retificação prévia.](https://liandrofaro.adv.br/noticia-tjsp-csm-formal-partilha-imovel-rural-descricao-precaria-especialidade-objetiva-retificacao-previa-limeira.html) (2026-12-18, TJSP)
 - [Câmara aprova texto-base de projeto sobre representação digital de direitos de imóveis no registro eletrônico.](https://liandrofaro.adv.br/noticia-pl-3024-2026-camara-texto-base-aprovado-representacao-digital-direitos-imoveis-art-221-a-lrp.html) (2026-12-18, Câmara dos Deputados)
 - [Senado aprova projeto que reduz a fração mínima de parcelamento de imóveis rurais para meio hectare; texto volta à Câmara.](https://liandrofaro.adv.br/noticia-pl-6088-2023-senado-aprova-fracao-minima-parcelamento-imoveis-rurais-meio-hectare-volta-camara.html) (2026-12-18, Senado Federal)
@@ -149,11 +154,6 @@ Conteúdo informativo. Toda notícia e todo artigo trazem a fonte oficial e a da
 - [TJSC: apartamento dado em hipoteca por dívida de empresa é impenhorável se o credor não prova que a família se beneficiou.](https://liandrofaro.adv.br/noticia-tjsc-bem-de-familia-apartamento-hipoteca-divida-empresarial-prova-beneficio-familia-tema-1261.html) (2026-11-24, TJSC)
 - [TJDFT mantém penhora de direitos sobre herança a que o devedor havia renunciado, por considerá-la medida preventiva.](https://liandrofaro.adv.br/noticia-tjdft-penhora-direitos-heranca-renuncia-devedor-carater-preventivo-registro-imoveis-inventario.html) (2026-11-24, TJDFT)
 - [TJES: acordo de doação homologado, mas sem registro, não dá ao menor propriedade para alienar a fração do imóvel com alvará.](https://liandrofaro.adv.br/noticia-tjes-alvara-menor-fracao-ideal-doacao-sem-registro-continuidade-propriedade-nao-constituida.html) (2026-11-24, TJES)
-- [STJ: Justiça estadual pode julgar disputa por imóvel ocupado pelo Estado, mesmo adjudicado em execução trabalhista.](https://liandrofaro.adv.br/noticia-stj-segunda-turma-justica-estadual-usucapiao-estado-imovel-adjudicado-execucao-trabalhista-desapropriacao-indireta.html) (2026-11-24, STJ)
-- [STJ: taxa de fruição pode ser deduzida na desistência de lote sem construção, com teto de 0,75%, decide a Quarta Turma.](https://liandrofaro.adv.br/noticia-stj-quarta-turma-taxa-fruicao-lote-nao-edificado-lei-13786-aresp-2653658.html) (2026-11-24, STJ)
-- [TJPR: marido condenado por feminicídio perde a meação dos bens que a esposa herdou dos pais.](https://liandrofaro.adv.br/noticia-tjpr-indignidade-feminicidio-marido-sem-meacao-bens-herdados-pela-esposa-art-1814.html) (2026-11-23, TJPR)
-- [STJ: certidão que menciona comunhão universal não substitui pacto antenupcial, e vale a comunhão parcial no divórcio.](https://liandrofaro.adv.br/noticia-stj-terceira-turma-divorcio-sem-pacto-antenupcial-certidao-comunhao-universal-nao-basta-comunhao-parcial.html) (2026-11-23, STJ)
-- [TJRS (liminar): comprador de cota de hotel em multipropriedade que pede rescisão tem parcelas e encargos suspensos.](https://liandrofaro.adv.br/noticia-tjrs-torres-liminar-multipropriedade-cota-hotel-suspende-parcelas-pedido-rescisao-sumula-543.html) (2026-11-22, TJRS)
 
 ## Optional
 

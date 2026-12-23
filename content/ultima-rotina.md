@@ -1,20 +1,22 @@
-# Última rotina — 2026-12-21 10:07 (UTC)
+# Última rotina — 2026-12-23 (UTC)
 
-## Publicado (4)
-- TJSC (CSM): município não pode desafetar área institucional de loteamento — `tjsc-conselho-magistratura-area-institucional-loteamento-desafetacao-municipio-registro-negado-ararangua` — IRIB https://www.irib.org.br/parcelamento-do-solo-area-institucional-desafetacao-imutabilidade-da-destinacao-registro-impossibilidade-legalidade/
-- TJSP (CSM): formal de partilha de imóvel rural com descrição precária — `tjsp-csm-formal-partilha-imovel-rural-descricao-precaria-especialidade-objetiva-retificacao-previa-limeira` — IRIB https://www.irib.org.br/formal-de-partilha-imovel-rural-especialidade-objetiva-descricao-precaria-area-identificacao-inscricao-cadastral-municipal-insuficiente-retificacao-previa/
-- PL 3.024/2026 (Câmara): representação digital de direitos de imóveis no SREI — `pl-3024-2026-camara-texto-base-aprovado-representacao-digital-direitos-imoveis-art-221-a-lrp` — IRIB https://www.irib.org.br/pl-n-3-024-2026-tem-texto-base-aprovado-na-camara-dos-deputados/
-- PL 6.088/2023 (Senado): FMP rural de meio hectare — `pl-6088-2023-senado-aprova-fracao-minima-parcelamento-imoveis-rurais-meio-hectare-volta-camara` — IRIB https://www.irib.org.br/senado-federal-aprova-projeto-de-lei-n-6-088-2023/
+## Publicado (5)
+- TRT-10: fraude à execução, nua-propriedade aos filhos e usufruto aos pais devedores — `trt10-terceira-turma-fraude-execucao-nua-propriedade-filhos-usufruto-pais-devedores` — IBDFAM https://ibdfam.org.br/noticias/trt-10-reconhece-fraude-a-execucao-em-compra-de-imovel-registrada-em-nome-de-filhos-de-devedores
+- TJES: adjudicação compulsória exige matrícula individualizada — `tjes-primeira-camara-civel-adjudicacao-compulsoria-imovel-sem-matricula-individualizada-nova-venecia` — IRIB https://www.irib.org.br/adjudicacao-compulsoria-imovel-sem-matricula-individualizada-desmembramento-ausencia-inviabilidade-registral/
+- TJDFT: retificação não exclui coproprietário da matrícula — `tjdft-quarta-turma-civel-retificacao-registro-exclusao-coproprietario-matricula-impossibilidade` — IRIB https://www.irib.org.br/retificacao-de-registro-matricula-coproprietario-exclusao-erro-registral-inexistencia-titularidade-dominial-alteracao-impossibilidade/
+- PL 2.586/2021 (CCJC): prazo da Reurb — `pl-2586-2021-ccjc-camara-aprova-substitutivo-amplia-prazo-reurb-nucleos-urbanos-informais` — IRIB https://www.irib.org.br/pl-que-amplia-prazo-para-regularizacao-de-nucleos-urbanos-informais-e-aprovado-na-ccjc/
+- PL 4/2025 (Senado): relatório de famílias e sucessões — `pl-4-2025-senado-relatorio-soraya-thronicke-codigo-civil-familias-sucessoes-heranca-digital-regime-bens` — IBDFAM https://ibdfam.org.br/noticias/relatorio-sobre-familias-e-sucessoes-no-codigo-civil-propoe-novas-regras-patrimoniais-e-sucessorias
 
 ## Descartados
-- Já publicados: Joinville (partilha de terreno/casa), STJ usucapião após adjudicação trabalhista, Airbnb Tema 1.443, usucapião de área submersa, STJ penhora de imóvel doado.
-- Fora de área/escopo: IBDFAM pensão vitalícia (previdência), paternidade, esterilização; Provimento CNJ 259/2026 (finanças de cartórios); PMCMV (balanço de política pública).
-- Artigo de opinião: doação com direito de acrescer entre irmãos (IRIB/Migalhas); itens IRIB Responde restritos a associados.
+- Conjur (23/12) sobre inventário extrajudicial com testamento revogado e artigos de reforma tributária/locação: artigos de opinião.
+- IBDFAM: pensão, paternidade, esterilização, Haia, feminicídios (fora de escopo).
+- Informativo STJ 914 (bem de família/nua-propriedade, despejo por nu-proprietário): o texto do informativo não foi localizado por completo, então não foi publicado.
+- Itens IRIB já publicados antes (pro indiviso, usucapião extraordinária, etc.).
 
 ## Fontes consultadas
-IRIB, IBDFAM, Migalhas, ConJur, STJ, TJPA, CNJ (buscas e listagens). WebSearch retornou pouco de dezembro; usei listagens via curl. Meta de 5 não atingida (4).
+IRIB, IBDFAM, Conjur, Migalhas, ANOREG (páginas iniciais); STJ Informativos 912–914 (parcial); buscas em STF/CNJ/TJPA sem item novo datado.
 
 ## Atenção do dono
-- Todas as 4 vêm do IRIB, lidas na íntegra, mas o TJSC e o TJSP são só ementas (acórdãos não lidos); TJSP: o conteúdo do subitem 10.1.1 das NSCGJ não consta da fonte e não foi explicado.
-- Os PLs: reproduzem o que a Agência Câmara/Senado disse segundo o IRIB; páginas das agências não foram lidas. Placar do Senado não informado.
-- Slug do TJSC foi gerado sem acento; "Nas entrelinhas" é interpretação.
+- PL 2.586/2021: a fonte cita marco de 2020 na abertura e 2024 no parecer; a notícia relata a divergência. Conferir com o substitutivo.
+- TRT-10: fonte não informa relator nem data do julgamento; envolve menores (número do processo publicado pela fonte).
+- "Nas entrelinhas" de todas são interpretação editorial.
