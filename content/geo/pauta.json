@@ -156,8 +156,9 @@
    "area": "Terrenos de marinha",
    "evidencia": "preenchimento automático do Google: \"rip spu consulta\" (sugestoes_google, 11.12.2026)",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-21"
+   "status": "rascunho",
+   "data": "2026-12-21",
+   "slug": "rip-spu-consulta"
   }
  ]
 }

@@ -1,0 +1,129 @@
+{
+ "slug": "rip-spu-consulta",
+ "titulo": "RIP da SPU: como consultar o imóvel em terreno de marinha pelo Portal SPU, o que a consulta mostra e o que fazer quando não se sabe o número.",
+ "titulo_seo": "RIP SPU consulta: como ver o imóvel da União",
+ "titulo_capa": "RIP da SPU: como consultar",
+ "subtitulo": "O RIP é o número do imóvel no cadastro da Secretaria do Patrimônio da União; com ele e uma conta gov.br, dá para ver dados cadastrais, débitos e emitir guias sem sair de casa.",
+ "descricao": "RIP SPU consulta: o que é o Registro Imobiliário Patrimonial, como consultar dados cadastrais e histórico de débitos do imóvel da União no Portal SPU com conta gov.br, como emitir o DARF e o que fazer quando não se sabe o RIP (declaração de domínio).",
+ "area": "Terrenos de marinha",
+ "formato": "guia",
+ "resposta": [
+  "O **RIP** (Registro Imobiliário Patrimonial) é o número do imóvel no cadastro da **Secretaria do Patrimônio da União (SPU)**. A consulta é gratuita e feita no **Portal SPU**, pelo gov.br, com conta de nível bronze, prata ou ouro: com o RIP, é possível ver os **dados cadastrais**, o **histórico de débitos** e emitir o **DARF** para pagamento.",
+  "Quem não sabe o RIP, ou nem sabe se o imóvel é da União, pode pedir à SPU a **declaração de domínio**, que diz se o terreno pertence ou não à União."
+ ],
+ "abertura": [
+  "Em Belém, o número do RIP costuma aparecer pela primeira vez numa cobrança de taxa de ocupação, numa exigência do cartório ou numa conversa sobre a venda do imóvel. Ele identifica o terreno de marinha, ou outro imóvel da União, no cadastro federal, da mesma forma que a matrícula identifica o imóvel no cartório de registro de imóveis.",
+  "Os dois cadastros convivem e nem sempre dizem a mesma coisa. Por isso, consultar o RIP é um passo comum antes de vender, comprar, fazer inventário ou contestar uma cobrança. A origem da demarcação dos terrenos de marinha na cidade está explicada no [artigo sobre a régua de 1831 em Belém](https://liandrofaro.adv.br/artigo-terreno-de-marinha-belem-regua-1831.html)."
+ ],
+ "secoes": [
+  {
+   "titulo": "O que é o RIP da SPU?",
+   "paragrafos": [
+    "O RIP é o número com que a SPU cadastra cada imóvel da União e cada utilização dele, como a ocupação de um terreno de marinha por um morador ou o aforamento. Os serviços do gov.br usam o nome completo, Registro Imobiliário Patrimonial, e pedem o número para quase tudo: consultar débitos, emitir guias de pagamento e acompanhar a situação do imóvel.",
+    "O RIP não substitui a matrícula. A matrícula, no cartório, mostra quem é o proprietário registrado e o histórico de vendas e ônus. O RIP, na SPU, mostra a relação do ocupante ou do foreiro com a União, que é a proprietária do terreno de marinha. Um imóvel pode ter matrícula em nome de uma pessoa e, ao mesmo tempo, RIP com o mesmo ou outro responsável cadastrado na SPU."
+   ]
+  },
+  {
+   "titulo": "Como fazer a consulta do RIP no Portal SPU?",
+   "paragrafos": [
+    "Os serviços ficam no portal gov.br e levam ao **Portal SPU**, no endereço sistema.patrimoniodetodos.gov.br. Em todos é preciso entrar com a conta gov.br de nível bronze, prata ou ouro, e todos são gratuitos. Os três mais usados são estes:",
+    "|| Serviço no gov.br | O que mostra ou faz | O que é preciso\nConsultar dados cadastrais de imóvel da União | Dados do cadastro, benfeitorias e utilizações | Conta gov.br e dados do formulário\nConsultar histórico financeiro de imóvel da União | Débitos lançados e a composição de cada cota | Número do RIP e conta gov.br\nEmitir DARF para pagamento de taxas | Guia de pagamento para impressão | Número do RIP e CPF ou CNPJ",
+    "O histórico financeiro tem atendimento imediato, segundo a página do serviço, atualizada em 30.01.2026, e permite detalhar as cotas que formam cada débito. A consulta de dados cadastrais, atualizada em 29.01.2026, permite verificar o cadastro e explorar as informações sobre benfeitorias e utilizações. Se o sistema estiver fora do ar, a SPU atende pelo telefone 0800 978 9005, das 8h às 18h."
+   ]
+  },
+  {
+   "titulo": "Não sei o RIP. Como descobrir se o imóvel é da União?",
+   "paragrafos": [
+    "Quem já recebeu cobrança, certidão ou notificação da SPU costuma encontrar o número nesses documentos. Quem não tem nenhum deles, ou não sabe se o terreno é de marinha, pode pedir a **declaração de domínio**. Segundo a página do serviço, ela é uma declaração positiva ou negativa da SPU quanto à propriedade do imóvel, usada para registro, regularização ou comprovação de domínio.",
+    "Pessoa física pode pedir, com documento de identificação e algum documento que mostre a dimensão e a localização do imóvel, como planta, memorial descritivo, certidão do cartório de registro de imóveis ou imagem de satélite. O pedido é feito no Portal SPU, é gratuito e tem prazo de resposta de até 90 dias corridos. Cartórios também usam o serviço nos pedidos de usucapião extrajudicial, para saber se a área é da União."
+   ]
+  },
+  {
+   "titulo": "O que a consulta do RIP revela, e o que fazer com isso?",
+   "paragrafos": [
+    "A primeira informação útil é o **responsável cadastrado**. Em imóveis antigos, o cadastro pode continuar em nome de um morador anterior ou de alguém já falecido, o que trava a venda e a emissão de certidões até a transferência do titular na SPU. A segunda é a **situação financeira**: taxas de ocupação ou foros em aberto aparecem no histórico e precisam ser resolvidos, contestados ou parcelados antes de muitos atos.",
+    "A terceira é o **regime de utilização**. Na ocupação, paga-se a taxa de ocupação anual, que desde a Lei 13.240/2015 corresponde a 2% do valor do domínio pleno do terreno, sem as benfeitorias. No aforamento, paga-se o foro. Na venda, os dois regimes exigem o laudêmio e a certidão de autorização de transferência da SPU, e quem tem baixa renda pode ter direito à isenção dessas cobranças, nas condições do Decreto-Lei 1.876/1981."
+   ]
+  },
+  {
+   "titulo": "Em Belém e no Pará",
+   "paragrafos": [
+    "A consulta ganhou importância com a regularização em curso na cidade. Em 28.05.2024, a SPU autorizou a alienação de terrenos de marinha e acrescidos a moradores de 13 bairros de Belém, entre eles Guamá, Terra Firme, Condor, Jurunas, Cidade Velha e Telégrafo, na modalidade REURB-S, segundo o Diário do Pará. Para quem mora nessas áreas, conferir o RIP e o cadastro é o primeiro passo para saber se o seu lote está incluído e em nome de quem.",
+    "Divergências entre a matrícula, o cadastro da prefeitura e o cadastro da SPU podem existir em imóveis antigos e, muitas vezes, só aparecem no momento da venda ou do inventário. A página sobre [terrenos de marinha em Belém](https://liandrofaro.adv.br/advogado-terreno-de-marinha-belem.html) reúne as demais situações perante a União."
+   ]
+  }
+ ],
+ "destaque": "A matrícula diz quem é o dono no cartório; o RIP diz como a União enxerga o mesmo terreno.",
+ "destaque_apos_secao": 1,
+ "perguntas": [
+  {
+   "pergunta": "Como fazer a consulta do RIP na SPU?",
+   "resposta": "Pelo Portal SPU, acessado pelos serviços do gov.br, com conta de nível bronze, prata ou ouro. Com o número do RIP, é possível consultar o histórico financeiro e emitir o DARF; a consulta de dados cadastrais mostra o cadastro, as benfeitorias e as utilizações. Os serviços são gratuitos."
+  },
+  {
+   "pergunta": "O que é RIP de imóvel?",
+   "resposta": "RIP é a sigla de Registro Imobiliário Patrimonial, o número com que a Secretaria do Patrimônio da União cadastra os imóveis da União e as suas utilizações, como a ocupação de terrenos de marinha. Ele é usado para consultar débitos, emitir guias e pedir serviços à SPU."
+  },
+  {
+   "pergunta": "Como descobrir o RIP do meu imóvel?",
+   "resposta": "O número costuma constar em cobranças, certidões e notificações da SPU. Quem não tem esses documentos pode pedir a declaração de domínio no Portal SPU, com documento de identificação e planta, certidão do cartório ou imagem de satélite, para saber se o imóvel é da União. O prazo de resposta é de até 90 dias."
+  },
+  {
+   "pergunta": "Como saber se o imóvel é terreno de marinha?",
+   "resposta": "Pela declaração de domínio da SPU, que informa de forma positiva ou negativa se o imóvel pertence à União. O pedido é gratuito, feito no Portal SPU com conta gov.br, e exige documento que mostre a localização e a dimensão do imóvel."
+  },
+  {
+   "pergunta": "Como ver se tem dívida de taxa de ocupação?",
+   "resposta": "Pelo serviço Consultar histórico financeiro de imóvel da União, no gov.br. Basta informar o número do RIP no Portal SPU, com conta gov.br. O serviço mostra os débitos lançados e a composição de cada cota, com atendimento imediato."
+  }
+ ],
+ "fontes": [
+  {
+   "rotulo": "gov.br · Consultar histórico financeiro de imóvel da União ↗",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-historico-financeiro-de-imovel-da-uniao"
+  },
+  {
+   "rotulo": "gov.br · Consultar dados cadastrais de imóvel da União ↗",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-dados-cadastrais-de-imovel-da-uniao"
+  },
+  {
+   "rotulo": "gov.br · Emitir DARF para pagamento de taxas sobre imóvel da União ↗",
+   "url": "https://www.gov.br/pt-br/servicos/emitir-darf-para-pagamento-de-taxas-sobre-imovel-da-uniao"
+  },
+  {
+   "rotulo": "gov.br · Obter declaração de domínio de imóvel da União ↗",
+   "url": "https://www.gov.br/pt-br/servicos/obter-declaracao-de-dominio-de-imovel-da-uniao"
+  },
+  {
+   "rotulo": "Câmara dos Deputados · Lei 13.240/2015 (norma atualizada) ↗",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13240-30-dezembro-2015-782228-normaatualizada-pl.html"
+  },
+  {
+   "rotulo": "Diário do Pará · Regularização fundiária vai beneficiar 13 bairros de Belém (03.06.2024) ↗",
+   "url": "https://diariodopara.com.br/belem/regularizacao-fundiaria-vai-beneficiar-13-bairros-de-belem-veja-a-lista"
+  }
+ ],
+ "base_legal": [
+  "**Decreto-Lei 2.398/1987**, art. 1º, com a redação da **Lei 13.240/2015** (taxa de ocupação)",
+  "**Decreto-Lei 1.876/1981**, art. 1º (isenção para baixa renda)"
+ ],
+ "pagina_area": {
+  "arquivo": "advogado-terreno-de-marinha-belem.html",
+  "rotulo": "Terrenos de marinha em Belém (SPU)",
+  "texto": "Taxa de ocupação, laudêmio, CAT e regularização do imóvel perante a União."
+ },
+ "_geo": {
+  "pergunta_alvo": "rip spu consulta",
+  "evidencia": "preenchimento automático do Google: \"rip spu consulta\" (sugestoes_google, 11.12.2026)",
+  "palavras_chave": [
+   "rip spu consulta",
+   "o que é RIP imóvel",
+   "como descobrir o RIP",
+   "consulta débitos SPU",
+   "declaração de domínio SPU"
+  ],
+  "status": "rascunho",
+  "criado_em": "2026-12-23",
+  "assunto_email": "Artigo para aprovação: RIP da SPU, como consultar [rip-spu-consulta]"
+ }
+}
