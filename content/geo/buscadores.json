@@ -1,0 +1,16 @@
+{
+ "atualizado_em": "2026-12-23 05:28 UTC",
+ "google": {
+  "status": "não configurado",
+  "falta": [
+   "GSC_SERVICE_ACCOUNT_JSON",
+   "GSC_SITE"
+  ]
+ },
+ "bing": {
+  "status": "não configurado",
+  "falta": [
+   "BING_WEBMASTER_KEY"
+  ]
+ }
+}
