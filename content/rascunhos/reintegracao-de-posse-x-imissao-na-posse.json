@@ -1,0 +1,129 @@
+{
+ "slug": "reintegracao-de-posse-x-imissao-na-posse",
+ "titulo": "Reintegração de posse x imissão na posse: a reintegração é de quem tinha a posse e a perdeu; a imissão é de quem tem direito ao imóvel e nunca chegou a entrar nele.",
+ "titulo_seo": "Reintegração de posse x imissão na posse",
+ "titulo_capa": "Reintegração x imissão na posse",
+ "subtitulo": "O critério é a história do autor com o imóvel: quem foi tirado dele pede reintegração, com liminar se agir em até ano e dia; quem comprou ou arrematou e não recebeu as chaves pede imissão.",
+ "descricao": "Reintegração de posse x imissão na posse: a diferença entre as duas ações, o prazo de ano e dia e a liminar dos arts. 558 e 562 do CPC, a imissão do comprador e do arrematante (art. 901 do CPC), o que o STJ decidiu sobre comprador sem registro e sobre imóvel alugado.",
+ "area": "Ações possessórias",
+ "formato": "guia",
+ "resposta": [
+  "A **reintegração de posse** serve a quem **tinha a posse** do imóvel e a **perdeu** por invasão ou ocupação indevida, o chamado esbulho (art. 560 do CPC). A **imissão na posse** serve a quem **nunca teve a posse**, mas tem direito a ela por causa de um título, como o comprador que não recebeu o imóvel ou o arrematante em leilão.",
+  "Na reintegração, a ação proposta em **até ano e dia** do esbulho permite **liminar** sem ouvir o réu. Na imissão, o fundamento é o direito sobre o imóvel, e o arrematante recebe o mandado de imissão no próprio processo de execução."
+ ],
+ "abertura": [
+  "Comprou a casa, pagou, e o vendedor não sai. Arrematou um apartamento em leilão, e o antigo dono continua morando nele. Voltou de viagem e encontrou o terreno ocupado. As três situações terminam com alguém fora de um imóvel a que acredita ter direito, mas não levam à mesma ação, e escolher a errada pode custar meses.",
+  "A diferença está no passado do autor com o imóvel. Quem já esteve na posse e foi tirado dela usa as ações possessórias; quem nunca esteve depende de um título que lhe dê o direito de entrar. Os primeiros passos diante de uma invasão já foram tratados em outro texto do site, e a página sobre [reintegração de posse, imissão e reivindicatória em Belém](https://liandrofaro.adv.br/advogado-acoes-possessorias-belem.html) resume as três ações."
+ ],
+ "secoes": [
+  {
+   "titulo": "Quando cabe a reintegração de posse?",
+   "paragrafos": [
+    "Cabe quando o autor **tinha a posse** e a perdeu. O Código de Processo Civil de 2015 é direto:",
+    "> “O possuidor tem direito a ser mantido na posse em caso de turbação e reintegrado em caso de esbulho.” | Código de Processo Civil, art. 560",
+    "**Esbulho** é a perda da posse, como na invasão de um terreno. **Turbação** é o incômodo que não chega a tirar a posse, como quem derruba a cerca, e leva à ação de manutenção. Na reintegração, o autor não precisa provar que é dono: precisa provar que possuía o imóvel e que foi privado dele. Por isso, ela protege também quem não tem escritura nem registro, como o morador antigo de um terreno sem documento."
+   ]
+  },
+  {
+   "titulo": "Por que o prazo de ano e dia importa?",
+   "paragrafos": [
+    "Porque ele define o procedimento e a liminar. O art. 558 do CPC diz que o procedimento especial da manutenção e da reintegração se aplica quando a ação for proposta dentro de ano e dia da turbação ou do esbulho afirmado na petição inicial. Passado esse prazo, o procedimento será comum, sem perder o caráter possessório (parágrafo único).",
+    "Dentro do prazo, o art. 562 manda o juiz deferir a liminar de reintegração sem ouvir o réu, se a petição inicial estiver devidamente instruída; caso contrário, ele marca uma audiência de justificação para o autor provar o que alega. Há uma exceção: contra pessoas jurídicas de direito público, como o município, a liminar não é deferida sem a prévia audiência dos seus representantes (parágrafo único). Depois de ano e dia, a retomada antecipada ainda é possível, mas depende dos requisitos gerais das tutelas de urgência."
+   ]
+  },
+  {
+   "titulo": "Quando cabe a imissão na posse?",
+   "paragrafos": [
+    "Cabe quando o autor **nunca teve a posse**, mas tem um título que lhe dá direito a ela. O exemplo clássico é o comprador que pagou e recebeu a escritura, enquanto o vendedor, ou alguém autorizado por ele, continua no imóvel. Não há, no CPC de 2015, um capítulo de procedimento especial para a imissão, como existe para a reintegração, e o fundamento é o direito sobre o imóvel, e não a posse anterior.",
+    "O STJ admite a ação mesmo antes do registro. Segundo notícia de 29.04.2019, a Terceira Turma, no REsp 1.724.739 (rel. Min. Paulo de Tarso Sanseverino), reconheceu que o comprador com contrato quitado, mas ainda sem a transferência registrada, pode ajuizar a imissão na posse. O tribunal considerou que, sem ela, esse comprador não teria outra ação contra terceiros. No caso, os ocupantes estavam no imóvel havia 16 anos."
+   ]
+  },
+  {
+   "titulo": "E o arrematante de leilão?",
+   "paragrafos": [
+    "No leilão judicial, a imissão vem dentro do próprio processo. O art. 901 do CPC diz que a arrematação constará de auto, e o § 1º prevê que, depois de depositado o preço ou prestadas as garantias e pagas a comissão do leiloeiro e as despesas da execução, será expedida a **carta de arrematação** do imóvel, com o respectivo **mandado de imissão na posse**. O § 2º exige que a carta descreva o imóvel, com remissão à matrícula, e traga a prova do pagamento do imposto de transmissão.",
+    "Com o mandado, o oficial de justiça coloca o arrematante no imóvel, sem que ele precise propor uma ação nova. Em leilões fora do processo judicial, como os de imóveis retomados por bancos, a situação depende da lei e do contrato de cada caso, e o caminho processual pode ser outro."
+   ]
+  },
+  {
+   "titulo": "Comprei um imóvel alugado. Peço imissão ou despejo?",
+   "paragrafos": [
+    "Despejo. Em 2022, a Terceira Turma do STJ decidiu, no REsp 1.864.878 (rel. Min. Ricardo Villas Bôas Cueva), que o comprador de imóvel locado que quer a posse direta deve usar a ação de despejo, e não a imissão na posse, segundo o Migalhas de 14.09.2022. A venda não encerra a locação por si só: o comprador pode denunciá-la, e, sem cláusula de vigência registrada, a retomada se faz pelo despejo.",
+    "A lógica é a mesma das outras situações: identificar quem ocupa o imóvel e por qual relação. O vendedor que não sai, o ocupante sem vínculo, o inquilino e o invasor recebem respostas diferentes. Juntar a escritura ou o contrato, a matrícula, os comprovantes de pagamento e a prova de quando a ocupação começou é o que permite escolher a ação certa."
+   ]
+  }
+ ],
+ "destaque": "Quem perdeu a posse pede reintegração; quem nunca a teve, mas tem o título, pede imissão.",
+ "destaque_apos_secao": 3,
+ "perguntas": [
+  {
+   "pergunta": "Qual a diferença entre reintegração de posse e imissão na posse?",
+   "resposta": "A reintegração serve a quem tinha a posse e a perdeu por esbulho, e se baseia na posse anterior (art. 560 do CPC). A imissão serve a quem nunca teve a posse, mas tem título que dá direito a ela, como o comprador que não recebeu o imóvel ou o arrematante em leilão."
+  },
+  {
+   "pergunta": "O que é ação de imissão na posse?",
+   "resposta": "É a ação de quem tem direito ao imóvel, por compra ou outro título, mas nunca entrou nele, contra quem o ocupa. O STJ admite que o comprador com contrato quitado, mesmo sem registro, a proponha (REsp 1.724.739). No leilão judicial, o arrematante recebe o mandado de imissão no próprio processo (art. 901 do CPC)."
+  },
+  {
+   "pergunta": "Qual o prazo para pedir liminar de reintegração de posse?",
+   "resposta": "A ação deve ser proposta dentro de ano e dia do esbulho para seguir o procedimento especial (art. 558 do CPC), que permite liminar sem ouvir o réu se a petição estiver bem instruída (art. 562). Depois desse prazo, a ação segue o procedimento comum, sem perder o caráter possessório."
+  },
+  {
+   "pergunta": "Comprador de imóvel alugado pode pedir imissão na posse?",
+   "resposta": "Não é o caminho indicado. A Terceira Turma do STJ decidiu, no REsp 1.864.878, que o comprador de imóvel locado que quer a posse direta deve propor ação de despejo. A venda não encerra a locação por si só, e o inquilino é retirado pelo despejo."
+  },
+  {
+   "pergunta": "Precisa ser dono para pedir reintegração de posse?",
+   "resposta": "Não. A reintegração protege a posse, e não a propriedade: o autor precisa provar que possuía o imóvel e que foi privado dele por esbulho. Por isso, ela também serve a quem mora há anos sem escritura ou registro."
+  }
+ ],
+ "fontes": [
+  {
+   "rotulo": "Planalto · Código de Processo Civil (Lei 13.105/2015) ↗",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+  },
+  {
+   "rotulo": "CNB/SP · STJ: imissão na posse pode ser ajuizada por comprador que não registrou o imóvel (29.04.2019) ↗",
+   "url": "https://cnbsp.org.br/2019/04/29/stj-acao-de-imissao-na-posse-pode-ser-ajuizada-por-comprador-que-nao-levou-imovel-ao-registro-em-cartorio/"
+  },
+  {
+   "rotulo": "Migalhas · STJ: ação de despejo é adequada para posse em compra de imóvel locado (14.09.2022) ↗",
+   "url": "https://www.migalhas.com.br/quentes/373425/stj-acao-de-despejo-e-adequada-para-posse-em-compra-de-imovel-locado"
+  },
+  {
+   "rotulo": "LegJur · CPC, art. 558 ↗",
+   "url": "https://www.legjur.com/legislacao/art/lei_00131052015-558"
+  },
+  {
+   "rotulo": "LegJur · CPC, art. 901 ↗",
+   "url": "https://www.legjur.com/legislacao/art/lei_00131052015-901"
+  }
+ ],
+ "base_legal": [
+  "**Código de Processo Civil**, arts. 558, 560, 562 e 901",
+  "**STJ**, REsp 1.724.739 (Terceira Turma, rel. Min. Paulo de Tarso Sanseverino) e REsp 1.864.878 (Terceira Turma, rel. Min. Ricardo Villas Bôas Cueva)"
+ ],
+ "relacionadas": [
+  "stj-terceira-turma-acao-rescisoria-decisao-interlocutoria-imissao-posse-fazenda-errada-resp-2270619",
+  "stj-terceira-turma-reintegracao-posse-fazenda-ex-companheiro-esbulho-resp-2231245"
+ ],
+ "pagina_area": {
+  "arquivo": "advogado-acoes-possessorias-belem.html",
+  "rotulo": "Reintegração de posse, imissão e reivindicatória em Belém",
+  "texto": "Invasão, esbulho ou imóvel ocupado: as ações para proteger e recuperar a posse."
+ },
+ "_geo": {
+  "pergunta_alvo": "reintegração de posse x imissão na posse",
+  "evidencia": "preenchimento automático do Google (sugestoes_google, área Posse, 11.12.2026)",
+  "palavras_chave": [
+   "reintegração de posse x imissão na posse",
+   "ação de imissão na posse",
+   "reintegração de posse ano e dia",
+   "imissão na posse arrematante",
+   "comprador imóvel alugado despejo"
+  ],
+  "status": "rascunho",
+  "criado_em": "2026-12-23",
+  "assunto_email": "Artigo para aprovação: Reintegração x imissão na posse [reintegracao-de-posse-x-imissao-na-posse]"
+ }
+}
