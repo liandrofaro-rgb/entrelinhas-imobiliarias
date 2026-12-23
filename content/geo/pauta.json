@@ -129,8 +129,9 @@
    "area": "Registro de imóveis",
    "evidencia": "preenchimento automático do Google: \"matrícula do imóvel é a mesma coisa que escritura\" (sugestoes_google, 11.12.2026)",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-21"
+   "status": "rascunho",
+   "data": "2026-12-21",
+   "slug": "matricula-do-imovel-e-escritura-diferenca"
   },
   {
    "pergunta": "Legitimação fundiária x usucapião: qual a diferença e qual vale no meu caso",
