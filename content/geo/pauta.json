@@ -147,8 +147,9 @@
    "area": "Doação e planejamento",
    "evidencia": "preenchimento automático do Google (sugestoes_google, coletado em Belém em 11.12.2026); o site não apareceu na busca monitorada em 21.12.2026 (\"doação com usufruto paga imposto\")",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-21"
+   "status": "rascunho",
+   "data": "2026-12-21",
+   "slug": "doacao-com-usufruto-paga-imposto-itcmd-para"
   },
   {
    "pergunta": "RIP SPU consulta: como descobrir o número do imóvel em terreno de marinha e o que ele mostra",
