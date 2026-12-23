@@ -120,8 +120,9 @@
    "area": "Locação",
    "evidencia": "Preenchimento automático do Google, coletado em 11/12/2026 no Chrome do Liandro; pergunta monitorada 'quanto tempo demora uma ação de despejo' sem o site nos resultados (14/12/2026)",
    "intencao": "informativa",
-   "status": "sugerida",
-   "data": "2026-12-14"
+   "status": "rascunho",
+   "data": "2026-12-14",
+   "slug": "despejo-pode-ser-no-juizado-especial"
   },
   {
    "pergunta": "Matrícula do imóvel é a mesma coisa que escritura? Não: a escritura é o contrato, a matrícula é o registro",
