@@ -17,7 +17,7 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.path, self.ids, self.refs, self.stack = path, set(), [], []
         self.h1, self.canonical, self.ld, self.ld_text = 0, [], False, ''
-        self.consent = False
+        self.consent, self.noindex = False, False
         self.feed(path.read_text())
         if self.stack: errors.append(f'{path.name}: unclosed {self.stack}')
         if self.h1 != 1: errors.append(f'{path.name}: h1 count {self.h1}')
@@ -34,6 +34,8 @@ class Page(HTMLParser):
             self.ids.add(a['id'])
         if tag == 'img' and 'alt' not in a: errors.append(f'{self.path.name}: missing alt')
         if tag == 'link' and a.get('rel') == 'canonical': self.canonical.append(a.get('href'))
+        if tag == 'meta' and (a.get('name') or '').lower() in ('robots', 'googlebot') and 'noindex' in (a.get('content') or '').lower():
+            self.noindex = True
         for key in ('src', 'href'):
             if a.get(key): self.refs.append(a[key])
         if tag == 'a' and a.get('target') == '_blank' and 'noopener' not in a.get('rel', ''):
@@ -77,12 +79,17 @@ for loc in tree.findall('.//{*}loc'):
     if not loc.text.startswith(ORIGIN + '/'): errors.append(f'wrong sitemap origin: {loc.text}')
     name = urlsplit(loc.text).path.lstrip('/') or 'index.html'
     if name not in pages: errors.append(f'missing sitemap page {name}')
+    elif pages[name].noindex: errors.append(f'{name}: está no sitemap mas tem noindex')
 for p in ROOT.glob('*'):
     if p.suffix in ('.html', '.xml', '.txt', '.js', '.css') and 'chatgpt.site' in p.read_text():
         errors.append(f'{p.name}: old domain')
 for p in sorted(ROOT.glob('noticia-*.html')) + sorted(ROOT.glob('artigo-*.html')) + sorted(ROOT.glob('advogado-*.html')):
     if 'application/ld+json' not in p.read_text():
         errors.append(f'{p.name}: sem dados estruturados (JSON-LD)')
+# Páginas que precisam continuar indexáveis e no sitemap
+for name in ('regularizacao-imovel.html',):
+    if pages.get(name) and pages[name].noindex: errors.append(f'{name}: noindex voltou')
+    if f'{ORIGIN}/{name}' not in [l.text for l in tree.findall(".//{*}loc")]: errors.append(f'{name}: fora do sitemap')
 llms = ROOT / 'llms.txt'
 if not llms.is_file() or not llms.read_text().startswith('# '): errors.append('llms.txt ausente ou inválido')
 print(f'{len(pages)} pages; {checked} local references; sitemap and JSON-LD/CSP checked.')
