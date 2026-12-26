@@ -201,3 +201,7 @@ html:not(.sb-js) .sb-steps li:not(:last-child)::after { transform: scaleY(1); }
   .sb-float-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { .sb-float::before { animation: none; } .sb-float:hover { transform: none; } }
+
+/* Link dentro do texto corrido (página de regularização) */
+.sb-link { color: var(--navy); font-weight: 600; border-bottom: 1px solid var(--gold); }
+.sb-link:hover { color: var(--gold); }
