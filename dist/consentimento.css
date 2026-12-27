@@ -39,9 +39,9 @@
 .lf-consent-primary { background: #c8a154; border-color: #c8a154; }
 .lf-consent-primary:hover { background: #e3c487; border-color: #e3c487; }
 @media (max-width: 640px) {
-  .lf-consent { flex-direction: column; align-items: stretch; gap: 12px; padding: 16px 20px calc(16px + env(safe-area-inset-bottom)); border-top-width: 3px; text-align: center; font-size: 15px; }
-  .lf-consent-actions { flex-direction: column; }
-  .lf-consent-btn { min-height: 48px; padding: 8px 20px; font-size: 16px; }
+  .lf-consent { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 12px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); border-top-width: 3px; text-align: left; font-size: 13px; line-height: 1.4; }
+  .lf-consent-actions { flex-direction: column; flex-shrink: 0; }
+  .lf-consent-btn { min-height: 44px; padding: 6px 18px; font-size: 15px; }
   .lf-consent-primary { order: -1; }
 }
 .lf-consent a:focus-visible,
