@@ -1972,3 +1972,10 @@ body.newsletter-page { background:#fff; }
 @media (max-width: 700px) { .page-head:has(+ .archive) > p:last-child:not(.eyebrow) { margin: 6px 0 0; flex-basis: 100%; } }
 .page-head:has(+ .archive) + .archive { padding-top: 28px; }
 .page-head:has(+ .archive) + .archive .archive-tools { margin-top: 0; margin-bottom: 28px; }
+
+/* Contato da inicial: WhatsApp em destaque */
+.button-whatsapp { gap: 12px; }
+.button-whatsapp .wa-icon { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.button-whatsapp .wa-icon .wa-fill { fill: currentColor; stroke: none; }
+.contact-icon .wa-icon { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.contact-icon .wa-icon .wa-fill { fill: currentColor; stroke: none; }
