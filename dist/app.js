@@ -120,7 +120,7 @@
 
   const whatsapp = document.querySelector('.whatsapp-float');
   const compactLayout = matchMedia('(max-width: 820px)');
-  const protectedWhatsAppSections = ['#inicio', '#atuacao']
+  const protectedWhatsAppSections = ['#inicio']
     .map(selector => document.querySelector(selector))
     .filter(Boolean);
 
