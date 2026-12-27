@@ -136,7 +136,11 @@
     "rotulo": "STJ · notícia oficial ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17042026-Partilha-de-bens-no-divorcio-nao-pode-ser-feita-por-contrato-particular--decide-Terceira-Turma.aspx"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "partilha-amigavel-quinhoes-desiguais",
@@ -203,7 +207,11 @@
   ],
   "lei": [
    "A partilha amigável está prevista no **art. 2.015 do Código Civil**, que exige que os herdeiros sejam capazes e concordes. O **art. 2.017** manda observar, na partilha, a maior igualdade possível quanto ao valor, à natureza e à qualidade dos bens."
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário e partilha da herança",
+   "arquivo": "advogado-inventario-belem.html"
+  }
  },
  {
   "slug": "usucapiao-imovel-herdado-filha",
@@ -466,7 +474,11 @@
     "rotulo": "STJ · notícia oficial ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16012026-Fiador-fica-liberado-dos-alugueis-se-o-locador-se-recusa-a-receber-as-chaves.aspx"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Contratos de locação e entrega das chaves",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "fianca-penhor-legal-locacao",
@@ -532,7 +544,11 @@
   ],
   "lei": [
    "Na **Lei do Inquilinato (Lei 8.245/1991)**, o art. 37, parágrafo único, veda mais de uma garantia no contrato de locação. O penhor legal está no **art. 1.467 do Código Civil**, e o **art. 1.470** permite ao credor tomar os bens antes de recorrer ao Judiciário, quando há perigo na demora."
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "condominio-irregular-taxa-anuencia",
@@ -728,7 +744,11 @@
     "url": "https://noticias.stf.jus.br/postsnoticias/stf-avanca-em-julgamento-sobre-imunidade-de-itbi-para-integralizacao-de-capital-social-de-imobiliarias/"
    }
   ],
-  "decisao_titulo": "Como está o julgamento"
+  "decisao_titulo": "Como está o julgamento",
+  "leitura": {
+   "texto": "ITBI, valor de mercado e integralização de capital",
+   "arquivo": "artigo-itbi-belem-base-de-calculo-e-capital-da-empresa.html"
+  }
  },
  {
   "slug": "cnj-inventario-cartorio-itcmd",
@@ -797,7 +817,11 @@
     "url": "https://www.cnj.jus.br/inventario-extrajudicial-nao-exigira-mais-pagamento-previo-de-imposto-sobre-transmissao/"
    }
   ],
-  "decisao_titulo": "O que o CNJ decidiu"
+  "decisao_titulo": "O que o CNJ decidiu",
+  "leitura": {
+   "texto": "ITCMD e etapas do inventário em cartório",
+   "arquivo": "artigo-inventario-cartorio-itcmd-imposto-nao-sumiu.html"
+  }
  },
  {
   "slug": "prazo-execucao-partilha-dez-anos",
@@ -858,7 +882,11 @@
   ],
   "lei": [
    "O **art. 206, §5º, inciso I, do Código Civil** fixa em cinco anos a prescrição da pretensão de cobrança de dívidas líquidas constantes de instrumento público ou particular. O **art. 205** prevê o prazo geral de dez anos quando a lei não estabelece prazo menor."
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "airbnb-aprovacao-condominio-dois-tercos",
@@ -921,7 +949,11 @@
   "lei": [
    "O **art. 1.336, inciso IV, do Código Civil** obriga o condômino a dar à sua unidade a mesma destinação do edifício. O **art. 1.351** exige a aprovação de dois terços dos condôminos para mudar a destinação do prédio ou da unidade."
   ],
-  "data_julgamento": "2026-05-07"
+  "data_julgamento": "2026-05-07",
+  "leitura": {
+   "texto": "Airbnb e a destinação do condomínio",
+   "arquivo": "artigo-airbnb-condominio-destinacao-nao-plataforma.html"
+  }
  },
  {
   "slug": "corretor-nao-responde-atraso-construtora",
@@ -983,7 +1015,11 @@
     "Divulgação pelo tribunal",
     "26 de janeiro de 2026"
    ]
-  ]
+  ],
+  "leitura": {
+   "texto": "Atraso na entrega de imóvel na planta",
+   "arquivo": "artigo-atraso-entrega-imovel-na-planta-180-dias.html"
+  }
  },
  {
   "slug": "usucapiao-area-preservacao-permanente",
@@ -1332,7 +1368,11 @@
     "Nº 904, de 6 de outubro de 2026"
    ]
   ],
-  "data_julgamento": "2026-08-12"
+  "data_julgamento": "2026-08-12",
+  "leitura": {
+   "texto": "Atraso na entrega de imóvel na planta",
+   "arquivo": "artigo-atraso-entrega-imovel-na-planta-180-dias.html"
+  }
  },
  {
   "slug": "despejo-nu-proprietario-usufruto",
@@ -1395,7 +1435,11 @@
     "Nº 902, de 22 de setembro de 2026"
    ]
   ],
-  "data_julgamento": "2026-09-14"
+  "data_julgamento": "2026-09-14",
+  "leitura": {
+   "texto": "Despejo no Juizado ou na vara cível",
+   "arquivo": "artigo-despejo-pode-ser-no-juizado-especial.html"
+  }
  },
  {
   "slug": "alienacao-fiduciaria-quitacao-tema-1288",
@@ -1672,7 +1716,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/14317/Justi%C3%A7a+reconhece+lawfare+patrimonial+de+g%C3%AAnero+e+remove+inventariante+em+Goi%C3%A1s"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário e partilha da herança",
+   "arquivo": "advogado-inventario-belem.html"
+  }
  },
  {
   "slug": "stj-herdeira-embargos-execucao-pais-falecidos-vista",
@@ -2009,7 +2057,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/466027/stj-invalida-procuracoes-que-fizeram-irmaos-renunciar-a-heranca"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário em cartório ou na Justiça",
+   "arquivo": "artigo-inventario-cartorio-ou-justica-prazo-menor.html"
+  }
  },
  {
   "slug": "stj-repetitivos-retencao-distrato-imoveis-temas-1464-1465",
@@ -2078,7 +2130,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/466255/stj-definira-limites-de-retencao-na-rescisao-de-compra-de-imoveis"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Como analisar a retenção no distrato imobiliário",
+   "arquivo": "artigo-distrato-regime-define-retencao.html"
+  }
  },
  {
   "slug": "stj-iptu-lotes-area-preservacao-ambiental-guarulhos",
@@ -2483,7 +2539,11 @@
     "rotulo": "STJ · Informativo de Jurisprudência n. 904 ↗",
     "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022648"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Ações possessórias e recuperação do imóvel",
+   "arquivo": "advogado-acoes-possessorias-belem.html"
+  }
  },
  {
   "slug": "tjsp-usucapiao-extrajudicial-uniao-terreno-marinha-impugnacao",
@@ -3019,7 +3079,11 @@
     "rotulo": "IRIB · jurisprudência selecionada ↗",
     "url": "https://www.irib.org.br/inventario-partilha-escritura-publica-qualificacao-pessoal-cpf-divergencia-especialidade-subjetiva-retificacao/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário em cartório ou na Justiça",
+   "arquivo": "artigo-inventario-cartorio-ou-justica-prazo-menor.html"
+  }
  },
  {
   "slug": "stj-registro-imovel-sobreposicao-matriculas-palmas-tocantins",
@@ -3489,7 +3553,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/466801/stf-empresa-imobiliaria-tem-imunidade-de-itbi-ao-integralizar-capital"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "ITBI, valor de mercado e integralização de capital",
+   "arquivo": "artigo-itbi-belem-base-de-calculo-e-capital-da-empresa.html"
+  }
  },
  {
   "slug": "tjsc-partilha-heranca-filho-morto-1997-saisine-guaramirim",
@@ -3550,7 +3618,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/14282/Justi%C3%A7a+de+Santa+Catarina+define+partilha+de+heran%C3%A7a+e+afasta+sucess%C3%A3o+direta+por+descendentes"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário e partilha da herança",
+   "arquivo": "advogado-inventario-belem.html"
+  }
  },
  {
   "slug": "tjgo-reintegracao-posse-ex-companheira-violencia-patrimonial-cidade-ocidental",
@@ -3886,7 +3958,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/14351/Juiz+antecipa+maioria+do+STF+e+afasta+ITBI+sobre+im%C3%B3veis+integralizados+em+holding+familiar"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "ITBI, valor de mercado e integralização de capital",
+   "arquivo": "artigo-itbi-belem-base-de-calculo-e-capital-da-empresa.html"
+  }
  },
  {
   "slug": "stf-leilao-imovel-rural-familiar-alienacao-fiduciaria-pequena-propriedade",
@@ -4166,7 +4242,11 @@
     "rotulo": "STJ · notícia oficial ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17092026-Airbnb-afetacao-de-repetitivo-sobre-locacao-de-curta-temporada-em-condominios-suspende-processos-em-todo-o-pais.aspx"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Airbnb e a destinação do condomínio",
+   "arquivo": "artigo-airbnb-condominio-destinacao-nao-plataforma.html"
+  }
  },
  {
   "slug": "pl-3367-2024-caucao-locaticia-direito-real-registro-imoveis",
@@ -4212,7 +4292,11 @@
     "rotulo": "ANOREG/BR (com informações do IRIB) ↗",
     "url": "https://www.anoreg.org.br/site/pl-altera-o-codigo-civil-para-incluir-a-caucao-locaticia-como-direito-real-desde-que-registrada-no-registro-de-imoveis/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "jfrs-ir-valorizacao-bens-heranca-bitributacao-itcmd-mandado-seguranca",
@@ -4351,7 +4435,11 @@
     "rotulo": "IRIB · Jurisprudência selecionada ↗",
     "url": "https://www.irib.org.br/usufruto-conjunto-clausula-de-acrescer-itcd-recolhimento-inexigibilidade-de-comprovacao/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Doação com usufruto e tributação no Pará",
+   "arquivo": "artigo-doacao-com-usufruto-paga-imposto-itcmd-para.html"
+  }
  },
  {
   "slug": "tjsp-cgj-cancelamento-hipoteca-arrematacao-exige-intimacao-credor-hipotecario",
@@ -4484,7 +4572,11 @@
     "rotulo": "STJ · Informativo de Jurisprudência n. 907 ↗",
     "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022709"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atraso na entrega de imóvel na planta",
+   "arquivo": "artigo-atraso-entrega-imovel-na-planta-180-dias.html"
+  }
  },
  {
   "slug": "stj-quarta-turma-colacao-imovel-vendido-netos-doacao-indireta",
@@ -4552,7 +4644,11 @@
     "rotulo": "STJ · Informativo de Jurisprudência n. 907 ↗",
     "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022711"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Colação e doações na partilha da herança",
+   "arquivo": "artigo-imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario.html"
+  }
  },
  {
   "slug": "tjmg-aluguel-area-comum-condominio-repartido-condominos",
@@ -4619,7 +4715,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-out-14/aluguel-recebido-por-area-comum-deve-ser-repartido-entre-condominos/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "tjmg-liminar-suspende-reintegracao-posse-cumprimento-sentenca-sem-titulo",
@@ -4687,7 +4787,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-out-12/embargada-rejeicao-de-posse-nao-gera-ordem-automatica-de-desocupacao-do-imovel/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Ações possessórias e recuperação do imóvel",
+   "arquivo": "advogado-acoes-possessorias-belem.html"
+  }
  },
  {
   "slug": "tjrs-penhora-imovel-alienacao-fiduciaria-direitos-aquisitivos-fiador",
@@ -4837,7 +4941,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/stj-fixa-que-taxa-de-individualizacao-de-matricula-e-onus-do-incorporador/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Registro e obrigações na incorporação imobiliária",
+   "arquivo": "advogado-incorporacao-imobiliaria-belem.html"
+  }
  },
  {
   "slug": "stj-primeira-secao-tema-1432-desapropriacao-momento-avaliacao-indenizacao",
@@ -4976,7 +5084,11 @@
     "rotulo": "STJ · Informativo de Jurisprudência n. 902 ↗",
     "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022635"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Doação e planejamento patrimonial",
+   "arquivo": "advogado-planejamento-patrimonial-belem.html"
+  }
  },
  {
   "slug": "tjgo-usucapiao-compromisso-compra-venda-nao-quitado-interversao-posse",
@@ -5107,7 +5219,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/467511/tj-sp-afasta-itbi-na-integralizacao-de-capital-de-imobiliaria"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "ITBI, valor de mercado e integralização de capital",
+   "arquivo": "artigo-itbi-belem-base-de-calculo-e-capital-da-empresa.html"
+  }
  },
  {
   "slug": "stj-quarta-turma-taxa-geral-lazer-possuidor-nao-proprietario-isonomia",
@@ -5319,7 +5435,11 @@
     "rotulo": "STJ · Informativo de Jurisprudência n. 908 ↗",
     "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022736"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Colação e doações na partilha da herança",
+   "arquivo": "artigo-imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario.html"
+  }
  },
  {
   "slug": "tjpr-integralizacao-capital-imoveis-casal-comunhao-universal-conjuge-nao-socio-escritura-publica",
@@ -5430,7 +5550,11 @@
     "rotulo": "Registro de Imóveis do Brasil ↗",
     "url": "https://www.registrodeimoveis.org.br/justica-limita-multa-por-rescisao-de-contrato-imobiliario"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Como analisar a retenção no distrato imobiliário",
+   "arquivo": "artigo-distrato-regime-define-retencao.html"
+  }
  },
  {
   "slug": "stj-terceira-turma-ex-conjuge-filhos-imovel-incomunicavel-sem-aluguel",
@@ -5496,7 +5620,11 @@
     "rotulo": "STJ · notícia oficial ↗",
     "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/04112026-ex-conjuge-que-mora-com-os-filhos-no-imovel-do-outro-nao-precisa-pagar-aluguel.aspx"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "stj-segunda-secao-taxa-fruicao-lote-nao-edificado-vista-gallotti",
@@ -5835,7 +5963,11 @@
     "rotulo": "STJ · notícia oficial ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06112026-Condominio-deve-indenizar-moradores-por-furto-em-apartamento-apos-falha-da-portaria-no-controle-de-acesso.aspx"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Furto no prédio e responsabilidade do condomínio",
+   "arquivo": "artigo-condominio-furto-portaria-falha-de-quem-vigia.html"
+  }
  },
  {
   "slug": "tjgo-uniao-estavel-encerrada-2019-quatro-anos-antes-da-morte-perspectiva-genero",
@@ -6322,7 +6454,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/justica-remove-inventariante-por-descumprimento-de-ordens-judiciais-e-ma-administracao-de-bens"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário e partilha da herança",
+   "arquivo": "advogado-inventario-belem.html"
+  }
  },
  {
   "slug": "stj-segunda-secao-notificacao-eletronica-mora-devedor-fiduciante-relevancia",
@@ -6535,7 +6671,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-nov-07/representacao-legal-de-menor-nao-gera-responsabilidade-por-divida-condominial/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "tjsp-mutuo-bancario-nao-altera-prazo-entrega-incorporadora-multa-danos-morais",
@@ -6603,7 +6743,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-nov-09/mutuo-bancario-nao-estende-prazo-de-entrega-de-imovel-por-incorporadora/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atraso na entrega de imóvel na planta",
+   "arquivo": "artigo-atraso-entrega-imovel-na-planta-180-dias.html"
+  }
  },
  {
   "slug": "stj-corte-especial-tema-1039-prescricao-seguro-habitacional-sfh-mediacao-adiamento",
@@ -6934,7 +7078,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/justica-decreta-divorcio-liminar-e-reafirma-que-medida-independe-de-partilha-previa-de-bens"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "stf-adpf-1185-1241-escusas-absolutorias-art-181-codigo-penal-violencia-patrimonial-familiares-modulacao",
@@ -7069,7 +7217,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/468258/tj-go-valida-instalacao-de-placas-solares-por-maioria-simples-em-condominio"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Assembleias e conflitos condominiais",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "trf2-minha-casa-minha-vida-jacarepagua-invasoes-uniao-municipio-banco-do-brasil-moradia",
@@ -7208,7 +7360,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/alienacao-fiduciaria-sfh-consolidacao-da-propriedade-purga-da-mora-apos-a-averbacao-descabimento-fe-publica-registral/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Análise de leilões e alienação fiduciária",
+   "arquivo": "advogado-imovel-na-planta-leilao-belem.html"
+  }
  },
  {
   "slug": "tjdft-doacao-imovel-curatelado-alvara-judicial-vedacao-curador-intencao-anterior-interdicao",
@@ -7344,7 +7500,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/escritura-de-compra-e-venda-imovel-rural-aquisicao-anterior-por-estrangeira-sem-autorizacao-do-incra-alienacao-subsequente-a-adquirentes-brasileiros-registro-anterior-eficaz-enquanto-nao-cancelado/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Documentação rural e INCRA no contexto do Pará",
+   "arquivo": "advogado-imovel-rural-iterpa-incra-para.html"
+  }
  },
  {
   "slug": "tjsc-porto-uniao-testamento-valido-excesso-legitima-apurado-no-inventario",
@@ -7410,7 +7570,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/justica-de-santa-catarina-mantem-validade-de-testamento-mas-determina-apuracao-de-eventual-excesso-no-inventario"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário e partilha da herança",
+   "arquivo": "advogado-inventario-belem.html"
+  }
  },
  {
   "slug": "stj-terceira-turma-reintegracao-posse-fazenda-ex-companheiro-esbulho-resp-2231245",
@@ -7476,7 +7640,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/stj-mantem-reintegracao-de-posse-de-homem-impedido-por-ex-companheira-de-voltar-a-fazenda"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Diferença entre reintegração e imissão na posse",
+   "arquivo": "artigo-reintegracao-de-posse-x-imissao-na-posse.html"
+  }
  },
  {
   "slug": "tjsp-itaquera-vicio-estrutural-infiltracoes-rescisao-locacao-culpa-locador-despejo-negado",
@@ -7544,7 +7712,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-nov-17/vicio-estrutural-em-imovel-rescinde-contrato-por-culpa-do-locador/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "stj-corte-especial-vgbl-nao-e-heranca-fora-do-inventario-colacao-resp-1676801",
@@ -7725,7 +7897,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/inventario-colacao-doacao-realizada-a-descendente-de-grau-ulterior-donatario-nao-herdeiro-necessario-imputacao-a-parte-disponivel-doacao-inoficiosa/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Colação e doações na partilha da herança",
+   "arquivo": "artigo-imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario.html"
+  }
  },
  {
   "slug": "tjrs-alienacao-fiduciaria-intimacao-edital-sem-esgotar-diligencias-suspensao-mantida-consolidacao-averbada",
@@ -7926,7 +8102,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-nov-20/condominio-indenizara-restaurante-por-fechamento-forcado-do-empreendimento/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "tjrs-torres-liminar-multipropriedade-cota-hotel-suspende-parcelas-pedido-rescisao-sumula-543",
@@ -8246,7 +8426,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/divorcio-regime-de-bens-pacto-antenupcial-solenidade-legal-certidao-de-casamento-mencao-regime-da-comunhao-universal-insuficiencia/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "tjes-alvara-menor-fracao-ideal-doacao-sem-registro-continuidade-propriedade-nao-constituida",
@@ -8384,7 +8568,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-nov-24/justica-estadual-e-competente-para-julgar-disputa-de-imovel-adjudicado/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Imóvel adjudicado e ocupado pelo Estado",
+   "arquivo": "artigo-imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor.html"
+  }
  },
  {
   "slug": "tjsc-doacao-verbal-nao-impede-usucapiao-extraordinaria-blumenau-sentenca-anulada",
@@ -8497,7 +8685,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/ibdfam-questiona-no-stf-aplicacao-retroativa-de-regras-sobre-uniao-estavel-e-separacao-de-fato"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "ADPF 1.375 e a partilha em casamentos anteriores a 1988",
+   "arquivo": "artigo-adpf-1375-casamentos-antes-de-1988-partilhas-antigas.html"
+  }
  },
  {
   "slug": "tjsc-joinville-partilha-terreno-anterior-uniao-estavel-casa-dividida-companheiro-filha",
@@ -8554,7 +8746,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/justica-de-santa-catarina-homologa-partilha-de-imovel-construido-em-terreno-particular-durante-uniao-estavel"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "stj-terceira-turma-sobrepartilha-nao-revisa-acordo-bem-conhecido-imovel-uniao-estavel",
@@ -8617,7 +8813,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/stj-decide-que-sobrepartilha-nao-pode-ser-usada-para-revisar-acordo-consensual-de-separacao"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "stj-segunda-turma-desapropriacao-indireta-ocupacao-parcial-nao-inicia-prescricao-fazenda-sarandy",
@@ -8743,7 +8943,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Base de cálculo do ITBI e valor do imóvel",
+   "arquivo": "artigo-itbi-belem-base-de-calculo-e-capital-da-empresa.html"
+  }
  },
  {
   "slug": "tjsp-camara-ambiental-app-billings-ribeirao-pires-estacionamento-demolir-recuperar-area",
@@ -8872,7 +9076,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/neto-nao-pode-ocupar-lugar-de-pai-desaparecido-em-inventario-sem-declaracao-judicial-de-ausencia-decide-tjsc"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário e partilha da herança",
+   "arquivo": "advogado-inventario-belem.html"
+  }
  },
  {
   "slug": "camara-aprova-pl-464-2026-perda-heranca-interdicao-abusiva-idosos-segue-senado",
@@ -8958,7 +9166,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/pl-que-preve-ressarcimento-de-fiador-com-imovel-de-inquilino-inadimplente-segue-para-plenario-do-senado-federal/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "cgj-sp-distrato-promessa-compra-venda-nao-exige-itbi-averbacao-cancelamento-sorocaba",
@@ -9231,7 +9443,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/469627/stj-mantem-devolucao-de-fazenda-tomada-apos-erro-em-pericia-judicial"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Diferença entre reintegração e imissão na posse",
+   "arquivo": "artigo-reintegracao-de-posse-x-imissao-na-posse.html"
+  }
  },
  {
   "slug": "tjsp-cotia-usucapiao-extraordinaria-terreno-irmao-falecido-compromisso-compra-venda-1992",
@@ -9551,7 +9767,11 @@
     "url": "https://www.irib.org.br/alienacao-fiduciaria-leilao-extrajudicial-intimacao-pessoal-infrutifera-notificacao-por-edital-fe-publica-registral/"
    }
   ],
-  "entrelinhas_titulo": "Nas entrelinhas"
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "leitura": {
+   "texto": "Análise da documentação de leilão imobiliário",
+   "arquivo": "advogado-imovel-na-planta-leilao-belem.html"
+  }
  },
  {
   "slug": "pl-2103-2026-camara-art-108-codigo-civil-escritura-publica-limite-60-salarios-minimos",
@@ -9795,7 +10015,11 @@
     "rotulo": "STJ · Informativo de Jurisprudência n. 912 ↗",
     "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=022816"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atraso na entrega de imóvel na planta",
+   "arquivo": "artigo-atraso-entrega-imovel-na-planta-180-dias.html"
+  }
  },
  {
   "slug": "stj-quarta-turma-taxa-fruicao-lote-nao-edificado-lei-13786-aresp-2653658",
@@ -9931,7 +10155,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Airbnb e a destinação do condomínio",
+   "arquivo": "artigo-airbnb-condominio-destinacao-nao-plataforma.html"
+  }
  },
  {
   "slug": "tjsc-maternidade-socioafetiva-apos-morte-filha-herdeira-retificacao-registro-segredo-de-justica",
@@ -10061,7 +10289,11 @@
     "rotulo": "IBDFAM ↗",
     "url": "https://ibdfam.org.br/noticias/justica-corrige-sobrenome-em-registros-civis-e-viabiliza-conclusao-de-inventario-em-santa-catarina"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Inventário em cartório ou na Justiça",
+   "arquivo": "artigo-inventario-cartorio-ou-justica-prazo-menor.html"
+  }
  },
  {
   "slug": "tjdft-doacao-conjunta-conjuges-direito-de-acrescer-itcmd-oficial-registro-averbacao-viuva",
@@ -10461,7 +10693,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-dez-10/arrematante-sucede-antigo-dono-na-execucao-mas-deve-ser-intimado-a-pagar/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Atuação em locações e condomínios",
+   "arquivo": "advogado-condominio-locacao-belem.html"
+  }
  },
  {
   "slug": "stj-segunda-secao-tema-1443-airbnb-condominio-julgamento-adiado-2027",
@@ -10533,7 +10769,11 @@
     "rotulo": "STJ · notícia oficial ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Airbnb e a destinação do condomínio",
+   "arquivo": "artigo-airbnb-condominio-destinacao-nao-plataforma.html"
+  }
  },
  {
   "slug": "tjsp-12-vara-fazenda-itcmd-trusts-exterior-doacao-r-43-milhoes-mandado-seguranca-denegado",
@@ -11123,7 +11363,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/partilha-uniao-estavel-dissolucao-condominio-pro-indiviso-extincao-alienacao-judicial/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Divórcio e partilha de bens",
+   "arquivo": "advogado-divorcio-partilha-belem.html"
+  }
  },
  {
   "slug": "tjmg-segunda-camara-civel-usucapiao-extraordinaria-parcelamento-irregular-nova-lima",
@@ -11307,7 +11551,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "ITBI, valor de mercado e integralização de capital",
+   "arquivo": "artigo-itbi-belem-base-de-calculo-e-capital-da-empresa.html"
+  }
  },
  {
   "slug": "stj-segunda-turma-desapropriacao-desvalorizacao-presumida-area-remanescente-resp-1856160",
@@ -11446,7 +11694,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/470614/stj-mantem-arrematacao-apesar-de-acordo-posterior-sobre-divida"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Análise de leilões e alienação fiduciária",
+   "arquivo": "advogado-imovel-na-planta-leilao-belem.html"
+  }
  },
  {
   "slug": "tjgo-setima-camara-civel-coproprietaria-execucao-divida-condominial-propter-rem-decisao-monocratica",
@@ -11577,7 +11829,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-dez-10/inviolabilidade-de-escritorio-de-advocacia-nao-obsta-ordem-de-despejo/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Despejo no Juizado ou na vara cível",
+   "arquivo": "artigo-despejo-pode-ser-no-juizado-especial.html"
+  }
  },
  {
   "slug": "tjsc-conselho-magistratura-area-institucional-loteamento-desafetacao-municipio-registro-negado-ararangua",
@@ -11713,7 +11969,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/formal-de-partilha-imovel-rural-especialidade-objetiva-descricao-precaria-area-identificacao-inscricao-cadastral-municipal-insuficiente-retificacao-previa/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Georreferenciamento e identificação do imóvel rural",
+   "arquivo": "artigo-georreferenciamento-quantos-hectares-prazo-2029.html"
+  }
  },
  {
   "slug": "pl-3024-2026-camara-texto-base-aprovado-representacao-digital-direitos-imoveis-art-221-a-lrp",
