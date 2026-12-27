@@ -23,8 +23,13 @@ def curta(iso):
     return f'{d.day} {MESES[d.month - 1]} {d.year}'
 
 
+INTERNO = r'(?:https://liandrofaro\.adv\.br)?(/[^)\s]*)'
+
+
 def inline(t):
     t = html.escape(t, quote=False)
+    # link interno (caminho a partir da raiz ou endereço do próprio site): mesma aba
+    t = re.sub(r'\[([^\]]+)\]\(' + INTERNO + r'\)', r'<a class="art-cite" href="\2">\1</a>', t)
     t = re.sub(r'\[([^\]]+)\]\((https://[^)\s]+)\)', r'<a class="art-cite" href="\2" target="_blank" rel="noopener">\1</a>', t)
     t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
     t = re.sub(r'==(.+?)==', r'<mark class="kw">\1</mark>', t)
@@ -32,7 +37,7 @@ def inline(t):
 
 
 def plain(t):
-    return re.sub(r'\*\*|\*|==', '', re.sub(r'\[([^\]]+)\]\(https://[^)\s]+\)', r'\1', t))
+    return re.sub(r'\*\*|\*|==', '', re.sub(r'\[([^\]]+)\]\((?:https://|/)[^)\s]+\)', r'\1', t))
 
 
 def tabela(p):
@@ -434,7 +439,7 @@ def pagina_main(a, noticias):
             f'<h3>{html.escape(plain(p["pergunta"]))}</h3>\n<p>{inline(p["resposta"])}</p>\n' for p in a['perguntas']) + '</section>\n'
     if a.get('pagina_area'):
         pa = a['pagina_area']
-        out += (f'<aside class="art-area">\n<span class="label">ÁREA DE ATUAÇÃO</span>\n<p><a href="{html.escape(pa["arquivo"])}">{html.escape(pa["rotulo"])}</a></p>\n'
+        out += (f'<aside class="art-area">\n<span class="label">{html.escape(pa.get("rotulo_bloco", "ÁREA DE ATUAÇÃO"))}</span>\n<p><a href="{html.escape(pa["arquivo"])}">{html.escape(pa["rotulo"])}</a></p>\n'
                 f'<p class="art-area-sub">{html.escape(pa.get("texto", "Veja como funciona o atendimento nesta área, com as dúvidas mais comuns."))}</p>\n</aside>\n')
     out += CONTATOS
     out += '<section class="source-box art-fontes" id="fontes">\n<span class="label">FONTES E LEITURA RELACIONADA</span>\n'

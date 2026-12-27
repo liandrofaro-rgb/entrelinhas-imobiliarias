@@ -71,7 +71,7 @@ def titulo_busca(x):
 
 
 def texto(t):
-    t = re.sub(r'\[([^\]]+)\]\(https://[^)\s]+\)', r'\1', t)
+    t = re.sub(r'\[([^\]]+)\]\((?:https://|/)[^)\s]+\)', r'\1', t)
     return re.sub(r'\*\*|\*|==', '', t).strip()
 
 
