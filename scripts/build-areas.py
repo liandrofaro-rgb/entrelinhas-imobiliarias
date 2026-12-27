@@ -43,16 +43,30 @@ def validar(areas):
             if not p['pergunta'].endswith('?'): erros.append(f'{s}: pergunta sem "?": {p["pergunta"]}')
         for _, url in a.get('pilares', []):
             if not (DIST / url).is_file(): erros.append(f'{s}: página pilar inexistente {url}')
+        for _, url in a.get('leia_fixos', []):
+            if not (DIST / url).is_file(): erros.append(f'{s}: leia_fixos inexistente {url}')
     return erros
 
 
-def relacionados(a, artigos, noticias):
+def leia_tambem(a, artigos, noticias):
+    """Lista do bloco "Leia também": pilares, depois os itens fixos (leia_fixos) e, nas vagas que sobrarem,
+    as recomendações automáticas por palavra-chave. leia_excluir tira um endereço só da lista automática desta área.
+    O tamanho do bloco é o da regra automática (pilares + até 4 artigos + até 4 notícias), salvo se leia_total o fixar."""
+    pilares = [(t, u) for t, u in a.get('pilares', [])]
+    fixos = [(t, u) for t, u in a.get('leia_fixos', [])]
+    excluir = set(a.get('leia_excluir', []))
     chaves = [k.lower() for k in a.get('palavras', [])]
     bate = lambda *txt: any(k in ' '.join(txt).lower() for k in chaves)
-    pil = {u for _, u in a.get('pilares', [])}
-    arts = [x for x in artigos if f'artigo-{x["slug"]}.html' not in pil and bate(x['titulo'], x['area'])][:4]
-    nots = [x for x in noticias if not x.get('externo') and bate(x['titulo'], x['area'])][:4]
-    return arts, nots
+    pil = {u for _, u in pilares}
+    cand_a = [(x['titulo'], f'artigo-{x["slug"]}.html') for x in artigos if f'artigo-{x["slug"]}.html' not in pil and bate(x['titulo'], x['area'])]
+    cand_n = [(x['titulo'], f'noticia-{x["slug"]}.html') for x in noticias if not x.get('externo') and bate(x['titulo'], x['area'])]
+    vagas = len(cand_a[:4]) + len(cand_n[:4])
+    links, vistos = list(pilares), set(pil)
+    for t, u in fixos:
+        if u not in vistos: links.append((t, u)); vistos.add(u)
+    livres = lambda c: [(t, u) for t, u in c if u not in vistos and u not in excluir][:4]
+    links += livres(cand_a) + livres(cand_n)
+    return links[:a.get('leia_total', len(pilares) + max(vagas, len(fixos)))]
 
 
 def ld(a, arq):
@@ -76,8 +90,7 @@ def main_html(a, artigos, noticias):
     pas = ''.join(f'<li><span class="sb-num">{i}</span><div><h3>{html.escape(p["t"])}</h3><p>{inline(p["p"])}</p></div></li>\n' for i, p in enumerate(a['passos'], 1))
     doc = ''.join(f'<li>{inline(x)}</li>\n' for x in a['documentos'])
     faq = ''.join(f'<details>\n<summary>{html.escape(p["pergunta"])}</summary>\n<p>{inline(p["resposta"])}</p>\n</details>\n' for p in a['perguntas'])
-    arts, nots = relacionados(a, artigos, noticias)
-    links = [(t, u) for t, u in a.get('pilares', [])] + [(x['titulo'], f'artigo-{x["slug"]}.html') for x in arts] + [(x['titulo'], f'noticia-{x["slug"]}.html') for x in nots]
+    links = leia_tambem(a, artigos, noticias)
     leia = ''
     if links:
         leia = ('<section class="sb-section" aria-labelledby="leia">\n<div class="sb-wrap sb-split">\n<h2 id="leia">Leia também</h2>\n<ul class="sb-checks">\n'

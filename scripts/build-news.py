@@ -56,6 +56,9 @@ def validar(items):
             for campo in ('subtitulo', 'descricao', 'aconteceu', 'entrelinhas'):
                 if not n.get(campo): erros.append(f'{s}: falta {campo}')
             if not (DIST / n['imagem']).exists(): erros.append(f'{s}: imagem {n["imagem"]} não existe em dist/')
+        le = n.get('leitura')
+        if le and (not le.get('texto') or not (DIST / le.get('arquivo', '')).is_file()):
+            erros.append(f'{s}: leitura relacionada sem texto ou com página inexistente: {le.get("arquivo")}')
     return erros
 
 
@@ -119,6 +122,10 @@ def pagina_main(n):
         out += f'<section class="news-facts" id="dados" aria-label="Dados da decisão">\n<span class="label">DADOS DA DECISÃO</span>\n<dl>\n{dl}</dl>\n</section>\n'
     links = ''.join(f'<a href="{html.escape(f["url"])}" target="_blank" rel="noopener">{html.escape(f["rotulo"])}</a>\n' for f in n['fontes'])
     out += f'<section class="source-box" id="fontes">\n<span class="label">{"FONTE" if len(n["fontes"]) == 1 else "FONTES"}</span>\n{links}</section>\n'
+    if n.get('leitura'):
+        le = n['leitura']
+        out += (f'<aside class="art-area">\n<span class="label">LEITURA RELACIONADA</span>\n'
+                f'<p><a href="/{html.escape(le["arquivo"])}">{html.escape(le["texto"])}</a></p>\n</aside>\n')
     out += '<a class="text-link" href="noticias.html">Veja outras notícias <span>→</span>\n</a>\n</article>\n</div>'
     return out
 

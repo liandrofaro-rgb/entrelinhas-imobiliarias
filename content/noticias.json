@@ -269,7 +269,11 @@
   ],
   "lei": [
    "A usucapião extraordinária está no **art. 1.238 do Código Civil**, que exige posse como dono pelo prazo legal. O acórdão também citou o **art. 496** (venda de ascendente a descendente) e o **art. 544** (doação de ascendente a descendente como adiantamento da herança)."
-  ]
+  ],
+  "leitura": {
+   "texto": "Posse exclusiva de imóvel herdado e usucapião",
+   "arquivo": "artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html"
+  }
  },
  {
   "slug": "usucapiao-familiar-limite-250-m2",
@@ -329,7 +333,11 @@
     "rotulo": "STJ · notícia oficial ↗",
     "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/30062026-quarta-turma-afasta-usucapiao-familiar-sobre-parte-de-imovel-com-area-total-superior-a-250-m%C2%B2.aspx"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Prazos das modalidades de usucapião",
+   "arquivo": "artigo-usucapiao-quanto-tempo-prazos.html"
+  }
  },
  {
   "slug": "recibo-compra-venda-justo-titulo",
@@ -395,7 +403,11 @@
   ],
   "lei": [
    "A usucapião ordinária está no **art. 1.242 do Código Civil**, que exige posse com justo título e boa-fé, além do prazo legal."
-  ]
+  ],
+  "leitura": {
+   "texto": "Posse, justo título e requisitos da usucapião",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "fiador-chaves-locacao",
@@ -1029,7 +1041,11 @@
     "Divulgação pelo tribunal",
     "6 de fevereiro de 2026"
    ]
-  ]
+  ],
+  "leitura": {
+   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "stf-reintegracao-posse-campinas-adpf-828",
@@ -2196,7 +2212,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-set-26/municipio-deve-concluir-projeto-de-regularizacao-fundiaria-no-maranhao/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "O que a REURB entrega ao morador",
+   "arquivo": "artigo-regularizacao-fundiaria-reurb-escritura.html"
+  }
  },
  {
   "slug": "tjmg-procuracao-morte-outorgante-escritura-compra-venda-registro-recusado",
@@ -2326,7 +2346,11 @@
     "rotulo": "IRIB · Jurisprudência selecionada ↗",
     "url": "https://www.irib.org.br/penhora-direitos-aquisitivos-escritura-publica-nao-registrada-averbacao-impossibilidade-principio-da-continuidade-registral/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "O papel da matrícula e da escritura",
+   "arquivo": "artigo-matricula-do-imovel-e-escritura-diferenca.html"
+  }
  },
  {
   "slug": "stj-alimentos-ex-conjuge-prazo-certo-regra",
@@ -2527,7 +2551,11 @@
     "rotulo": "IRIB · jurisprudência selecionada ↗",
     "url": "https://www.irib.org.br/usucapiao-extrajudicial-uniao-federal-impugnacao-terreno-de-marinha/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Como se identifica um terreno de marinha",
+   "arquivo": "artigo-terreno-de-marinha-belem-regua-1831.html"
+  }
  },
  {
   "slug": "tjms-carta-adjudicacao-nao-registra-com-indisponibilidade-outros-juizos",
@@ -2723,7 +2751,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/466415/stj-julga-usucapiao-em-imovel-de-sociedade-de-economia-mista"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Como avaliar a origem do imóvel antes da usucapião",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "tjgo-impenhorabilidade-parcial-fazenda-120-hectares",
@@ -3056,7 +3088,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/466890/stj-mantem-registro-de-imovel-em-disputa-ligada-a-criacao-do-tocantins"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "O papel da matrícula e da escritura",
+   "arquivo": "artigo-matricula-do-imovel-e-escritura-diferenca.html"
+  }
  },
  {
   "slug": "stj-doacao-simulada-compra-venda-terceiro-boa-fe",
@@ -3712,7 +3748,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/usucapiao-imovel-situado-em-unidade-de-conservacao-federal-natureza-de-bem-publico-imprescritibilidade/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "tjms-escritura-procuracao-falsa-venda-a-non-domino-nulidade-registro",
@@ -3778,7 +3818,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/compra-e-venda-escritura-publica-procuracao-falsa-venda-a-non-domino-nulidade-absoluta/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "O papel da matrícula e da escritura",
+   "arquivo": "artigo-matricula-do-imovel-e-escritura-diferenca.html"
+  }
  },
  {
   "slug": "goiania-liminar-itbi-holding-familiar-integralizacao-antecipa-tema-1348",
@@ -4048,7 +4092,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/465685/stj-morar-por-29-anos-em-imovel-da-familia-nao-garante-usucapiao"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Posse exclusiva ou permissão familiar no imóvel herdado",
+   "arquivo": "artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html"
+  }
  },
  {
   "slug": "stj-airbnb-condominio-tema-1443-repetitivo-suspensao-processos",
@@ -4992,7 +5040,11 @@
     "rotulo": "Registro de Imóveis do Brasil ↗",
     "url": "https://www.registrodeimoveis.org.br/familia-conquista-usucapiao-apos-ter-se-tornado-inadimplente"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Por que o tempo de posse, sozinho, não basta",
+   "arquivo": "artigo-usucapiao-tempo-nao-faz-dono.html"
+  }
  },
  {
   "slug": "tjsp-itbi-integralizacao-capital-imobiliaria-imunidade-15-camara-direito-publico",
@@ -5194,7 +5246,11 @@
     "rotulo": "STJ · Informativo de Jurisprudência n. 908 ↗",
     "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022708"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Compra por instrumento particular e registro do imóvel",
+   "arquivo": "artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html"
+  }
  },
  {
   "slug": "stj-terceira-turma-acao-sonegados-antes-encerramento-inventario-resistencia-colacao",
@@ -6137,7 +6193,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/usucapiao-extraordinaria-bem-publico-autarquia-municipal-imprescritibilidade-impossibilidade/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "tjsp-csm-carta-adjudicacao-compulsoria-titulos-sucessorios-estado-civil-continuidade-araras",
@@ -6202,7 +6262,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/carta-de-adjudicacao-compulsoria-modo-derivado-de-aquisicao-titulo-anterior-estado-civil-continuidade-especialidade/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Documentos para a adjudicação compulsória",
+   "arquivo": "artigo-imovel-quitado-sem-escritura-adjudicacao-compulsoria.html"
+  }
  },
  {
   "slug": "tjsc-penha-inventariante-removida-descumprimento-ordens-judiciais-imovel-abandonado",
@@ -6402,7 +6466,11 @@
     "rotulo": "Migalhas · julgamento ↗",
     "url": "https://www.migalhas.com.br/quentes/468288/querer-construir-mansao-no-stj-nancy-ironiza-usucapiao-de-area-submersa"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "tjdft-poder-familiar-nao-gera-responsabilidade-divida-condominial-imovel-menor-usufruto",
@@ -8381,7 +8449,11 @@
     "rotulo": "Conjur ↗",
     "url": "https://conjur.com.br/2026-nov-19/mera-doacao-verbal-sem-escritura-publica-nao-impede-acao-de-usucapiao/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Tempo e prova da posse de dono",
+   "arquivo": "artigo-usucapiao-tempo-nao-faz-dono.html"
+  }
  },
  {
   "slug": "ibdfam-adpf-1375-stf-retroatividade-uniao-estavel-separacao-de-fato-casamentos-anteriores-1988",
@@ -9018,7 +9090,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/usucapiao-individual-area-inserida-em-reurb-bem-publico-impossibilidade-vedacao-constitucional-e-legal/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Como distinguir legitimação fundiária e usucapião",
+   "arquivo": "artigo-legitimacao-fundiaria-x-usucapiao.html"
+  }
  },
  {
   "slug": "stj-terceira-turma-usucapiao-afastada-setor-inflamaveis-sul-df-area-risco-resp-2102586",
@@ -9083,7 +9159,11 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/469634/stj-autoriza-retomada-de-area-de-risco-ocupada-por-familias-ha-20-anos-no-df"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "stj-terceira-turma-acao-rescisoria-decisao-interlocutoria-imissao-posse-fazenda-errada-resp-2270619",
@@ -9212,7 +9292,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-dez-02/juiza-concede-usucapiao-extraordinaria-sobre-imovel-de-irmao-falecido/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Posse exclusiva de imóvel herdado e usucapião",
+   "arquivo": "artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html"
+  }
  },
  {
   "slug": "tjsp-praia-grande-condominio-fidc-promessa-cessao-taxas-resilicao-sem-multa-gratuidade-revogada",
@@ -9509,7 +9593,11 @@
     "url": "https://www.irib.org.br/pl-altera-codigo-civil-para-permitir-instrumento-particular-na-transmissao-de-imoveis-com-valor-igual-ou-inferior-a-60-salarios-minimos/"
    }
   ],
-  "entrelinhas_titulo": "Nas entrelinhas"
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "leitura": {
+   "texto": "O papel da matrícula e da escritura",
+   "arquivo": "artigo-matricula-do-imovel-e-escritura-diferenca.html"
+  }
  },
  {
   "slug": "stj-corte-especial-tema-1254-prescricao-habilitacao-herdeiros-vista-herman-benjamin",
@@ -10236,7 +10324,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/compra-e-venda-escritura-publica-cnd-tributaria-exigencia-sancao-politica-inconstitucionalidade/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "O papel da matrícula e da escritura",
+   "arquivo": "artigo-matricula-do-imovel-e-escritura-diferenca.html"
+  }
  },
  {
   "slug": "tjms-primeira-camara-alienacao-fiduciaria-purgacao-mora-saldo-devedor-vencimento-antecipado-liminar-negada",
@@ -10577,7 +10669,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/usucapiao-extrajudicial-pessoa-interditada-ministerio-publico-intervencao-via-judicial/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Usucapião no cartório ou na Justiça",
+   "arquivo": "artigo-usucapiao-cartorio-ou-justica-quem-pode-discordar.html"
+  }
  },
  {
   "slug": "trf2-1-vara-federal-sao-pedro-da-aldeia-liminar-ilha-rasa-buzios-nas-rocas-club-imovel-da-uniao",
@@ -10759,7 +10855,11 @@
     "rotulo": "STJ · acórdão (via IRIB) ↗",
     "url": "https://www.irib.org.br/wp-content/uploads/2026/12/STJ.-AREsp-n.-3026652-%E2%80%93-DF.pdf"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Requisitos e provas da usucapião",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "tjgo-desembargador-loteamento-atraso-obras-suspensao-parcelas-lei-9514-tema-1095-liminar",
@@ -11094,7 +11194,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/usucapiao-extraordinaria-parcelamento-irregular-do-solo-aquisicao-originaria-da-propriedade-previa-regularizacao-urbanistica-desnecessidade/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
+   "arquivo": "artigo-usucapiao-quando-cabe.html"
+  }
  },
  {
   "slug": "tjal-moradia-legal-batalha-200-titulos-regularizacao-fundiaria",
@@ -11832,7 +11936,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/adjudicacao-compulsoria-imovel-sem-matricula-individualizada-desmembramento-ausencia-inviabilidade-registral/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Adjudicação compulsória de imóvel quitado",
+   "arquivo": "artigo-imovel-quitado-sem-escritura-adjudicacao-compulsoria.html"
+  }
  },
  {
   "slug": "tjdft-quarta-turma-civel-retificacao-registro-exclusao-coproprietario-matricula-impossibilidade",
@@ -11900,7 +12008,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/retificacao-de-registro-matricula-coproprietario-exclusao-erro-registral-inexistencia-titularidade-dominial-alteracao-impossibilidade/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "O papel da matrícula e da escritura",
+   "arquivo": "artigo-matricula-do-imovel-e-escritura-diferenca.html"
+  }
  },
  {
   "slug": "pl-2586-2021-ccjc-camara-aprova-substitutivo-amplia-prazo-reurb-nucleos-urbanos-informais",
@@ -11947,7 +12059,11 @@
     "rotulo": "IRIB ↗",
     "url": "https://www.irib.org.br/pl-que-amplia-prazo-para-regularizacao-de-nucleos-urbanos-informais-e-aprovado-na-ccjc/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "O que a REURB entrega ao morador",
+   "arquivo": "artigo-regularizacao-fundiaria-reurb-escritura.html"
+  }
  },
  {
   "slug": "pl-4-2025-senado-relatorio-soraya-thronicke-codigo-civil-familias-sucessoes-heranca-digital-regime-bens",
