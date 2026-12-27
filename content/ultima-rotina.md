@@ -1,24 +1,18 @@
-# Última rotina — 2026-12-25 10:09 UTC
+# Última rotina — 2026-12-27 10:07 UTC
 
-## Publicado (3)
-- TJGO (8ª Câm. Cível): falta de registro do contrato de alienação fiduciária não elimina obrigações entre as partes — `tjgo-oitava-camara-civel-alienacao-fiduciaria-contrato-lote-sem-registro-eficaz-entre-partes-rescisao-90-por-cento` — ConJur https://conjur.com.br/2026-dez-13/falta-de-registro-em-cartorio-nao-suspende-obrigacoes-de-contrato-de-alienacao-fiduciaria/
-- TJPR (17ª Câm. Cível): Eireli → sociedade limitada unipessoal exige averbação prévia nas matrículas — `tjpr-decimo-setima-camara-civel-eireli-sociedade-limitada-unipessoal-averbacao-matriculas-continuidade-registral` — IRIB https://www.irib.org.br/compra-e-venda-alienacao-fiduciaria-empresa-titular-natureza-juridica-alteracao-averbacao-continuidade-registral/
-- PL 3.437/2026 (CCJC): correção de redação do art. 496 do Código Civil — `pl-3437-2026-ccjc-camara-aprova-correcao-redacao-art-496-codigo-civil-venda-ascendente-descendente` — IRIB https://www.irib.org.br/projeto-de-lei-n-3-437-2026-e-aprovado-pela-ccjc-da-camara-dos-deputados/
+## Publicado (1)
+- Ressarcimento de taxas condominiais antecipadas por garantidora prescreve em dez anos (12ª Vara Cível de Curitiba, decisão interlocutória) — `tj-pr-12-vara-civel-curitiba-cobranca-garantida-condominio-ressarcimento-prazo-dez-anos-acordo-prescricao` — ConJur https://conjur.com.br/2026-dez-09/ressarcimento-de-taxa-condominial-antecipada-submete-se-a-prazo-de-10-anos/
 
 ## Descartados
-- Já publicados antes: STJ usucapião de área submersa (REsp 2.230.789), STJ união estável de idoso/Tema 1.236 (REsp 2.217.405), TJGO impenhorabilidade parcial (4 módulos), TJSC Joinville partilha, TJSP Cotia usucapião, STJ ex-cônjuge/aluguel, PL 2.586, TJDFT/TJES (IRIB).
-- IRIB "Atualização do Código Civil / regime de bens sob medida": mesmo tema do PL 4/2025 já publicado.
-- ANOREG: guarda de pets (abril/2026), herança digital (sem data, antigo), CNJ Oriximiná (setembro): fora da janela.
-- IRIB Responde (condomínio de casas geminadas, imóvel rural encravado, cédula de crédito): íntegra restrita a associados.
-- Informativos STJ 913/914: o texto das notas não carregou na consulta; não publicado.
-- ConJur/Migalhas de 24-25/12: sem tema imobiliário/família novo.
+- Já publicados: ConJur ITBI/imunidade (16/12), Airbnb Tema 1.443 adiado, STJ área de risco DF, bem de família sem residência, FIDC/condomínio, TJ-RJ temporada, despejo escritório, desapropriação, doação/fraude (vários).
+- Migalhas 2/12 (Tema 1.254, habilitação de herdeiros): execuções contra a Fazenda Pública, pouca ligação com imóveis/família.
+- Informativo STJ 914 (nua-propriedade/bem de família, fraude à execução fiscal por doação de sócia, juros compensatórios): texto bruto do Informativo não carregou (consulta devolve "nenhum item"); sem leitura da fonte, não publicado.
+- IBDFAM (TJSC pensão a ex-marido, 18/12; TJGO união estável): não lidos por completo/ já tratados; IRIB/ANOREG/TJPA: nada novo no período.
 
 ## Fontes consultadas
-IRIB, IBDFAM, ANOREG, ConJur, Migalhas, STJ (notícias e Informativos), STF/CNJ/TJPA (buscas sem item novo).
+ConJur, Migalhas, STJ (notícias e Informativos), IBDFAM, IRIB, ANOREG, TJPA, STF (buscas).
 
 ## Atenção do dono
-- Meta de 5 não atingida (3): recesso forense de 20/12 a 6/01 reduziu o volume de decisões novas.
-- TJPR: baseada só na ementa divulgada pelo IRIB (com trechos suprimidos); inteiro teor não lido. Data de publicação do site = 22/12 (IRIB); julgamento 16/12.
-- TJGO: ConJur não informa data do julgamento nem unanimidade; processo sem nome das partes.
-- PL 3.437: texto do projeto e parecer não lidos; fonte não informa a data da votação na CCJC.
-- "Nas entrelinhas" de todas é interpretação editorial.
+- Meta de 5 não atingida (1): recesso forense (20/12 a 6/01) e muitas pautas já cobertas.
+- Notícia publicada é decisão de primeira instância e interlocutória; baseada só na matéria da ConJur (sentença não lida). Fonte não informa recurso.
+- "Nas entrelinhas" é interpretação editorial.

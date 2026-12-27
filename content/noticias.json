@@ -12555,5 +12555,75 @@
     "url": "https://www.irib.org.br/projeto-de-lei-n-3-437-2026-e-aprovado-pela-ccjc-da-camara-dos-deputados/"
    }
   ]
+ },
+ {
+  "slug": "tj-pr-12-vara-civel-curitiba-cobranca-garantida-condominio-ressarcimento-prazo-dez-anos-acordo-prescricao",
+  "titulo": "Ressarcimento de taxas condominiais antecipadas por garantidora prescreve em dez anos, decide juiz em Curitiba.",
+  "titulo_seo": "Cobrança garantida: ressarcimento prescreve em 10 anos",
+  "subtitulo": "Em decisão interlocutória, a 12ª Vara Cível de Curitiba afastou a prescrição de cinco anos e manteve a ação no foro eleito no contrato.",
+  "descricao": "Juiz de Curitiba entendeu que a pretensão da empresa garantidora contra o condomínio é contratual e segue o prazo geral de dez anos.",
+  "orgao": "TJPR",
+  "area": "Condomínio",
+  "data_publicacao": "2026-12-09",
+  "imagem": "ilustracao-predio.svg",
+  "imagem_alt": "Ilustração de um prédio residencial em traço simples",
+  "resumo": [
+   "Um juiz de Curitiba rejeitou a **prescrição de cinco anos** em ação de empresa garantidora contra um condomínio.",
+   "Para ele, ==o ressarcimento de valores antecipados é inadimplemento contratual==, sujeito ao prazo geral de dez anos.",
+   "A ação trata do contrato de cobrança garantida, não da cobrança das cotas condominiais em si.",
+   "O juiz também manteve o foro de Curitiba e afastou o Código de Defesa do Consumidor.",
+   "É uma **decisão interlocutória de primeira instância**: o mérito ainda não foi julgado."
+  ],
+  "aconteceu": [
+   "Os proprietários de uma unidade ajuizaram ação para que fosse declarada a prescrição de taxas condominiais vencidas entre 2016 e 2019. Essas taxas já haviam sido **integralmente antecipadas por uma empresa garantidora**, contratada para a cobrança garantida. O condomínio firmou então um termo de acordo reconhecendo a prescrição, homologado por sentença com trânsito em julgado em 2025.",
+   "A garantidora afirma que o acordo foi feito **sem o seu aval e sem comunicação prévia**. Em nova ação, pediu que o condomínio a ressarcisse dos valores que antecipou, por ter descumprido o contrato ao reconhecer a prescrição.",
+   "O condomínio, que fica em Goiânia, defendeu que a pretensão também prescreveria em cinco anos, por envolver taxas condominiais, e sustentou que o foro de Curitiba, previsto no contrato, seria abusivo e que o Código de Defesa do Consumidor deveria valer."
+  ],
+  "decisao_titulo": "O que decidiu o juiz (decisão interlocutória)",
+  "decisao": [
+   "O juiz Lucas Cavalcanti da Silva, da 12ª Vara Cível de Curitiba, **rejeitou a preliminar de prescrição**. Segundo ele, a ação não discute a cobrança das cotas condominiais, mas a responsabilidade do condomínio perante a garantidora por descumprir o contrato. Por isso, aplicou o prazo geral de **dez anos** do art. 205 do Código Civil, que, segundo a decisão, o STJ tem aplicado às pretensões do credor em caso de inadimplemento contratual.",
+   "Pelas datas dos fatos, o magistrado concluiu que a garantidora poderia ajuizar a ação até **fevereiro de 2035**. Ele considerou que a pretensão nasceu quando o condomínio celebrou o acordo judicial, a princípio sem anuência da empresa (art. 189 do Código Civil).",
+   "Também foi afastada a **incompetência territorial**. O juiz afirmou que as partes podem eleger o foro, que não houve abuso porque ele está ligado ao endereço da autora e que o processo é eletrônico, sem dificuldade de defesa demonstrada. Entendeu ainda que a relação **não é de consumo**, pois o condomínio atuou em pé de igualdade, e que o caso se examina pelo Código Civil."
+  ],
+  "lei": [
+   "Código Civil, art. 205 (prazo geral de prescrição de dez anos).",
+   "Código Civil, art. 189 (a pretensão nasce com a violação do direito)."
+  ],
+  "entrelinhas_titulo": "Taxa condominial prescreve em cinco anos, mas o contrato com a garantidora é outro assunto",
+  "entrelinhas": [
+   "**O ponto central é a natureza da dívida.** A decisão separa duas relações: a dos condôminos com o condomínio, em que a taxa tem prazo curto, e a do condomínio com a empresa garantidora, que nasce de um contrato e segue o prazo geral.",
+   "**Quem antecipa o dinheiro assume o risco, mas também cobra.** No modelo de cobrança garantida, a empresa paga ao condomínio as taxas em atraso e passa a ter o crédito. Se o condomínio negocia esse mesmo crédito sem avisá-la, surge uma disputa própria, que não se confunde com a cobrança do morador.",
+   "**É uma decisão provisória e de primeira instância.** Ela apenas afasta a prescrição e a discussão sobre o foro; se o condomínio de fato descumpriu o contrato ainda será analisado, e a decisão pode ser contestada em recurso.",
+   "**O alcance é limitado.** O resultado depende das cláusulas do contrato e dos fatos do processo; a fonte não informa se houve recurso. Para quem administra ou mora em condomínio, o ponto é saber que contratos desse tipo têm regras próprias."
+  ],
+  "sintese": "Em uma frase: **o ressarcimento devido pelo condomínio à empresa garantidora, por quebra de contrato, seguiu o prazo de dez anos, e não o de cinco das taxas condominiais.**",
+  "dados": [
+   [
+    "Órgão",
+    "12ª Vara Cível de Curitiba (primeira instância)"
+   ],
+   [
+    "Natureza",
+    "Decisão interlocutória (preliminares de prescrição e de competência)"
+   ],
+   [
+    "Juiz",
+    "Lucas Cavalcanti da Silva"
+   ],
+   [
+    "Processo",
+    "0017149-17.2025.8.16.0194"
+   ],
+   [
+    "Divulgação pela fonte",
+    "9 de dezembro de 2026 (ConJur)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "ConJur ↗",
+    "url": "https://conjur.com.br/2026-dez-09/ressarcimento-de-taxa-condominial-antecipada-submete-se-a-prazo-de-10-anos/"
+   }
+  ]
  }
 ]
