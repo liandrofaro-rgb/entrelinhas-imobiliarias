@@ -1315,8 +1315,6 @@ html.reduce-motion [data-parallax] img { transform: none !important; }
   .areas-heading { margin-bottom: 50px; gap: 22px; }
   .areas-heading h2, .approach h2, .lawyer-profile h2, .legal-content h2, .instagram-section h2, .contact-closing h2 { font-size: 42px; }
   .areas-grid { grid-template-columns: 1fr; }
-  .area-card { min-height: 330px; padding: 27px; }
-  .area-card h3 { margin-top: 44px; font-size: 40px; }
   .practice-block { padding: 60px 0; grid-template-columns: 48px 1fr; gap: 25px; }
   .practice-block-copy, .practice-topics { grid-column: 2; }
   .practice-note { margin: -35px 0 80px 73px; }
