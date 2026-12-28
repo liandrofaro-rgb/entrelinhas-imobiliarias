@@ -1,17 +1,17 @@
 {
- "atualizado_em": "2026-12-26 02:32 UTC",
+ "atualizado_em": "2026-12-28 13:01 UTC",
  "google": {
   "status": "ok",
   "site": "sc-domain:liandrofaro.adv.br",
   "periodo": {
-   "inicio": "2026-11-26",
-   "fim": "2026-12-23"
+   "inicio": "2026-11-28",
+   "fim": "2026-12-25"
   },
   "totais": {
    "cliques": 2,
-   "impressoes": 39,
-   "ctr": 0.0513,
-   "posicao": 40.8
+   "impressoes": 40,
+   "ctr": 0.05,
+   "posicao": 39.8
   },
   "consultas": [
    {
@@ -57,18 +57,18 @@
     "posicao": 63
    },
    {
+    "query": "nova lei usucapião 2026",
+    "cliques": 0,
+    "impressoes": 1,
+    "ctr": 0,
+    "posicao": 61
+   },
+   {
     "query": "provimento 222 cnj",
     "cliques": 0,
     "impressoes": 1,
     "ctr": 0,
     "posicao": 67
-   },
-   {
-    "query": "tema 1236 stf",
-    "cliques": 0,
-    "impressoes": 1,
-    "ctr": 0,
-    "posicao": 73
    },
    {
     "query": "uso proprio",
@@ -143,6 +143,13 @@
     "posicao": 9
    },
    {
+    "page": "https://liandrofaro.adv.br/artigo-codem-primeira-legua-patrimonial-belem.html",
+    "cliques": 0,
+    "impressoes": 1,
+    "ctr": 0,
+    "posicao": 11
+   },
+   {
     "page": "https://liandrofaro.adv.br/artigo-cohab-belem-ananindeua-regularizacao.html",
     "cliques": 0,
     "impressoes": 1,
@@ -194,9 +201,9 @@
    {
     "page": "https://liandrofaro.adv.br/artigo-usucapiao-tempo-nao-faz-dono.html",
     "cliques": 0,
-    "impressoes": 3,
+    "impressoes": 4,
     "ctr": 0,
-    "posicao": 62.7
+    "posicao": 62.2
    },
    {
     "page": "https://liandrofaro.adv.br/noticia-jfrs-ir-valorizacao-bens-heranca-bitributacao-itcmd-mandado-seguranca.html",
@@ -222,9 +229,9 @@
    {
     "page": "https://liandrofaro.adv.br/noticia-stj-uniao-estavel-idoso-regime-bens-tema-1236-nao-retroage.html",
     "cliques": 0,
-    "impressoes": 2,
+    "impressoes": 1,
     "ctr": 0,
-    "posicao": 41.5
+    "posicao": 10
    },
    {
     "page": "https://liandrofaro.adv.br/noticia-tjdft-usufruto-conjunto-clausula-acrescer-itcd-averbacao-duvida-registral.html",
@@ -249,20 +256,6 @@
    }
   ],
   "por_dia": [
-   {
-    "date": "2026-11-26",
-    "cliques": 0,
-    "impressoes": 1,
-    "ctr": 0,
-    "posicao": 73
-   },
-   {
-    "date": "2026-11-27",
-    "cliques": 0,
-    "impressoes": 0,
-    "ctr": 0,
-    "posicao": 0
-   },
    {
     "date": "2026-11-28",
     "cliques": 0,
@@ -444,145 +437,89 @@
     "impressoes": 3,
     "ctr": 0,
     "posicao": 87.3
+   },
+   {
+    "date": "2026-12-24",
+    "cliques": 0,
+    "impressoes": 1,
+    "ctr": 0,
+    "posicao": 61
+   },
+   {
+    "date": "2026-12-25",
+    "cliques": 0,
+    "impressoes": 1,
+    "ctr": 0,
+    "posicao": 11
    }
   ],
   "sitemaps": [
    {
     "endereco": "https://liandrofaro.adv.br/sitemap.xml",
     "ultimo_envio": "2026-12-12T02:41:55.454Z",
-    "ultima_leitura": "2026-12-25T02:57:14.957Z",
+    "ultima_leitura": "2026-12-28T06:46:56.089Z",
     "erros": "0",
     "avisos": "0",
-    "enviados": 256
+    "enviados": 267
    }
   ],
   "inspecao": {
-   "verificadas": 90,
-   "indexadas": 47,
+   "verificadas": 97,
+   "indexadas": 68,
    "nao_indexadas": [
     {
-     "url": "https://liandrofaro.adv.br/artigos.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
      "url": "https://liandrofaro.adv.br/privacidade.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/referencias.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/video-auxilio-acidente.html",
      "situacao": "O Google não reconhece o URL",
      "ultima_visita": null
     },
     {
-     "url": "https://liandrofaro.adv.br/advogado-codem-aforamento-belem.html",
+     "url": "https://liandrofaro.adv.br/referencias.html",
+     "situacao": "O Google não reconhece o URL",
+     "ultima_visita": null
+    },
+    {
+     "url": "https://liandrofaro.adv.br/artigo-comprar-imovel-divida-do-antigo-dono-risco-certidoes.html",
      "situacao": "Detectada, mas não indexada no momento",
      "ultima_visita": null
     },
     {
-     "url": "https://liandrofaro.adv.br/advogado-condominio-locacao-belem.html",
+     "url": "https://liandrofaro.adv.br/artigo-filho-pode-usucapir-imovel-do-pai-vivo.html",
      "situacao": "Detectada, mas não indexada no momento",
      "ultima_visita": null
     },
     {
-     "url": "https://liandrofaro.adv.br/advogado-contratos-imobiliarios-belem.html",
+     "url": "https://liandrofaro.adv.br/artigo-iptu-belem-2027-o-que-muda-valor-venal-como-contestar.html",
      "situacao": "Detectada, mas não indexada no momento",
      "ultima_visita": null
     },
     {
-     "url": "https://liandrofaro.adv.br/advogado-imovel-na-planta-leilao-belem.html",
+     "url": "https://liandrofaro.adv.br/artigo-leilao-judicial-acordo-depois-da-arrematacao.html",
      "situacao": "Detectada, mas não indexada no momento",
      "ultima_visita": null
     },
     {
-     "url": "https://liandrofaro.adv.br/advogado-imovel-rural-iterpa-incra-para.html",
+     "url": "https://liandrofaro.adv.br/artigo-minha-casa-minha-vida-2027-belem-teto-juros.html",
+     "situacao": "O Google não reconhece o URL",
+     "ultima_visita": null
+    },
+    {
+     "url": "https://liandrofaro.adv.br/artigo-moro-ha-40-anos-no-imovel-tenho-algum-direito.html",
      "situacao": "Detectada, mas não indexada no momento",
      "ultima_visita": null
     },
     {
-     "url": "https://liandrofaro.adv.br/advogado-incorporacao-imobiliaria-belem.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/advogado-planejamento-patrimonial-belem.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-averbacao-construcao-sem-habite-se.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-casa-cohab-tem-escritura-termo-de-quitacao.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-contrato-de-gaveta-imovel-financiado-caixa.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-despejo-pode-ser-no-juizado-especial.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-doacao-com-usufruto-paga-imposto-itcmd-para.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-isencao-taxa-de-ocupacao-spu.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-laudemio-municipal-codem-belem.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-legitimacao-fundiaria-x-usucapiao.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-matricula-do-imovel-e-escritura-diferenca.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-reintegracao-de-posse-x-imissao-na-posse.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-rip-spu-consulta.html",
-     "situacao": "Detectada, mas não indexada no momento",
-     "ultima_visita": null
-    },
-    {
-     "url": "https://liandrofaro.adv.br/artigo-usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa.html",
+     "url": "https://liandrofaro.adv.br/artigo-vender-imovel-2027-pessoa-fisica-paga-ibs-cbs.html",
      "situacao": "Detectada, mas não indexada no momento",
      "ultima_visita": null
     },
     {
      "url": "https://liandrofaro.adv.br/noticia-pl-2586-2021-ccjc-camara-aprova-substitutivo-amplia-prazo-reurb-nucleos-urbanos-informais.html",
-     "situacao": "Detectada, mas não indexada no momento",
+     "situacao": "O Google não reconhece o URL",
      "ultima_visita": null
     },
     {
      "url": "https://liandrofaro.adv.br/noticia-tjes-primeira-camara-civel-adjudicacao-compulsoria-imovel-sem-matricula-individualizada-nova-venecia.html",
-     "situacao": "Detectada, mas não indexada no momento",
+     "situacao": "O Google não reconhece o URL",
      "ultima_visita": null
     },
     {
@@ -597,7 +534,7 @@
     },
     {
      "url": "https://liandrofaro.adv.br/noticia-trt10-terceira-turma-fraude-execucao-nua-propriedade-filhos-usufruto-pais-devedores.html",
-     "situacao": "Detectada, mas não indexada no momento",
+     "situacao": "O Google não reconhece o URL",
      "ultima_visita": null
     },
     {
@@ -607,7 +544,7 @@
     },
     {
      "url": "https://liandrofaro.adv.br/noticia-tjdft-quarta-turma-civel-retificacao-registro-exclusao-coproprietario-matricula-impossibilidade.html",
-     "situacao": "O Google não reconhece o URL",
+     "situacao": "Detectada, mas não indexada no momento",
      "ultima_visita": null
     },
     {
@@ -632,7 +569,7 @@
     },
     {
      "url": "https://liandrofaro.adv.br/noticia-stj-terceira-turma-doacao-imovel-filha-fraude-execucao-alimentos-vista-resp-2305450.html",
-     "situacao": "Detectada, mas não indexada no momento",
+     "situacao": "O Google não reconhece o URL",
      "ultima_visita": null
     },
     {
@@ -652,7 +589,7 @@
     },
     {
      "url": "https://liandrofaro.adv.br/noticia-tjal-moradia-legal-batalha-200-titulos-regularizacao-fundiaria.html",
-     "situacao": "Detectada, mas não indexada no momento",
+     "situacao": "O Google não reconhece o URL",
      "ultima_visita": null
     },
     {
@@ -672,7 +609,7 @@
     },
     {
      "url": "https://liandrofaro.adv.br/noticia-trf2-1-vara-federal-sao-pedro-da-aldeia-liminar-ilha-rasa-buzios-nas-rocas-club-imovel-da-uniao.html",
-     "situacao": "Detectada, mas não indexada no momento",
+     "situacao": "O Google não reconhece o URL",
      "ultima_visita": null
     }
    ]
@@ -741,11 +678,21 @@
     "data": "2026-12-24",
     "cliques": 0,
     "impressoes": 0
+   },
+   {
+    "data": "2026-12-25",
+    "cliques": 0,
+    "impressoes": 3
+   },
+   {
+    "data": "2026-12-26",
+    "cliques": 0,
+    "impressoes": 1
    }
   ],
   "totais": {
    "cliques": 0,
-   "impressoes": 4,
+   "impressoes": 8,
    "periodo_dias": 28
   },
   "consultas": [
@@ -763,9 +710,9 @@
    }
   ],
   "rastreamento": {
-   "data": "2026-12-25",
-   "no_indice": 42,
-   "paginas_rastreadas": 14,
+   "data": "2026-12-27",
+   "no_indice": 50,
+   "paginas_rastreadas": 27,
    "erros_rastreamento": 0,
    "bloqueadas_robots": 0
   }
