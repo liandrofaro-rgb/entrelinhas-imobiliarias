@@ -309,7 +309,75 @@ def cena_cohab():
             + '<path d="M1012 196 l20 22 l46 -56" fill="none" stroke="#07172f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>')
 
 
-CENAS = {'cohab-belem-ananindeua-regularizacao': cena_cohab, 'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
+def cena_iptu_belem():
+    # casa (azul) e carnê dourado com a etiqueta IPTU: a conta que se confere
+    return ('<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(820, 420, 100, 130, *BLUE) + janelas('e', 820, 420, 100, 130, 3, 3, '#bcd3e6') + janelas('d', 820, 420, 100, 130, 3, 3, '#5f8fb8')
+            + '<rect x="960" y="170" width="150" height="200" rx="8" fill="#c8a154" stroke="#07172f" stroke-width="3"/>'
+            + '<text x="1035" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="40" fill="#07172f" stroke="none">IPTU</text>'
+            + '<path d="M982 250 h106 M982 280 h106 M982 310 h64" stroke="#07172f" stroke-width="6" stroke-linecap="round"/>')
+
+
+def cena_vender_2027():
+    # casa (azul) e placa dourada de 2027: a venda depois da virada do ano
+    cx, cy, a, h = 850, 420, 110, 110
+    return ('<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(cx, cy, a, h, *BLUE)
+            + f'<polygon points="{cx-a},{cy} {cx},{cy+a//2} {cx},285" fill="#1e5e91"/><polygon points="{cx+a},{cy} {cx},{cy+a//2} {cx},285" fill="#12375b"/>'
+            + f'<polygon points="{face("e", cx, cy, a, h, [(0.35, 0.3), (0.65, 0.3), (0.65, 1), (0.35, 1)])}" fill="#bcd3e6"/>'
+            + '<rect x="1038" y="230" width="14" height="260" fill="#bcd3e6"/>'
+            + '<rect x="965" y="180" width="160" height="90" rx="8" fill="#c8a154"/>'
+            + '<text x="1045" y="242" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="50" fill="#07172f" stroke="none">2027</text>')
+
+
+def cena_divida_antigo_dono():
+    # prédio (azul) e lupa dourada: a pesquisa sobre quem vende
+    return ('<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(840, 370, 110, 190, *BLUE) + janelas('e', 840, 370, 110, 190, 3, 4, '#bcd3e6') + janelas('d', 840, 370, 110, 190, 3, 4, '#5f8fb8', ouro=(1, 1))
+            + '<path d="M1062 292 L1118 356" stroke="#c8a154" stroke-width="24" stroke-linecap="round"/>'
+            + '<circle cx="1015" cy="238" r="66" fill="#0c2a4a" stroke="#c8a154" stroke-width="16"/>'
+            + '<path d="M985 222 h60 M985 248 h40" stroke="#bcd3e6" stroke-width="8" stroke-linecap="round"/>')
+
+
+def cena_leilao_acordo():
+    # casa (azul) e martelo dourado: a venda concluída no leilão
+    return ('<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(810, 420, 95, 120, *BLUE) + janelas('e', 810, 420, 95, 120, 2, 2, '#bcd3e6') + janelas('d', 810, 420, 95, 120, 2, 2, '#5f8fb8')
+            + cube(1010, 440, 75, 30, *PALE)
+            + '<g transform="rotate(-35 1010 280)"><rect x="1002" y="280" width="18" height="170" rx="6" fill="#c8a154"/>'
+            + '<rect x="945" y="225" width="132" height="70" rx="8" fill="#c8a154"/><rect x="932" y="215" width="20" height="90" rx="5" fill="#a8863f"/><rect x="1070" y="215" width="20" height="90" rx="5" fill="#a8863f"/></g>')
+
+
+def cena_mcmv_2027():
+    # dois blocos de apartamentos (azuis) e chave dourada: o primeiro imóvel
+    return ('<polygon points="620,580 900,440 1180,580 900,720" fill="#12375b" fill-opacity=".55"/>'
+            + cube(990, 390, 85, 150, *PALE) + janelas('e', 990, 390, 85, 150, 2, 4, '#5f8fb8') + janelas('d', 990, 390, 85, 150, 2, 4, '#1e5e91')
+            + cube(800, 420, 85, 170, *BLUE) + janelas('e', 800, 420, 85, 170, 2, 4, '#bcd3e6') + janelas('d', 800, 420, 85, 170, 2, 4, '#5f8fb8')
+            + '<circle cx="860" cy="220" r="42" fill="none" stroke="#c8a154" stroke-width="18"/>'
+            + '<path d="M902 220 H1040 V256 M1000 220 V246" fill="none" stroke="#c8a154" stroke-width="18" stroke-linejoin="round"/>')
+
+
+def cena_quarenta_anos():
+    # casa (azul) e selo dourado com 40 anos: o tempo de moradia
+    cx, cy, a, h = 850, 420, 110, 110
+    return ('<polygon points="660,560 900,440 1140,560 900,680" fill="#12375b" fill-opacity=".55"/>'
+            + cube(cx, cy, a, h, *BLUE)
+            + f'<polygon points="{cx-a},{cy} {cx},{cy+a//2} {cx},285" fill="#1e5e91"/><polygon points="{cx+a},{cy} {cx},{cy+a//2} {cx},285" fill="#12375b"/>'
+            + f'<polygon points="{face("e", cx, cy, a, h, [(0.35, 0.3), (0.65, 0.3), (0.65, 1), (0.35, 1)])}" fill="#bcd3e6"/>'
+            + '<circle cx="1040" cy="240" r="76" fill="#c8a154"/><circle cx="1040" cy="240" r="62" fill="none" stroke="#07172f" stroke-width="3"/>'
+            + '<text x="1040" y="250" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="58" fill="#07172f" stroke="none">40</text>'
+            + '<text x="1040" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#07172f" stroke="none">ANOS</text>')
+
+
+def cena_pai_filho():
+    # casa grande (azul), casa menor (dourada) no mesmo terreno: o pai e o filho
+    return ('<polygon points="620,570 900,430 1180,570 900,710" fill="#12375b" fill-opacity=".55"/>'
+            + cube(820, 390, 110, 140, *BLUE) + janelas('e', 820, 390, 110, 140, 3, 3, '#bcd3e6') + janelas('d', 820, 390, 110, 140, 3, 3, '#5f8fb8')
+            + cube(1030, 490, 65, 65, *GOLD) + janelas('e', 1030, 490, 65, 65, 2, 1, '#07172f') + janelas('d', 1030, 490, 65, 65, 2, 1, '#07172f')
+            + '<path d="M850 300 C880 210 1000 210 1026 420" fill="none" stroke="#c8a154" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round"/>')
+
+
+CENAS = {'iptu-belem-2027-o-que-muda-valor-venal-como-contestar': cena_iptu_belem, 'vender-imovel-2027-pessoa-fisica-paga-ibs-cbs': cena_vender_2027, 'comprar-imovel-divida-do-antigo-dono-risco-certidoes': cena_divida_antigo_dono, 'leilao-judicial-acordo-depois-da-arrematacao': cena_leilao_acordo, 'minha-casa-minha-vida-2027-belem-teto-juros': cena_mcmv_2027, 'moro-ha-40-anos-no-imovel-tenho-algum-direito': cena_quarenta_anos, 'filho-pode-usucapir-imovel-do-pai-vivo': cena_pai_filho, 'cohab-belem-ananindeua-regularizacao': cena_cohab, 'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
 
 def quebra(titulo, limite=17):
     linhas, atual = [], ''
@@ -324,7 +392,8 @@ def quebra(titulo, limite=17):
 
 def capa(a, hero=False):
     seed = int(hashlib.md5(a['slug'].encode()).hexdigest(), 16)
-    linhas = quebra(a.get('titulo_capa', a['titulo']).rstrip('.') + '.')
+    titulo = a.get('titulo_capa', a['titulo']).rstrip('.')
+    linhas = quebra(titulo if titulo.endswith('?') else titulo + '.')
     if len(linhas) > 5: linhas = linhas[:5]
     tam = 62 if len(linhas) <= 3 else 52
     y0 = 560 - (len(linhas) - 1) * (tam + 13)

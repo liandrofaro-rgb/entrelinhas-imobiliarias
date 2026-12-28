@@ -179,6 +179,76 @@
    "data": "2026-12-23",
    "slug": "reintegracao-de-posse-x-imissao-na-posse",
    "publicado_em": "2026-12-23"
+  },
+  {
+   "pergunta": "O que muda no IPTU de Belém em 2027?",
+   "area": "IPTU",
+   "evidencia": "Notícia recente, tema escolhido pelo Liandro em 28/12/2026",
+   "intencao": "informativa",
+   "status": "publicado",
+   "data": "2026-12-28",
+   "slug": "iptu-belem-2027-o-que-muda-valor-venal-como-contestar",
+   "publicado_em": "2026-12-27"
+  },
+  {
+   "pergunta": "Pessoa física paga IBS e CBS ao vender imóvel em 2027?",
+   "area": "Compra e venda",
+   "evidencia": "Notícia recente, tema escolhido pelo Liandro em 28/12/2026",
+   "intencao": "informativa",
+   "status": "publicado",
+   "data": "2026-12-28",
+   "slug": "vender-imovel-2027-pessoa-fisica-paga-ibs-cbs",
+   "publicado_em": "2026-12-27"
+  },
+  {
+   "pergunta": "Comprei um imóvel e o antigo dono tem dívida. Posso perder?",
+   "area": "Compra e venda",
+   "evidencia": "Notícia recente, tema escolhido pelo Liandro em 28/12/2026",
+   "intencao": "informativa",
+   "status": "publicado",
+   "data": "2026-12-28",
+   "slug": "comprar-imovel-divida-do-antigo-dono-risco-certidoes",
+   "publicado_em": "2026-12-27"
+  },
+  {
+   "pergunta": "Acordo depois do leilão cancela a arrematação?",
+   "area": "Imóvel na planta e leilão",
+   "evidencia": "Notícia recente, tema escolhido pelo Liandro em 28/12/2026",
+   "intencao": "informativa",
+   "status": "publicado",
+   "data": "2026-12-28",
+   "slug": "leilao-judicial-acordo-depois-da-arrematacao",
+   "publicado_em": "2026-12-27"
+  },
+  {
+   "pergunta": "O que muda no Minha Casa, Minha Vida em 2027?",
+   "area": "Imóvel na planta",
+   "evidencia": "Notícia recente, tema escolhido pelo Liandro em 28/12/2026",
+   "intencao": "informativa",
+   "status": "publicado",
+   "data": "2026-12-28",
+   "slug": "minha-casa-minha-vida-2027-belem-teto-juros",
+   "publicado_em": "2026-12-27"
+  },
+  {
+   "pergunta": "Moro há 40 anos no mesmo imóvel. Tenho algum direito?",
+   "area": "Usucapião",
+   "evidencia": "Consulta registrada no Search Console (26/11 a 23/12/2026)",
+   "intencao": "informativa",
+   "status": "publicado",
+   "data": "2026-12-28",
+   "slug": "moro-ha-40-anos-no-imovel-tenho-algum-direito",
+   "publicado_em": "2026-12-27"
+  },
+  {
+   "pergunta": "Filho pode usucapir imóvel do pai vivo?",
+   "area": "Usucapião",
+   "evidencia": "Consulta registrada no Search Console (26/11 a 23/12/2026)",
+   "intencao": "informativa",
+   "status": "publicado",
+   "data": "2026-12-28",
+   "slug": "filho-pode-usucapir-imovel-do-pai-vivo",
+   "publicado_em": "2026-12-27"
   }
  ]
 }
