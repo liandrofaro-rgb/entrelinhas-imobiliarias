@@ -4815,7 +4815,7 @@
     "paragrafos": [
      "Nas faixas 1 e 2, R$ 280 mil em Belém. O valor resulta da tabela divulgada pelo Ministério do Trabalho, que combina a população do município com sua classificação urbana. Belém está no grupo das metrópoles, e as cidades vizinhas acompanham o arranjo.",
      "|| Município | Teto em 2026 | Teto aprovado para 2027\nBelém | R$ 270 mil | R$ 280 mil\nAnanindeua | R$ 255 mil | R$ 270 mil\nMarituba | R$ 240 mil | R$ 255 mil",
-     "O enquadramento de cada cidade foi deduzido do teto que valia em 2026, porque a tabela oficial traz grupos, e não nomes de municípios. Antes de fechar negócio, confirme o limite na simulação da Caixa ou com o correspondente bancário. Se o preço passar do teto, mesmo por pouco, a família perde as condições daquela faixa."
+     "Os tetos de 2027 por cidade são uma **dedução**: a tabela oficial traz grupos, e não nomes de municípios, e nós localizamos cada cidade pelo limite que valia em 2026. Para Belém e Ananindeua, esse limite aparece em comunicado do Ministério das Cidades; para Marituba, só em levantamento privado. Antes de fechar negócio, confirme na simulação da Caixa. Se o preço passar do teto, mesmo por pouco, a família perde as condições daquela faixa."
     ]
    },
    {
@@ -4872,6 +4872,10 @@
     "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida"
    },
    {
+    "rotulo": "Ministério das Cidades · tetos que valiam em 2026 ↗",
+    "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-1831"
+   },
+   {
     "rotulo": "Portas · novos juros e tetos por grupo de município ↗",
     "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/"
    },
@@ -4909,7 +4913,8 @@
    "rotulo": "Imóvel na planta, distrato e leilão em Belém",
    "texto": "Atraso de obra, desistência da compra e leilão de imóvel: o que a lei garante a quem compra."
   },
-  "data_publicacao": "2026-12-27"
+  "data_publicacao": "2026-12-27",
+  "data_atualizacao": "2026-12-28"
  },
  {
   "slug": "leilao-judicial-acordo-depois-da-arrematacao",
@@ -4932,7 +4937,7 @@
    {
     "titulo": "O que o STJ decidiu sobre o acordo feito depois do leilão?",
     "paragrafos": [
-     "Decidiu que a venda permanece quando as assinaturas exigidas são anteriores ao acordo. No caso, vindo de São Paulo, os recorrentes alegavam que o juiz não havia assinado o auto, e sim uma decisão no processo. O relator considerou que essa decisão fez as vezes do auto e que tudo estava pronto antes do acordo.",
+     "Segundo a notícia do portal Migalhas, de 15.12.26, decidiu que a venda permanece quando as assinaturas exigidas são anteriores ao acordo. No caso, vindo de São Paulo, os recorrentes alegavam que o juiz não havia assinado o auto, e sim uma decisão no processo. O relator considerou que essa decisão fez as vezes do auto e que tudo estava pronto antes do acordo.",
      "A base é a regra do Código de Processo Civil:",
      "> “assinado o auto pelo juiz, pelo arrematante e pelo leiloeiro, a arrematação será considerada perfeita, acabada e irretratável” | Código de Processo Civil, art. 903",
      "O motivo é a confiança no leilão. Se um acordo entre as partes pudesse cancelar a compra a qualquer tempo, poucos dariam lances, e os preços cairiam, o que prejudicaria também o devedor. O site resumiu o julgamento na [notícia sobre a decisão](/noticia-stj-terceira-turma-arrematacao-perfeita-acordo-posterior-nao-desfaz-resp-2254552.html)."
@@ -5032,7 +5037,8 @@
    "rotulo": "Imóvel na planta, distrato e leilão em Belém",
    "texto": "Atraso de obra, desistência da compra e leilão de imóvel: o que a lei garante a quem compra."
   },
-  "data_publicacao": "2026-12-27"
+  "data_publicacao": "2026-12-27",
+  "data_atualizacao": "2026-12-28"
  },
  {
   "slug": "comprar-imovel-divida-do-antigo-dono-risco-certidoes",
@@ -5064,8 +5070,8 @@
    {
     "titulo": "A dívida era da empresa do vendedor. O imóvel responde?",
     "paragrafos": [
-     "Depende da data em que o sócio foi incluído na cobrança. Em decisão individual do ministro Paulo Sérgio Domingues, noticiada em 10.09.26 (REsp 2.261.983/RJ), o STJ afastou a fraude na venda de um imóvel que pertencia ao sócio de uma empresa devedora. A Justiça já havia determinado a inclusão dele no processo, em 2017, mas a venda ocorreu em 2019 e ele só foi citado em 2022.",
-     "A conclusão foi que, para o sócio que não constava da certidão de dívida ativa, a presunção de fraude exige **citação válida** antes da venda. A decisão favoreceu quem comprou. Ainda assim, ela expõe um risco real: se a citação tivesse vindo antes, o resultado poderia ser outro, mesmo com certidões limpas no nome do vendedor.",
+     "Depende da data em que o sócio foi incluído na cobrança. Em decisão individual do ministro Paulo Sérgio Domingues, de 06.09.26 (REsp 2.261.983/RJ), o STJ afastou a fraude na venda de um imóvel que pertencia ao sócio de uma empresa devedora. A Justiça já havia determinado a inclusão dele no processo, em 2017, mas a venda ocorreu em 2019 e ele só foi citado em 2022.",
+     "A conclusão foi que, para o sócio que não constava da certidão de dívida ativa, a presunção de fraude “somente se aplica às alienações ocorridas após a citação válida do sócio”. A decisão favoreceu quem comprou. Ainda assim, ela expõe um risco real: se a citação tivesse vindo antes, o resultado poderia ser outro, mesmo com certidões limpas no nome do vendedor.",
      "O **empresário individual** é diferente. Em 12.05.26, a Segunda Turma do STJ (REsp 2.173.311/PE, rel. Min. Maria Thereza de Assis Moura) manteve, por unanimidade, a fraude em uma venda na qual a dívida estava no CNPJ, e a compradora só havia consultado o CPF. Para o tribunal, nesse caso, o patrimônio é um só."
     ]
    },
@@ -5124,6 +5130,10 @@
     "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
    },
    {
+    "rotulo": "Decisão do STJ no REsp 2.261.983/RJ (PDF) ↗",
+    "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/202600850497.pdf"
+   },
+   {
     "rotulo": "Rota da Jurisprudência · alienação anterior à citação do sócio, REsp 2.261.983/RJ (10/09/2026) ↗",
     "url": "https://rotadajurisprudencia.com.br/2026/09/stj-afasta-presuncao-de-fraude-em-alienacao-anterior-a-citacao-de-socio-na-execucao-fiscal/"
    },
@@ -5146,7 +5156,7 @@
   ],
   "decisoes": [
    "Presunção absoluta de fraude depois da inscrição em dívida ativa: STJ, Primeira Seção, Tema 290 (REsp 1.141.990/PR), rel. Min. Luiz Fux, 2010.",
-   "Venda por sócio antes da citação não gera presunção de fraude: STJ, REsp 2.261.983/RJ, decisão individual do Min. Paulo Sérgio Domingues, noticiada em 10.09.26.",
+   "Venda por sócio antes da citação não gera presunção de fraude: STJ, REsp 2.261.983/RJ, decisão individual do Min. Paulo Sérgio Domingues, de 06.09.26.",
    "Dívida do empresário individual e venda no CPF: STJ, Segunda Turma, REsp 2.173.311/PE, rel. Min. Maria Thereza de Assis Moura, julgado em 12.05.26, unânime."
   ],
   "base_legal": [
@@ -5164,7 +5174,8 @@
    "rotulo": "Contratos imobiliários em Belém",
    "texto": "Compra e venda, promessa e cessão: o que conferir antes de assinar e o que o contrato precisa dizer."
   },
-  "data_publicacao": "2026-12-27"
+  "data_publicacao": "2026-12-27",
+  "data_atualizacao": "2026-12-28"
  },
  {
   "slug": "vender-imovel-2027-pessoa-fisica-paga-ibs-cbs",
@@ -5293,13 +5304,13 @@
   "titulo": "IPTU de Belém em 2027: a lei mudou a forma de atualizar o valor do imóvel, e o contribuinte pode contestar o que vier errado.",
   "titulo_seo": "IPTU Belém 2027: o que muda e como contestar",
   "titulo_capa": "IPTU de Belém em 2027: o que muda",
-  "subtitulo": "A alíquota não foi alterada pela lei. O que muda é a base de cálculo, o valor venal, que pode passar a acompanhar o mercado, com tabelas publicadas no Diário Oficial.",
-  "descricao": "IPTU de Belém em 2027: o que a Lei 10.250/2025 mudou no valor venal, como conferir o carnê, quando e como contestar o lançamento.",
+  "subtitulo": "A alíquota não foi alterada pela lei. O que muda é o valor venal, que pode passar a acompanhar o mercado. O decreto de dezembro diz quando isso começa, como o aumento é dividido e quem tem desconto.",
+  "descricao": "IPTU de Belém em 2027: o que diz o Decreto 114.901/2026, quando valem as novas tabelas, desconto Bom Pagador e prazo para contestar.",
   "area": "IPTU",
   "formato": "guia",
   "resposta": [
-   "A partir de **1º de janeiro de 2027**, o IPTU de Belém pode ser calculado sobre um **valor venal atualizado** conforme o mercado, e não só corrigido pela inflação. A regra está na Lei municipal 10.250/2025. Segundo a prefeitura, a lei **não alterou as alíquotas**.",
-   "O efeito no carnê varia de imóvel para imóvel. Se o valor venal, a área ou o padrão da construção estiverem errados, o proprietário pode **contestar o lançamento** na Secretaria Municipal de Finanças (Sefin), dentro do prazo indicado na notificação."
+   "A Lei municipal 10.250/2025 permite atualizar o **valor venal** conforme o mercado, com efeitos a partir de **1º de janeiro de 2027**, e o Decreto 114.901, de 22.12.26, trouxe as regras. Os novos valores só entram no carnê do **ano seguinte ao da publicação das tabelas** no Diário Oficial. Até 28.12.26, não localizamos essa publicação.",
+   "Se as tabelas não saírem até 31.12.26, a regra é a correção pela inflação em 2027, que a prefeitura fixou em **4,47%**. Quem encontrar erro no lançamento tem **30 dias**, contados da notificação, para contestar na Secretaria Municipal de Finanças (Sefin)."
   ],
   "abertura": [
    "O carnê do IPTU chega no início do ano, e em Belém o de 2027 é o primeiro emitido depois da mudança aprovada pela Câmara Municipal em 17.12.25, por 22 votos a 11. A dúvida de quem tem casa, apartamento ou terreno na cidade é se vai pagar mais.",
@@ -5318,9 +5329,19 @@
    {
     "titulo": "O IPTU de Belém vai aumentar em 2027?",
     "paragrafos": [
-     "Não há um percentual único de aumento, e ninguém pode afirmar de antemão que todos pagarão mais. Em 18.12.25, o secretário municipal de Finanças disse a O Liberal que o projeto não eleva tributo nem trata de alíquotas. Informou também que a última atualização completa da **Planta Genérica de Valores**, a tabela que serve de base ao cálculo, era de 1999.",
-     "É essa distância que explica a preocupação. Em bairros que se valorizaram muito, um valor venal defasado há mais de vinte anos pode subir bastante quando for revisto. A lei prevê que a atualização possa ser aplicada **de forma escalonada**, para diluir o impacto.",
-     "A prefeitura também anunciou a intenção de ampliar a **isenção** para imóveis avaliados em até cerca de R$ 200 mil. O limite informado na época era de cerca de R$ 75 mil. Como o valor veio de declarações à imprensa, a faixa válida para 2027 deve ser confirmada na Sefin."
+     "Não há um percentual único, e o ponto decisivo é a data de publicação das tabelas com os novos valores do metro quadrado. O decreto manda aplicá-las a partir do exercício seguinte ao da publicação:",
+     "> “Os novos valores aplicam-se a partir do lançamento do exercício seguinte ao da publicação do ato” | Decreto 114.901/2026 de Belém, art. 6º, § 2º",
+     "Sem a atualização, os valores são corrigidos pelo IPCA-E, de 4,47% para 2027 (Portaria Sefin 1.345/2026). Quando ela vier, a alta pode ser maior nos bairros que se valorizaram, porque a **Planta Genérica de Valores**, a tabela que serve de base ao cálculo, é de 1999, segundo a prefeitura.",
+     "Para diluir o impacto, o decreto prevê uma **transição de quatro anos** quando o imposto subir mais de 20%: entram 25% da diferença no primeiro ano, 50% no segundo, 75% no terceiro e o total no quarto. Nesses casos, a alta já no primeiro ano é de pelo menos 20%. A transição não vale para quem não teve lançamento no ano anterior, inclusive por isenção, nem para aumento causado por reforma ou mudança de uso."
+    ]
+   },
+   {
+    "titulo": "Quem tem isenção ou desconto no IPTU de Belém?",
+    "paragrafos": [
+     "O desconto novo é o do **Bom Pagador**. Ele é aplicado pela própria prefeitura, sem pedido, sobre o imposto de imóveis construídos, residenciais ou não. A situação é verificada em **31 de dezembro** do ano anterior e considera todos os imóveis do contribuinte em Belém:",
+     "|| Situação em 31 de dezembro | Desconto\nSem débito de IPTU dos cinco anos anteriores | 25%\nIPTU do ano anterior pago por inteiro dentro do próprio ano | 10%",
+     "Os dois percentuais não se somam, mas o maior deles pode ser usado junto com o desconto da cota única. As taxas cobradas no mesmo carnê ficam de fora.",
+     "A **isenção** por valor venal exige que o dono more no imóvel e não tenha outro. O limite era de R$ 75 mil em dezembro de 2025, quando a prefeitura anunciou a proposta de elevá-lo para R$ 200 mil. Não localizamos norma que confirme o novo limite, e o decreto não trata dele. Já os **imóveis tombados** ou de interesse à preservação podem ter até 100% de desconto, com pedido pela internet até 31.12.26."
     ]
    },
    {
@@ -5332,17 +5353,12 @@
     ]
    },
    {
-    "titulo": "Como contestar o IPTU em Belém?",
+    "titulo": "Como contestar o IPTU em Belém e quais são os prazos?",
     "paragrafos": [
-     "A contestação começa na própria prefeitura, por pedido administrativo dirigido à Sefin. O Código Tributário Nacional garante o direito de discutir o lançamento (art. 145, I) e de contestar a avaliação do imóvel (art. 148). A própria lei municipal menciona o contraditório e a ampla defesa.",
-     "1. Guarde o carnê ou a notificação e anote a data em que chegou e o prazo de impugnação informado.\n2. Peça o espelho do cadastro do imóvel, com áreas, padrão, uso e valores do metro quadrado.\n3. Reúna a prova: matrícula, planta, fotos, laudo de avaliação ou anúncios de imóveis semelhantes.\n4. Apresente a impugnação à Sefin e guarde o protocolo.\n5. Se a resposta for negativa, avalie o recurso administrativo ou a ação judicial.",
-     "A impugnação apresentada no prazo **suspende a cobrança** do que está em discussão enquanto não há decisão (CTN, art. 151, III). Perder o prazo administrativo não impede a ida à Justiça, mas ali o contribuinte costuma precisar de laudo e, para suspender a cobrança, de liminar ou depósito do valor discutido."
-    ]
-   },
-   {
-    "titulo": "Prazos, descontos e quem responde pelo imposto",
-    "paragrafos": [
-     "O calendário de 2027 é fixado por ato da Sefin e deve ser conferido no carnê ou no site da secretaria. Como referência, em 2026 a cota única teve 10% de desconto para pagamento até 10 de fevereiro e 7% até 10 de março, com opção de parcelar em até dez vezes. Quem pretende contestar precisa decidir cedo, porque o desconto e o prazo de impugnação correm ao mesmo tempo.",
+     "Com uma impugnação escrita, dirigida à Sefin, em até **30 dias** da notificação. O prazo está no Código Tributário do Município (Lei 7.056/1977, art. 222), e o decreto determina que a notificação informe o prazo e os meios de defesa. O contribuinte também pode pedir acesso aos dados usados no cálculo.",
+     "1. Guarde o carnê ou a notificação e anote a data em que chegou.\n2. Peça o espelho do cadastro do imóvel, com áreas, padrão, uso e valores do metro quadrado.\n3. Reúna a prova: matrícula, planta, fotos, laudo de avaliação ou anúncios de imóveis semelhantes.\n4. Apresente a impugnação e guarde o protocolo.\n5. Se a resposta for negativa, há recurso administrativo, também em 30 dias, ou ação judicial.",
+     "A impugnação no prazo **suspende a cobrança** até a decisão administrativa final (CTN, art. 151, III). Há um cuidado: pela lei municipal, pagar ou pedir parcelamento é tratado como reconhecimento da dívida e encerra a discussão administrativa (art. 221). Perder esse caminho não impede, por si, a ida à Justiça, mas ali costuma ser preciso laudo e, para suspender a cobrança, liminar ou depósito.",
+     "O calendário de 2027 é fixado por ato da Sefin, que não localizamos até 28.12.26. Em 2026, a cota única teve 10% de desconto até 10 de fevereiro e 7% até 10 de março, com opção de parcelar em até dez vezes. Quem pretende contestar precisa decidir cedo, porque o desconto e o prazo de impugnação correm ao mesmo tempo.",
      "Vale atenção também a quem vendeu ou comprou por **contrato particular**, sem registro. O STJ decidiu que o proprietário que consta da matrícula ainda pode ser cobrado pelo IPTU, como mostra a [notícia sobre o tema](/noticia-stj-segunda-turma-iptu-proprietario-registral-posse-transferida-instrumento-particular.html). O contrato define quem deve reembolsar quem, mas não obriga a prefeitura."
     ]
    }
@@ -5352,15 +5368,15 @@
   "perguntas": [
    {
     "pergunta": "O que muda no IPTU de Belém em 2027?",
-    "resposta": "Muda a forma de atualizar o valor venal, que é a base do imposto. A Lei 10.250/2025 autoriza a prefeitura a atualizar esse valor conforme o mercado, com tabelas publicadas no Diário Oficial. Segundo a Sefin, as alíquotas não foram alteradas pela lei."
+    "resposta": "Muda a forma de atualizar o valor venal, que é a base do imposto. A Lei 10.250/2025 permite acompanhar o mercado, e o Decreto 114.901/2026 fixou transição de quatro anos e desconto para bom pagador. Segundo a prefeitura, as alíquotas não foram alteradas."
    },
    {
     "pergunta": "O IPTU de Belém vai aumentar em 2027?",
-    "resposta": "Depende do imóvel. A lei não fixou percentual de aumento, mas permite rever valores que estavam defasados desde 1999, segundo a prefeitura. Imóveis em áreas valorizadas podem ter alta maior. A atualização pode ser aplicada aos poucos, de forma escalonada."
+    "resposta": "Depende da publicação das novas tabelas. Pelo decreto, elas só valem no ano seguinte ao da publicação. Sem a atualização, a correção para 2027 é de 4,47%, pela inflação. Quando as tabelas valerem, altas acima de 20% serão divididas em quatro anos, com exceções."
    },
    {
     "pergunta": "Como contestar o valor do IPTU em Belém?",
-    "resposta": "Com uma impugnação dirigida à Sefin, dentro do prazo indicado na notificação ou no carnê. É preciso apontar o erro, como área, padrão da construção ou valor do metro quadrado, e juntar provas: matrícula, planta, fotos e avaliação do imóvel."
+    "resposta": "Com uma impugnação escrita dirigida à Sefin, em até 30 dias da notificação. É preciso apontar o erro, como área, padrão da construção ou valor do metro quadrado, e juntar provas: matrícula, planta, fotos e avaliação do imóvel."
    },
    {
     "pergunta": "Quem contesta o IPTU precisa pagar enquanto espera?",
@@ -5368,7 +5384,7 @@
    },
    {
     "pergunta": "Quem é isento de IPTU em Belém?",
-    "resposta": "A isenção mais conhecida é a dos imóveis de menor valor venal. O limite informado em dezembro de 2025 era de cerca de R$ 75 mil, e a prefeitura anunciou a intenção de elevá-lo para cerca de R$ 200 mil. A regra de 2027 deve ser confirmada na Sefin."
+    "resposta": "Entre outros casos, quem mora no único imóvel que tem, se o valor venal for baixo. O limite informado em dezembro de 2025 era de R$ 75 mil. A prefeitura propôs elevá-lo para R$ 200 mil, mas não localizamos norma que confirme. Consulte a Sefin."
    }
   ],
   "fontes": [
@@ -5377,20 +5393,32 @@
     "url": "https://www.legisweb.com.br/legislacao/?id=173203"
    },
    {
+    "rotulo": "LegisWeb · Decreto 114.901/2026 de Belém (22/12/2026) ↗",
+    "url": "https://www.legisweb.com.br/legislacao/?id=506853"
+   },
+   {
+    "rotulo": "LegisWeb · Portaria Sefin 1.345/2026, correção de 4,47% para 2027 ↗",
+    "url": "https://www.legisweb.com.br/legislacao/?id=506964"
+   },
+   {
+    "rotulo": "LegisWeb · Edital Sefin 1/2026, prazos e descontos de 2026 ↗",
+    "url": "https://www.legisweb.com.br/legislacao/?id=489106"
+   },
+   {
+    "rotulo": "Agência Belém · isenção proposta e Planta de 1999 (18/12/2025) ↗",
+    "url": "https://agencia.belem.pa.gov.br/iptu-nao-tera-aumento-e-isencao-sera-ampliada-para-70-dos-imoveis/"
+   },
+   {
+    "rotulo": "Agência Belém · desconto para imóveis tombados (16/12/2026) ↗",
+    "url": "https://agencia.belem.pa.gov.br/ultimos-dias-para-pedir-isencao-e-desconto-no-iptu-de-imoveis-tombados/"
+   },
+   {
+    "rotulo": "Sefin Belém · quem tem isenção de IPTU ↗",
+    "url": "https://sefin.belem.pa.gov.br/isencao-do-iptu/"
+   },
+   {
     "rotulo": "O Liberal · Câmara de Belém aprova novo IPTU para 2027 (17/12/2025) ↗",
     "url": "https://www.oliberal.com/economia/camara-de-belem-aprova-novo-iptu-para-2027-por-22-a-11-1.1063043"
-   },
-   {
-    "rotulo": "O Liberal · entrevista do secretário de Finanças (18/12/2025) ↗",
-    "url": "https://www.oliberal.com/economia/nao-havera-aumento-do-iptu-diz-secretario-de-financas-da-prefeitura-de-belem-1.1063244"
-   },
-   {
-    "rotulo": "URB News · isenção anunciada e vigência (19/12/2025) ↗",
-    "url": "https://urbnews.com.br/2025/12/19/camara-de-belem-aprova-mudancas-no-iptu-com-isencao-para-70-dos-imoveis/"
-   },
-   {
-    "rotulo": "O Liberal · descontos e prazos do IPTU 2026 ↗",
-    "url": "https://www.oliberal.com/economia/iptu-2026-pagamento-em-cota-unica-garante-10-de-desconto-em-belem-1.1076365"
    },
    {
     "rotulo": "Planalto · Constituição Federal ↗",
@@ -5406,7 +5434,8 @@
   ],
   "base_legal": [
    "**Constituição Federal**, art. 156, § 1º, III, incluído pela **Emenda Constitucional 132/2023**",
-   "**Lei municipal 7.056/1977** (Belém), arts. 13 a 19, com alterações da **Lei 10.250/2025**",
+   "**Lei municipal 7.056/1977** (Belém), arts. 13 a 19 e 221 a 228, com alterações da **Lei 10.250/2025**",
+   "**Decreto municipal 114.901/2026** (Belém), arts. 6º a 8º",
    "**Código Tributário Nacional**, arts. 33, 145, 148 e 151, III"
   ],
   "relacionadas": [
@@ -5418,6 +5447,7 @@
    "rotulo": "Contratos imobiliários em Belém",
    "texto": "Compra e venda, promessa e cessão: o que conferir antes de assinar e o que o contrato precisa dizer."
   },
-  "data_publicacao": "2026-12-27"
+  "data_publicacao": "2026-12-27",
+  "data_atualizacao": "2026-12-28"
  }
 ]
