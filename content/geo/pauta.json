@@ -249,6 +249,47 @@
    "data": "2026-12-28",
    "slug": "filho-pode-usucapir-imovel-do-pai-vivo",
    "publicado_em": "2026-12-27"
+  },
+  {
+   "pergunta": "Título de terra do ITERPA: como conseguir?",
+   "area": "ITERPA / rural",
+   "evidencia": "pergunta monitorada 'título de terra ITERPA como conseguir' sem presença do site; preenchimento automático do Google: 'iterpa consulta processo' e 'iterpa belem'",
+   "intencao": "informativa",
+   "status": "rascunho",
+   "data": "2026-12-28",
+   "slug": "titulo-de-terra-iterpa-como-conseguir-consulta-processo"
+  },
+  {
+   "pergunta": "Terreno de marinha pode ser usucapido?",
+   "area": "Terrenos de marinha",
+   "evidencia": "preenchimento automático do Google: 'terreno de marinha pode ser usucapido'; site não apareceu no monitoramento de 28.12.2026",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-28"
+  },
+  {
+   "pergunta": "Cessão de direitos hereditários antes do inventário: como funciona e quais os riscos?",
+   "area": "Inventário",
+   "evidencia": "preenchimento automático do Google: 'cessão de direitos hereditários antes do inventário'",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-28"
+  },
+  {
+   "pergunta": "Desmembramento de terreno com 2 casas: como fazer em Belém?",
+   "area": "Registro de imóveis",
+   "evidencia": "preenchimento automático do Google: 'desmembramento de terreno com 2 casas' e 'desmembramento de terreno precisa de advogado'",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-28"
+  },
+  {
+   "pergunta": "Direito de acrescer no usufruto: quando um usufrutuário morre, o outro fica com tudo?",
+   "area": "Doação e planejamento",
+   "evidencia": "Search Console: consulta 'direito de acrescer usufruto' (28 dias até 23.12.2026)",
+   "intencao": "informativa",
+   "status": "sugerida",
+   "data": "2026-12-28"
   }
  ]
 }
