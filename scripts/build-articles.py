@@ -57,7 +57,15 @@ def lista(p):
     return '<ul class="art-itens">\n' + ''.join(f'<li>{inline(l[2:])}</li>\n' for l in linhas) + '</ul>\n'
 
 
+def figura(p):
+    # mapa ou ilustração do próprio site: "!! arquivo.svg | texto alternativo | legenda"
+    arq, alt, leg = (p[3:].split(' | ') + ['', ''])[:3]
+    cap = f'<figcaption>{inline(leg)}</figcaption>' if leg else ''
+    return f'<figure class="art-figure"><img src="{html.escape(arq, quote=True)}" alt="{html.escape(alt, quote=True)}" loading="lazy" decoding="async">{cap}</figure>\n'
+
+
 def para(p):
+    if p.startswith('!! '): return figura(p)
     if p.startswith('|| '): return tabela(p)
     if p.startswith('1. ') or p.startswith('- '): return lista(p)
     # citação literal em destaque: "> “texto” | Min. Fulano, relator (REsp 0)"
@@ -377,7 +385,18 @@ def cena_pai_filho():
             + '<path d="M850 300 C880 210 1000 210 1026 420" fill="none" stroke="#c8a154" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round"/>')
 
 
-CENAS = {'iptu-belem-2027-o-que-muda-valor-venal-como-contestar': cena_iptu_belem, 'vender-imovel-2027-pessoa-fisica-paga-ibs-cbs': cena_vender_2027, 'comprar-imovel-divida-do-antigo-dono-risco-certidoes': cena_divida_antigo_dono, 'leilao-judicial-acordo-depois-da-arrematacao': cena_leilao_acordo, 'minha-casa-minha-vida-2027-belem-teto-juros': cena_mcmv_2027, 'moro-ha-40-anos-no-imovel-tenho-algum-direito': cena_quarenta_anos, 'filho-pode-usucapir-imovel-do-pai-vivo': cena_pai_filho, 'cohab-belem-ananindeua-regularizacao': cena_cohab, 'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
+def cena_leguas():
+    # duas faixas em arco (as léguas) sobre a orla, com um lote dourado na sobreposição
+    arco1 = '<path d="M700 600 A260 150 0 0 1 1100 520" fill="none" stroke="#c8a154" stroke-width="10" stroke-linecap="round"/>'
+    arco2 = '<path d="M640 640 A340 200 0 0 1 1160 520" fill="none" stroke="#5f8fb8" stroke-width="8" stroke-dasharray="18 12" stroke-linecap="round"/>'
+    return (f'<polygon points="640,580 900,450 1160,580 900,710" fill="#12375b" fill-opacity=".55"/>'
+            + arco2 + arco1
+            + cube(840, 420, 90, 120, *BLUE) + janelas('e', 840, 420, 90, 120, 2, 3, '#bcd3e6') + janelas('d', 840, 420, 90, 120, 2, 3, '#5f8fb8')
+            + cube(990, 470, 60, 40, *GOLD)
+            + '<text x="1000" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#c8a154" stroke="none">1627 · 1899</text>')
+
+
+CENAS = {'primeira-e-segunda-legua-patrimonial-belem-mapa-bairros': cena_leguas, 'iptu-belem-2027-o-que-muda-valor-venal-como-contestar': cena_iptu_belem, 'vender-imovel-2027-pessoa-fisica-paga-ibs-cbs': cena_vender_2027, 'comprar-imovel-divida-do-antigo-dono-risco-certidoes': cena_divida_antigo_dono, 'leilao-judicial-acordo-depois-da-arrematacao': cena_leilao_acordo, 'minha-casa-minha-vida-2027-belem-teto-juros': cena_mcmv_2027, 'moro-ha-40-anos-no-imovel-tenho-algum-direito': cena_quarenta_anos, 'filho-pode-usucapir-imovel-do-pai-vivo': cena_pai_filho, 'cohab-belem-ananindeua-regularizacao': cena_cohab, 'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
 
 def quebra(titulo, limite=17):
     linhas, atual = [], ''
@@ -404,6 +423,13 @@ def capa(a, hero=False):
                  f'<text x="70" y="335" font-family="Arial,sans-serif" font-weight="700" font-size="76" fill="#fff">{html.escape(a["hero_titulo"])}</text>'
                  f'<text x="70" y="410" font-family="Arial,sans-serif" font-weight="700" font-size="40" letter-spacing="5" fill="#c8a154">{html.escape(FORMATOS[a["formato"]])}</text>'
                  '<rect x="70" y="440" width="90" height="5" fill="#c8a154"/>')
+    elif hero and a.get('capa_chamada'):
+        # capa com chamada própria (ex.: "Regularizando imóvel em Belém") e título em até 3 linhas
+        lin = quebra(a['capa_titulo'], 16)[:3]
+        tsp = ''.join(f'<tspan x="70" y="{330 + i * 66}">{html.escape(l)}</tspan>' for i, l in enumerate(lin))
+        texto = (f'<text x="70" y="250" font-family="Arial,sans-serif" font-weight="700" font-size="30" letter-spacing="4" fill="#c8a154">{html.escape(a["capa_chamada"].upper())}</text>'
+                 f'<text font-family="Arial,sans-serif" font-weight="700" font-size="58" fill="#fff">{tsp}</text>'
+                 f'<rect x="70" y="{330 + (len(lin) - 1) * 66 + 40}" width="90" height="5" fill="#c8a154"/>')
     elif hero:
         texto = (f'<text x="70" y="300" font-family="Arial,sans-serif" font-weight="700" font-size="54" letter-spacing="6" fill="#c8a154">{html.escape(FORMATOS[a["formato"]])}</text>'
                  f'<text x="70" y="360" font-family="Arial,sans-serif" font-weight="700" font-size="34" fill="#fff">{html.escape(a["area"])}</text>'
@@ -422,7 +448,7 @@ def capa(a, hero=False):
 # ---------- validação e páginas ----------
 def palavras(a):
     blocos_ = list(a.get('resposta', [])) + list(a['abertura'])
-    for sec in a['secoes']: blocos_ += [x[2:] if x.startswith('> ') else x[3:].replace('|', ' ') if x.startswith('|| ') else x for x in sec['paragrafos']]
+    for sec in a['secoes']: blocos_ += [x[2:] if x.startswith('> ') else x[3:].replace('|', ' ') if x.startswith('|| ') else x for x in sec['paragrafos'] if not x.startswith('!! ')]
     blocos_ += [a.get('destaque', '')]
     return len(re.sub(r'\s+', ' ', plain(' '.join(blocos_))).split())
 

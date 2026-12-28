@@ -5449,5 +5449,135 @@
   },
   "data_publicacao": "2026-12-27",
   "data_atualizacao": "2026-12-28"
+ },
+ {
+  "slug": "primeira-e-segunda-legua-patrimonial-belem-mapa-bairros",
+  "titulo": "Primeira e Segunda Légua Patrimonial de Belém: mapa, bairros e como saber se o terreno é da Prefeitura (CODEM) ou da União (terreno de marinha).",
+  "titulo_seo": "1ª e 2ª Légua Patrimonial de Belém: mapa e bairros",
+  "titulo_capa": "Regularizando imóvel em Belém: o que são a 1ª e a 2ª Légua",
+  "capa_chamada": "Regularizando imóvel em Belém",
+  "capa_titulo": "Entendendo a 1ª e a 2ª Légua Patrimonial",
+  "subtitulo": "Em boa parte de Belém, o terreno embaixo da casa pode ser da Prefeitura, da União ou dos dois. O mapa das duas léguas ajuda a entender por quê, e o que fazer.",
+  "descricao": "Mapa e bairros da 1ª e 2ª Légua Patrimonial de Belém: como saber se o terreno é da CODEM ou terreno de marinha da SPU, o que se paga e como regularizar.",
+  "area": "1ª e 2ª Légua Patrimonial",
+  "formato": "guia",
+  "resposta": [
+   "A **1ª Légua Patrimonial** é a área que a Coroa portuguesa doou à cidade em **1627**: vai do Forte do Presépio até as avenidas **Dr. Freitas e Perimetral** e reúne os bairros centrais. A **2ª Légua** é a faixa seguinte, entregue pelo Estado ao município em **1899**, na direção do aeroporto, do Entroncamento e da Augusto Montenegro.",
+   "Para o dono do imóvel, isso importa porque muitos terrenos nessas áreas **não são inteiramente dele**: podem ser da Prefeitura (administrados pela **CODEM**), da União, quando estão na faixa de **terreno de marinha** (administrados pela **SPU**), ou dos dois ao mesmo tempo. É isso que gera certidões extras, cobranças anuais e taxas na hora de vender."
+  ],
+  "abertura": [
+   "A cena é comum em Belém. A família vai vender a casa, fazer o inventário ou pedir um financiamento, e o cartório avisa que falta uma certidão da **CODEM**. Ou chega pelo correio um boleto da União cobrando **taxa de ocupação** de um imóvel que está na família há décadas. A matrícula fala em “domínio útil”, e ninguém sabe explicar o que isso significa.",
+   "A explicação está num mapa de quase 400 anos. Saber em qual légua fica o imóvel, e se ele está na faixa de marinha, é o primeiro passo para entender o que se paga, a quem se paga e como resolver."
+  ],
+  "secoes": [
+   {
+    "titulo": "Mapa da 1ª e 2ª Légua Patrimonial: em qual fica o meu imóvel?",
+    "paragrafos": [
+     "!! mapa-leguas-belem.svg | Mapa ilustrativo de Belém com a 1ª Légua, do Forte do Presépio até as avenidas Dr. Freitas e Perimetral, a 2ª Légua na direção do Entroncamento e da Augusto Montenegro, e a faixa de marinha ao longo da baía e do rio Guamá | Mapa ilustrativo, com limites aproximados, feito a partir de pesquisas da UFPA. A situação de cada imóvel só se confirma pela matrícula e pelos cadastros da CODEM e da SPU.",
+     "A regra prática é a **Avenida Dr. Freitas**, que continua como **Perimetral** até o rio Guamá. Do lado do centro fica a **1ª Légua**: Cidade Velha, Campina, Reduto, Umarizal, Nazaré, Batista Campos, Jurunas, Cremação, Guamá, São Brás, Fátima, Telégrafo, Sacramenta, Pedreira e Marco, entre outros. Do outro lado começa a **2ª Légua**: Val-de-Cães, Marambaia, Castanheira, Mangueirão, Bengui, Tapanã e Coqueiro, entre outros. Os bairros de fronteira podem ter lotes dos dois lados.",
+     "Por cima das duas, corre a **faixa de marinha**: os terrenos a até 33 metros da linha da maré de 1831, ao longo da baía do Guajará, do rio Guamá e dos igarapés, além das baixadas aterradas depois disso. Essa faixa é da União, como explicado em detalhe no artigo sobre [a régua da maré de 1831](/artigo-terreno-de-marinha-belem-regua-1831.html)."
+    ]
+   },
+   {
+    "titulo": "Terreno da CODEM ou terreno de marinha: por que a Prefeitura ou a União é dona?",
+    "paragrafos": [
+     "Na 1ª Légua, a Câmara recebeu as terras em **1º.09.1627** e, para povoar a cidade, entregava os lotes por **aforamento**: o morador recebia o direito de usar, construir, vender e deixar de herança (o **domínio útil**), mas o terreno continuava do município (o **domínio direto**). Em troca, pagava um **foro** por ano e, a cada venda, o **laudêmio**. Muitos imóveis do centro ainda têm essa origem, e quem guarda esses registros hoje é a CODEM, como explicado no guia sobre [a CODEM e a 1ª Légua](/artigo-codem-primeira-legua-patrimonial-belem.html).",
+     "Na 2ª Légua, a história é outra. O **Decreto estadual 766, de 21.09.1899**, passou a área ao município, mas respeitou as propriedades particulares que já existiam, e muitas eram grandes fazendas, como Val-de-Cans e Tapanã. Por isso, ==na 2ª Légua é mais comum o terreno ser particular==, de conjunto habitacional ou de órgão público, e menos comum o aforamento municipal.",
+     "A União entra por outro caminho. A Constituição diz que são bens dela:",
+     "> “os terrenos de marinha e seus acrescidos” | Constituição Federal, art. 20, VII",
+     "Em **1997**, a Secretaria do Patrimônio da União (SPU) concluiu a linha de marinha sobre a 1ª Légua. Resultado: dos **11.384** imóveis demarcados como marinha em Belém, **10.626** estão na 1ª Légua, segundo dissertação da UFPA de 2021. Muitos deles já tinham aforamento municipal. ==O mesmo lote passou a constar como da Prefeitura e da União==."
+    ]
+   },
+   {
+    "titulo": "Foro, laudêmio e taxa de ocupação: o que muda na hora de vender?",
+    "paragrafos": [
+     "Depende da situação do terreno. A tabela resume as quatro mais comuns:",
+     "|| Situação do terreno | Quem cuida | O que se paga | O que o cartório costuma pedir\nAforado pela Prefeitura | CODEM | foro anual e laudêmio de 2,5% na venda | certidão da CODEM\nTerreno ou acrescido de marinha | SPU (União) | taxa de ocupação de 2% ao ano, ou foro de 0,6%, e laudêmio de 5% na venda | certidão da SPU (CAT) e laudêmio pago\nNas duas situações ao mesmo tempo | CODEM e SPU | as cobranças das duas | as duas certidões\nParticular | o próprio dono | só o IPTU, como todos | matrícula atualizada",
+     "Na prática, o impacto aparece em três momentos. Na **venda**, o laudêmio entra na conta e a escritura só sai com as certidões. No **inventário**, foros atrasados e foreiros desatualizados travam a partilha. No **financiamento**, o banco exige a situação regular antes de liberar o crédito. Descobrir isso depois do preço combinado é o que costuma gerar briga entre comprador e vendedor."
+    ]
+   },
+   {
+    "titulo": "Como saber se o terreno é da CODEM ou da SPU e regularizar?",
+    "paragrafos": [
+     "A verificação costuma seguir esta ordem:",
+     "1. Pedir a matrícula atualizada no cartório e procurar palavras como “domínio útil”, “aforamento”, “foreiro” ou “ocupação”.\n2. Consultar a CODEM: se o lote é aforado, quem é o foreiro cadastrado e se há foros em atraso.\n3. Consultar o [RIP do imóvel na SPU](/artigo-rip-spu-consulta.html): se existir, o terreno está cadastrado como da União.\n4. Com o resultado, decidir o caminho: transferir, resgatar, pedir isenção ou contestar.",
+     "Para encerrar o vínculo com a Prefeitura, existe o **resgate do aforamento**, feito na CODEM; em 2017, a Prefeitura informou que ele custa 2,5% do valor de mercado do terreno, mais taxas. Para a cobrança da União, quem mora no imóvel e tem renda familiar de até cinco salários mínimos pode pedir a [isenção da taxa de ocupação](/artigo-isencao-taxa-de-ocupacao-spu.html). Famílias de baixa renda em áreas ocupadas podem ser atendidas pela [REURB](/artigo-regularizacao-fundiaria-reurb-escritura.html), que em Belém a CODEM conduz nas áreas do município (Lei Municipal 9.733/2022)."
+    ]
+   },
+   {
+    "titulo": "Nas entrelinhas",
+    "paragrafos": [
+     "Município e União disputam a 1ª Légua na Justiça Federal há mais de vinte anos. A Prefeitura argumenta que recebeu a área em 1627, antes de qualquer regra sobre marinhas; a União responde que as marinhas sempre ficaram fora das doações e que a propriedade é dela desde a origem. Na ação civil pública do Ministério Público Federal (processo 0005185-52.2004.4.01.3900), a sentença deu razão à União, e o recurso ainda aguardava julgamento no TRF da 1ª Região nos estudos mais recentes localizados. Enquanto isso, o próprio Mercado do Ver-o-Peso foi condenado a pagar taxa de ocupação, e no bairro de Fátima a SPU liberou a regularização marcando a área como “controversa”.",
+     "Para o morador, a conclusão é menos histórica e mais prática: ==enquanto a disputa não acaba, as duas cobranças são reais==. Quem vai comprar, vender ou dividir um imóvel na 1ª Légua ganha tempo e evita surpresa ao consultar a CODEM e a SPU antes de fechar negócio, e quem recebeu uma cobrança que parece errada tem caminhos para contestar ou reduzir, desde que comece pela documentação certa."
+    ]
+   }
+  ],
+  "destaque": "Antes de fechar negócio com imóvel no centro de Belém, consulte a CODEM e a SPU: o terreno pode ter dois donos no papel.",
+  "destaque_apos_secao": 2,
+  "perguntas": [
+   {
+    "pergunta": "O que é a 1ª e a 2ª Légua Patrimonial de Belém?",
+    "resposta": "A 1ª Légua é a área doada à cidade em 1627, do Forte do Presépio até as avenidas Dr. Freitas e Perimetral, onde ficam os bairros centrais. A 2ª Légua é a faixa seguinte, entregue pelo Estado ao município em 1899, na direção do aeroporto, do Entroncamento e da Augusto Montenegro."
+   },
+   {
+    "pergunta": "Quais bairros ficam na 1ª Légua Patrimonial de Belém?",
+    "resposta": "Entre outros, Cidade Velha, Campina, Reduto, Umarizal, Nazaré, Batista Campos, Jurunas, Cremação, Guamá, São Brás, Fátima, Telégrafo, Sacramenta, Pedreira e Marco. O limite prático é a Avenida Dr. Freitas, que continua como Perimetral. Nos bairros de fronteira, a situação de cada lote deve ser conferida na matrícula."
+   },
+   {
+    "pergunta": "Meu imóvel está na 1ª Légua: o terreno é da Prefeitura?",
+    "resposta": "Não necessariamente. Ele pode ser aforado pelo município (CODEM), estar na faixa de marinha da União (SPU), ter as duas situações ao mesmo tempo ou já ser particular, por exemplo depois de um resgate do aforamento. A matrícula e a consulta à CODEM e à SPU mostram qual é o caso."
+   },
+   {
+    "pergunta": "Qual a diferença entre terreno da CODEM e terreno de marinha?",
+    "resposta": "O terreno da CODEM é aforamento da Prefeitura: paga-se foro anual e laudêmio de 2,5% na venda. O terreno de marinha é da União, definido pela linha da maré de 1831: paga-se taxa de ocupação ou foro e laudêmio de 5% na venda, à SPU. No centro de Belém, as duas situações podem se sobrepor."
+   },
+   {
+    "pergunta": "Dá para deixar de pagar foro à CODEM?",
+    "resposta": "Sim, pelo resgate do aforamento, que transforma o domínio útil em propriedade plena. Segundo a Prefeitura, o custo é de 2,5% do valor de mercado do terreno, mais taxas. O resgate não encerra a cobrança da União quando o terreno também está na faixa de marinha."
+   }
+  ],
+  "fontes": [
+   {
+    "rotulo": "UFPA · A incidência socioespacial da taxa de ocupação na primeira légua patrimonial de Belém (2021) ↗",
+    "url": "https://repositorio.ufpa.br/bitstream/2011/15469/1/Dissertacao_IncidenciaSociespacialTaxa.pdf"
+   },
+   {
+    "rotulo": "Anais do Museu Paulista · Aforar, arrumar e alinhar: a Câmara de Belém no século XIX (2018) ↗",
+    "url": "https://www.scielo.br/j/anaismp/a/j4fSwF5KXJNJbvyXjdXCrQb"
+   },
+   {
+    "rotulo": "ENANPUR 2023 · Registro de imóveis e cartografia na Segunda Légua ↗",
+    "url": "https://anpur.org.br/wp-content/uploads/2023/10/st05-62.pdf"
+   },
+   {
+    "rotulo": "UFPA/PPGAU · Condomínios fechados em Belém e a Segunda Légua (2019) ↗",
+    "url": "https://ppgau.propesp.ufpa.br/ARQUIVOS/dissertacoes/2019/Disserta%C3%A7%C3%A3o%20-%20Marylu%20Guedes%20Rios.pdf"
+   },
+   {
+    "rotulo": "Revista de Direito da Cidade · Situação fundiária na Cidade Velha, Belém (2021) ↗",
+    "url": "https://www.scielo.br/j/rdc/a/3tsVPFZRBMwRy6Jjj7jKdwJ/?format=html&lang=pt"
+   },
+   {
+    "rotulo": "Redes (UNISC) · A REURB na Primeira Légua Patrimonial de Belém (2026) ↗",
+    "url": "https://seer.unisc.br/index.php/redes/article/view/18480/12835"
+   },
+   {
+    "rotulo": "Agência Belém · Regularização patrimonial na CODEM (03.03.2017) ↗",
+    "url": "https://agenciabelem.com.br/Noticia/143568"
+   }
+  ],
+  "base_legal": [
+   "**Constituição Federal**, art. 20, VII (terrenos de marinha da União)",
+   "**Decreto estadual 766/1899** (Segunda Légua Patrimonial)",
+   "**Decreto-Lei 9.760/1946** e **Decreto-Lei 2.398/1987** (terrenos de marinha: taxa de ocupação, foro e laudêmio)",
+   "**Código Civil**, art. 2.038 (aforamentos existentes)",
+   "**Lei Municipal de Belém 6.795/1970** (CODEM) e **Lei Municipal 9.733/2022** (REURB no patrimônio municipal)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-codem-aforamento-belem.html",
+   "rotulo": "CODEM e aforamento em Belém",
+   "texto": "Terreno aforado ou em área de marinha: certidões, resgate, inventário e transferência na CODEM e na SPU."
+  },
+  "data_publicacao": "2026-12-28"
  }
 ]

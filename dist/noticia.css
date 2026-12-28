@@ -96,3 +96,6 @@ mark.kw { padding: .05em .25em; color: inherit; background: linear-gradient(tran
 .art-area .art-area-sub { margin-top: .4em; color: #5d6c7a; font-size: 15px; }
 .art-area p + p { margin-top: .35em; }
 .art-area .art-area-sub a { font: inherit; text-decoration: underline; }
+.art-figure { margin: 2em 0; }
+.art-figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid #d7e1ea; }
+.art-figure figcaption { margin-top: .6em; font-size: .85em; color: #5a6b7c; line-height: 1.45; }
