@@ -12625,5 +12625,65 @@
     "url": "https://conjur.com.br/2026-dez-09/ressarcimento-de-taxa-condominial-antecipada-submete-se-a-prazo-de-10-anos/"
    }
   ]
+ },
+ {
+  "slug": "stj-segunda-turma-usucapiao-estado-adjudicacao-trabalhista-competencia-justica-estadual-resp-1732024",
+  "titulo": "STJ: Justiça estadual pode julgar usucapião de terreno ocupado pelo Estado mesmo após adjudicação trabalhista.",
+  "titulo_seo": "Usucapião após adjudicação trabalhista (STJ)",
+  "subtitulo": "A Segunda Turma devolveu à Justiça do Rio Grande do Norte a ação em que o Estado pede a propriedade de um terreno que ocupa desde os anos 1980 e que foi adjudicado a um sindicato.",
+  "descricao": "Para a Segunda Turma do STJ, examinar posse e propriedade de imóvel ocupado pelo Poder Público não viola a coisa julgada trabalhista.",
+  "orgao": "STJ",
+  "area": "Usucapião",
+  "data_publicacao": "2026-11-29",
+  "imagem": "ilustracao-usucapiao.svg",
+  "imagem_alt": "Ilustração de uma ampulheta sobre um terreno, representando o tempo de posse na usucapião",
+  "resumo": [
+   "A Segunda Turma do STJ decidiu que cabe à ==Justiça estadual== julgar ação sobre posse ou propriedade de imóvel ocupado pelo Poder Público, mesmo que o bem tenha sido transferido a terceiros em execução trabalhista.",
+   "O Estado do Rio Grande do Norte pede usucapião de terreno que ocupa desde a década de 1980 e que foi adjudicado a um sindicato.",
+   "O TJRN havia extinguido o processo por entender que decidir a favor do Estado poderia contrariar a decisão trabalhista definitiva.",
+   "O STJ **resolveu apenas a questão da competência**: o pedido de usucapião e a eventual indenização ainda serão analisados pela Justiça estadual."
+  ],
+  "aconteceu": [
+   "O terreno pertencia a uma companhia de processamento de dados do Rio Grande do Norte e chegou a ser declarado de utilidade pública, para fins de desapropriação, por decreto estadual. Segundo a notícia, o Estado pagou a indenização à companhia, mas o decreto foi depois revogado, quando o Poder Público já ocupava a área e executava obras de finalidade social.",
+   "Mais tarde, o imóvel foi **adjudicado a um sindicato de servidores públicos** em uma execução trabalhista. O Estado, então, ajuizou ação de **usucapião**, alegando exercer a posse do terreno havia décadas. O Tribunal de Justiça do Rio Grande do Norte (TJRN) manteve a extinção do processo sem julgamento do mérito, por entender que uma decisão favorável ao Estado poderia contrariar a decisão trabalhista que já transferira o bem."
+  ],
+  "decisao_titulo": "O que o STJ decidiu",
+  "decisao": [
+   "A Segunda Turma entendeu que ==ações sobre a posse ou a propriedade de imóveis ocupados pelo Poder Público== devem ser julgadas pela Justiça estadual, ainda que o bem tenha sido transferido a terceiros na execução trabalhista. Prevaleceu o voto-vista do ministro **Afrânio Vilela**, acompanhado pelo relator, ministro **Teodoro Silva Santos**.",
+   "Para o ministro Afrânio, o juízo estadual pode decidir sobre o domínio e a posse sem desconstituir a adjudicação, e eventuais efeitos práticos conflitantes entre as decisões não configuram violação à coisa julgada trabalhista.",
+   "Caberá à Justiça estadual verificar se é possível reverter a ocupação ou se a incorporação do terreno ao patrimônio público caracteriza **desapropriação indireta**, hipótese que pode gerar indenização. Segundo a notícia, se houver crédito trabalhista a satisfazer, a Justiça do Trabalho deve informar o valor ao juízo estadual, para que reserve a quantia correspondente."
+  ],
+  "entrelinhas_titulo": "Nas entrelinhas",
+  "entrelinhas": [
+   "**O conflito de fundo** envolve duas decisões que podem apontar para lados opostos: a trabalhista, que destinou o terreno a um credor, e o interesse do Estado, que ocupa a área há décadas e nela fez obras de finalidade social.",
+   "**Quem decide o quê.** O STJ não disse quem é o dono do terreno. Definiu que a análise de posse, propriedade e eventual desapropriação indireta cabe à Justiça comum estadual, e não à Justiça do Trabalho.",
+   "**Os limites da decisão** são claros: a usucapião não foi reconhecida, e a notícia não informa se a Turma decidiu de forma unânime nem a data do julgamento. A discussão sobre o mérito e sobre o destino de eventual indenização ainda será feita na origem.",
+   "**Efeito prático:** a decisão indica que a adjudicação em execução trabalhista não fecha, por si só, a porta da Justiça estadual para quem alega posse antiga do imóvel, sobretudo quando há ocupação pelo Poder Público. Cada caso depende dos fatos e da prova."
+  ],
+  "sintese": "Em uma frase: **para a Segunda Turma do STJ, a Justiça estadual pode analisar a usucapião de imóvel ocupado pelo Estado e adjudicado em execução trabalhista, sem violar a coisa julgada trabalhista.**",
+  "dados": [
+   [
+    "Tribunal",
+    "Superior Tribunal de Justiça · Segunda Turma"
+   ],
+   [
+    "Relator",
+    "Ministro Teodoro Silva Santos (voto-vista do ministro Afrânio Vilela prevaleceu)"
+   ],
+   [
+    "Processo",
+    "REsp 1.732.024"
+   ],
+   [
+    "Divulgação pela fonte",
+    "29 de novembro de 2026 (Migalhas)"
+   ]
+  ],
+  "fontes": [
+   {
+    "rotulo": "Migalhas ↗",
+    "url": "https://www.migalhas.com.br/quentes/469149/stj-justica-estadual-pode-julgar-usucapiao-mesmo-apos-adjudicacao-trabalhista"
+   }
+  ]
  }
 ]

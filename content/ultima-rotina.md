@@ -1,18 +1,18 @@
-# Última rotina — 2026-12-27 10:07 UTC
+# Última rotina — 2026-12-29 10:06 UTC
 
 ## Publicado (1)
-- Ressarcimento de taxas condominiais antecipadas por garantidora prescreve em dez anos (12ª Vara Cível de Curitiba, decisão interlocutória) — `tj-pr-12-vara-civel-curitiba-cobranca-garantida-condominio-ressarcimento-prazo-dez-anos-acordo-prescricao` — ConJur https://conjur.com.br/2026-dez-09/ressarcimento-de-taxa-condominial-antecipada-submete-se-a-prazo-de-10-anos/
+- STJ: Justiça estadual pode julgar usucapião de terreno ocupado pelo Estado mesmo após adjudicação trabalhista — `stj-segunda-turma-usucapiao-estado-adjudicacao-trabalhista-competencia-justica-estadual-resp-1732024` — Migalhas https://www.migalhas.com.br/quentes/469149/stj-justica-estadual-pode-julgar-usucapiao-mesmo-apos-adjudicacao-trabalhista
 
 ## Descartados
-- Já publicados: ConJur ITBI/imunidade (16/12), Airbnb Tema 1.443 adiado, STJ área de risco DF, bem de família sem residência, FIDC/condomínio, TJ-RJ temporada, despejo escritório, desapropriação, doação/fraude (vários).
-- Migalhas 2/12 (Tema 1.254, habilitação de herdeiros): execuções contra a Fazenda Pública, pouca ligação com imóveis/família.
-- Informativo STJ 914 (nua-propriedade/bem de família, fraude à execução fiscal por doação de sócia, juros compensatórios): texto bruto do Informativo não carregou (consulta devolve "nenhum item"); sem leitura da fonte, não publicado.
-- IBDFAM (TJSC pensão a ex-marido, 18/12; TJGO união estável): não lidos por completo/ já tratados; IRIB/ANOREG/TJPA: nada novo no período.
+- Já publicados: STJ imóvel submerso por hidrelétrica; todas as ementas do IRIB de 15–23/12; Airbnb/Tema 1.443; ConJur dezembro (TJ-RJ, propter rem, ITBI).
+- ConJur 25 e 28/12 (Tema 1.443, segurança em aluguel de curta temporada): artigos de análise, não notícia de decisão.
+- Informativos STJ 912–914 (bem de família, atraso na entrega, penhora de nua-propriedade): o texto bruto não carregou (a consulta devolve a página sem conteúdo); sem leitura da fonte, não publicados.
+- IBDFAM (CNJ Política de Cuidados; TJSC pensão a ex-marido): fora do escopo/já tratado. TJPA/CNJ/ANOREG: nada recente de 2026.
 
 ## Fontes consultadas
-ConJur, Migalhas, STJ (notícias e Informativos), IBDFAM, IRIB, ANOREG, TJPA, STF (buscas).
+STJ, Migalhas, ConJur, IRIB, IBDFAM, ANOREG, TJPA, CNJ (buscas e páginas iniciais).
 
 ## Atenção do dono
-- Meta de 5 não atingida (1): recesso forense (20/12 a 6/01) e muitas pautas já cobertas.
-- Notícia publicada é decisão de primeira instância e interlocutória; baseada só na matéria da ConJur (sentença não lida). Fonte não informa recurso.
+- Meta de 5 não atingida (1): recesso forense e pouca novidade ainda não publicada.
+- A notícia se baseia só na matéria do Migalhas (acórdão não lido). A fonte não informa data do julgamento nem se foi unânime; isso foi dito no texto.
 - "Nas entrelinhas" é interpretação editorial.
