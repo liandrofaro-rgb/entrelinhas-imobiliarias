@@ -36,7 +36,36 @@ def urls_para_inspecionar():
         itens.append((loc, mod))
     fixas = [l for l, _ in itens if '/noticia-' not in l]
     noticias = sorted([x for x in itens if '/noticia-' in x[0]], key=lambda x: x[1], reverse=True)[:20]
-    return fixas + [l for l, _ in noticias]
+    recentes = [l for l, _ in noticias]
+    do_cluster = [l for l, _ in itens if '/noticia-' in l and no_cluster('usucapiao', l) and l not in recentes]  # notícias do tema, todas
+    return fixas + recentes + do_cluster
+
+
+# Clusters de assunto (mapa de autoridade). Cada um junta as páginas do tema para medir o assunto inteiro, não a peça.
+CLUSTERS = {
+    'usucapiao': {'trecho': 'usucap', 'paginas': ['advogado-usucapiao-belem.html', 'artigo-documentos-e-provas-para-usucapiao.html',
+                  'artigo-moro-ha-40-anos-no-imovel-tenho-algum-direito.html', 'artigo-legitimacao-fundiaria-x-usucapiao.html',
+                  'artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html', 'noticia-recibo-compra-venda-justo-titulo.html']},
+}
+
+
+def no_cluster(nome, url):
+    c = CLUSTERS[nome]
+    return c['trecho'] in url or url.rsplit('/', 1)[-1] in c['paginas']
+
+
+def resumo_clusters(g):
+    out = {}
+    for nome, c in CLUSTERS.items():
+        pags = [p for p in g.get('paginas', []) if no_cluster(nome, p.get('page', ''))]
+        cons = [q for q in g.get('consultas', []) if c['trecho'] in (q.get('query') or '').replace('ã', 'a')]
+        insp = g.get('inspecao', {})
+        nao = [x['url'] for x in insp.get('nao_indexadas', []) if no_cluster(nome, x['url'])]
+        sim = [u for u in insp.get('indexadas_urls', []) if no_cluster(nome, u)]
+        out[nome] = {'impressoes': sum(p['impressoes'] for p in pags), 'cliques': sum(p['cliques'] for p in pags),
+                     'paginas_com_impressao': len(pags), 'consultas': cons[:20],
+                     'indexadas': len(sim), 'nao_indexadas': nao}
+    return out
 
 
 # ---------------- Google Search Console ----------------
@@ -78,7 +107,7 @@ def google():
         out['erro_sitemaps'] = str(e)[:300]
 
     inspec, nao, erros = 0, [], 0
-    indexadas = 0
+    indexadas, indexadas_urls = 0, []
     for url in urls_para_inspecionar():
         try:
             r = s.post('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect',
@@ -86,13 +115,14 @@ def google():
             r.raise_for_status()
             idx = r.json().get('inspectionResult', {}).get('indexStatusResult', {})
             inspec += 1
-            if idx.get('verdict') == 'PASS': indexadas += 1
+            if idx.get('verdict') == 'PASS': indexadas += 1; indexadas_urls.append(url)
             else: nao.append({'url': url, 'situacao': idx.get('coverageState'), 'ultima_visita': idx.get('lastCrawlTime')})
         except Exception as e:
             erros += 1
             if erros == 1: out['erro_inspecao'] = str(e)[:300]
             if erros >= 5: break
-    out['inspecao'] = {'verificadas': inspec, 'indexadas': indexadas, 'nao_indexadas': nao}
+    out['inspecao'] = {'verificadas': inspec, 'indexadas': indexadas, 'nao_indexadas': nao, 'indexadas_urls': indexadas_urls}
+    out['clusters'] = resumo_clusters(out)
     return out
 
 
