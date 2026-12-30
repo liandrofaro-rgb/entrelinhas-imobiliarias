@@ -43,22 +43,37 @@ def urls_para_inspecionar():
 
 # Clusters de assunto (mapa de autoridade). Cada um junta as páginas do tema para medir o assunto inteiro, não a peça.
 CLUSTERS = {
-    'usucapiao': {'trecho': 'usucap', 'paginas': ['advogado-usucapiao-belem.html', 'artigo-documentos-e-provas-para-usucapiao.html',
+    'usucapiao': {'trechos': ['usucap'], 'paginas': ['advogado-usucapiao-belem.html', 'artigo-documentos-e-provas-para-usucapiao.html',
                   'artigo-moro-ha-40-anos-no-imovel-tenho-algum-direito.html', 'artigo-legitimacao-fundiaria-x-usucapiao.html',
                   'artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html', 'noticia-recibo-compra-venda-justo-titulo.html']},
+    'terreno_belem': {'trechos': ['marinha', 'codem', 'legua', 'laudemio', 'spu', 'aforamento', 'foreiro'],
+                      'paginas': ['advogado-terreno-de-marinha-belem.html', 'advogado-codem-aforamento-belem.html']},
+    'heranca': {'trechos': ['inventario', 'heranca', 'herdeiro', 'itcmd', 'itcd', 'colacao', 'doacao'],
+                'paginas': ['advogado-inventario-belem.html', 'advogado-planejamento-patrimonial-belem.html',
+                            'artigo-cohab-quitacao-morte-mutuario.html']},
+    'compra_venda': {'trechos': ['matricula', 'escritura', 'gaveta', 'adjudicacao', 'itbi', 'habite'],
+                     'paginas': ['advogado-contratos-imobiliarios-belem.html', 'artigo-comprar-imovel-divida-do-antigo-dono-risco-certidoes.html',
+                                 'artigo-vender-imovel-2027-pessoa-fisica-paga-ibs-cbs.html']},
+    'aluguel_condominio': {'trechos': ['aluguel', 'locacao', 'despejo', 'inquilino', 'condominio', 'airbnb'],
+                           'paginas': ['advogado-condominio-locacao-belem.html']},
 }
+
+
+def _sem_acento(t):
+    import unicodedata
+    return ''.join(ch for ch in unicodedata.normalize('NFD', (t or '').lower()) if unicodedata.category(ch) != 'Mn')
 
 
 def no_cluster(nome, url):
     c = CLUSTERS[nome]
-    return c['trecho'] in url or url.rsplit('/', 1)[-1] in c['paginas']
+    return any(t in url for t in c['trechos']) or url.rsplit('/', 1)[-1] in c['paginas']
 
 
 def resumo_clusters(g):
     out = {}
     for nome, c in CLUSTERS.items():
         pags = [p for p in g.get('paginas', []) if no_cluster(nome, p.get('page', ''))]
-        cons = [q for q in g.get('consultas', []) if c['trecho'] in (q.get('query') or '').replace('ã', 'a')]
+        cons = [q for q in g.get('consultas', []) if any(t in _sem_acento(q.get('query')) for t in c['trechos'])]
         insp = g.get('inspecao', {})
         nao = [x['url'] for x in insp.get('nao_indexadas', []) if no_cluster(nome, x['url'])]
         sim = [u for u in insp.get('indexadas_urls', []) if no_cluster(nome, u)]

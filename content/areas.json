@@ -183,6 +183,10 @@
   ],
   "pilares": [
    [
+    "1ª e 2ª Légua de Belém: mapa, bairros e se o terreno é da União ou da Prefeitura",
+    "artigo-primeira-e-segunda-legua-patrimonial-belem-mapa-bairros.html"
+   ],
+   [
     "Terreno de marinha em Belém: a régua é a maré de 1831",
     "artigo-terreno-de-marinha-belem-regua-1831.html"
    ]
@@ -205,11 +209,15 @@
     "artigo-isencao-taxa-de-ocupacao-spu.html"
    ],
    [
+    "Terreno de marinha não dá usucapião: por que, e quais são os caminhos para regularizar o imóvel da União.",
+    "artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html"
+   ],
+   [
     "TJSP: impugnação da União por terreno de marinha impede usucapião extrajudicial no cartório.",
     "noticia-tjsp-usucapiao-extrajudicial-uniao-terreno-marinha-impugnacao.html"
    ]
   ],
-  "leia_total": 6,
+  "leia_total": 7,
   "palavras": [
    "marinha",
    "spu",
@@ -290,12 +298,12 @@
   ],
   "pilares": [
    [
-    "Terreno de marinha em Belém: a régua é a maré de 1831",
-    "artigo-terreno-de-marinha-belem-regua-1831.html"
+    "1ª e 2ª Légua de Belém: mapa, bairros e se o terreno é da União ou da Prefeitura",
+    "artigo-primeira-e-segunda-legua-patrimonial-belem-mapa-bairros.html"
    ],
    [
-    "Regularização de imóvel em Belém",
-    "regularizacao-imovel.html"
+    "Terreno de marinha em Belém: a régua é a maré de 1831",
+    "artigo-terreno-de-marinha-belem-regua-1831.html"
    ]
   ],
   "leia_fixos": [
@@ -306,6 +314,10 @@
    [
     "Laudêmio municipal em Belém: quem vende terreno aforado paga 2,5% à prefeitura, e o resgate do foro é o caminho para encerrar a cobrança.",
     "artigo-laudemio-municipal-codem-belem.html"
+   ],
+   [
+    "Terreno de marinha pode ser vendido? Pode, mas o vendedor paga o laudêmio à União e a escritura depende da CAT da SPU.",
+    "artigo-terreno-de-marinha-venda-laudemio-cat.html"
    ]
   ],
   "leia_total": 4,
@@ -611,7 +623,12 @@
    "Código de Processo Civil, arts. 610 e 611",
    "Resolução CNJ 35/2007, com as alterações da Resolução CNJ 571/2024"
   ],
-  "pilares": [],
+  "pilares": [
+   [
+    "Inventário em cartório ou na Justiça: qual cabe, prazo e custo",
+    "artigo-inventario-cartorio-ou-justica-prazo-menor.html"
+   ]
+  ],
   "leia_fixos": [
    [
     "Inventário em cartório sem pagar o ITCMD antes: o imposto saiu da frente da escritura, mas não saiu da conta.",
@@ -626,12 +643,16 @@
     "artigo-imovel-sem-escritura-inventario.html"
    ],
    [
-    "Inventário em cartório ou na Justiça: qual cabe, quanto tempo leva e o que muda quando há herdeiro menor.",
-    "artigo-inventario-cartorio-ou-justica-prazo-menor.html"
-   ],
-   [
     "Imóvel “vendido” aos netos sem pagamento volta para o inventário: o nome da escritura não decide.",
     "artigo-imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario.html"
+   ],
+   [
+    "Doação com usufruto paga imposto? No Pará, sim: o ITCD vai de 2% a 4%, e o usufruto tem regra própria de cálculo.",
+    "artigo-doacao-com-usufruto-paga-imposto-itcmd-para.html"
+   ],
+   [
+    "Herdeiro pode usucapir o imóvel da família: o que decide é a posse exclusiva, e não o parentesco.",
+    "artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html"
    ],
    [
     "TJDFT: averbação de viuvez em imóvel doado ao casal exige comprovar o ITCMD ou a não incidência.",
@@ -650,7 +671,7 @@
     "noticia-tjrs-vigesima-camara-indisponibilidade-cnib-herdeiro-registro-parcial-escritura-inventario.html"
    ]
   ],
-  "leia_total": 9,
+  "leia_total": 10,
   "palavras": [
    "inventár",
    "herança",
@@ -1383,18 +1404,30 @@
   ],
   "pilares": [
    [
+    "Matrícula e escritura: qual a diferença e quem é o dono",
+    "artigo-matricula-do-imovel-e-escritura-diferenca.html"
+   ],
+   [
     "Contrato de gaveta vale, mas não faz o comprador dono",
     "artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html"
    ]
   ],
   "leia_fixos": [
    [
-    "Matrícula do imóvel é a mesma coisa que escritura? Não: a escritura é o documento do negócio, e a matrícula é o registro que mostra quem é o dono.",
-    "artigo-matricula-do-imovel-e-escritura-diferenca.html"
-   ],
-   [
     "TJRS: registro de escritura de compra e venda não pode ser barrado por falta de CND tributária.",
     "noticia-tjrs-vigesima-camara-cnd-tributaria-registro-escritura-compra-venda-sancao-politica-lajeado.html"
+   ],
+   [
+    "Comprar imóvel com dívida do antigo dono: quando o comprador pode perder o imóvel e quais certidões pedir.",
+    "artigo-comprar-imovel-divida-do-antigo-dono-risco-certidoes.html"
+   ],
+   [
+    "Vender imóvel em 2027: a maioria das pessoas físicas não paga IBS e CBS, mas há exceções.",
+    "artigo-vender-imovel-2027-pessoa-fisica-paga-ibs-cbs.html"
+   ],
+   [
+    "ITBI em Belém: o imposto é calculado sobre o valor de mercado, e o imóvel levado ao capital da empresa tem regra própria.",
+    "artigo-itbi-belem-base-de-calculo-e-capital-da-empresa.html"
    ],
    [
     "Juíza de Cotia reconhece usucapião extraordinária de terreno herdado de compromisso de compra e venda de 1992.",
@@ -1409,7 +1442,7 @@
     "advogado-contrato-de-gaveta-belem.html"
    ]
   ],
-  "leia_total": 6,
+  "leia_total": 9,
   "palavras": [
    "compra e venda",
    "arras",
