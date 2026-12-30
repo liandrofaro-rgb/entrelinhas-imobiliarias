@@ -343,8 +343,8 @@
    }
   ],
   "leitura": {
-   "texto": "Prazos das modalidades de usucapião",
-   "arquivo": "artigo-usucapiao-quanto-tempo-prazos.html"
+   "texto": "Usucapião familiar: quando quem ficou na casa fica com o imóvel inteiro.",
+   "arquivo": "artigo-usucapiao-familiar-abandono-do-lar-dois-anos.html"
   }
  },
  {
@@ -413,8 +413,8 @@
    "A usucapião ordinária está no **art. 1.242 do Código Civil**, que exige posse com justo título e boa-fé, além do prazo legal."
   ],
   "leitura": {
-   "texto": "Posse, justo título e requisitos da usucapião",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Comprei com recibo ou contrato de gaveta: dá usucapião, e em quanto tempo?",
+   "arquivo": "artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html"
   }
  },
  {
@@ -1079,8 +1079,8 @@
    ]
   ],
   "leitura": {
-   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Usucapião em 2026: o que os tribunais decidiram.",
+   "arquivo": "artigo-usucapiao-tempo-nao-faz-dono.html"
   }
  },
  {
@@ -1927,7 +1927,11 @@
     "rotulo": "ConJur ↗",
     "url": "https://conjur.com.br/2026-out-14/stj-avalia-se-cabe-usucapiao-de-nome-de-dominio-na-internet/"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Usucapião em 2026: o que os tribunais decidiram.",
+   "arquivo": "artigo-usucapiao-tempo-nao-faz-dono.html"
+  }
  },
  {
   "slug": "stj-uniao-estavel-idoso-regime-bens-tema-1236-nao-retroage",
@@ -2813,8 +2817,8 @@
    }
   ],
   "leitura": {
-   "texto": "Como avaliar a origem do imóvel antes da usucapião",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Imóvel público, da COHAB ou em terreno de marinha dá usucapião?",
+   "arquivo": "artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html"
   }
  },
  {
@@ -3822,8 +3826,8 @@
    }
   ],
   "leitura": {
-   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Imóvel público, da COHAB ou em terreno de marinha dá usucapião?",
+   "arquivo": "artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html"
   }
  },
  {
@@ -5154,8 +5158,8 @@
    }
   ],
   "leitura": {
-   "texto": "Por que o tempo de posse, sozinho, não basta",
-   "arquivo": "artigo-usucapiao-tempo-nao-faz-dono.html"
+   "texto": "Comprei com recibo ou contrato de gaveta: dá usucapião, e em quanto tempo?",
+   "arquivo": "artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html"
   }
  },
  {
@@ -6327,8 +6331,8 @@
    }
   ],
   "leitura": {
-   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Imóvel público, da COHAB ou em terreno de marinha dá usucapião?",
+   "arquivo": "artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html"
   }
  },
  {
@@ -6604,8 +6608,8 @@
    }
   ],
   "leitura": {
-   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Imóvel público, da COHAB ou em terreno de marinha dá usucapião?",
+   "arquivo": "artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html"
   }
  },
  {
@@ -9373,8 +9377,8 @@
    }
   ],
   "leitura": {
-   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Usucapião em 2026: o que os tribunais decidiram.",
+   "arquivo": "artigo-usucapiao-tempo-nao-faz-dono.html"
   }
  },
  {
@@ -11097,8 +11101,8 @@
    }
   ],
   "leitura": {
-   "texto": "Requisitos e provas da usucapião",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Terreno sem matrícula ou em loteamento irregular dá usucapião?",
+   "arquivo": "artigo-usucapiao-terreno-sem-matricula-loteamento-irregular.html"
   }
  },
  {
@@ -11440,8 +11444,8 @@
    }
   ],
   "leitura": {
-   "texto": "Quando cabe e quando não cabe usucapião de imóveis",
-   "arquivo": "artigo-usucapiao-quando-cabe.html"
+   "texto": "Terreno sem matrícula ou em loteamento irregular dá usucapião?",
+   "arquivo": "artigo-usucapiao-terreno-sem-matricula-loteamento-irregular.html"
   }
  },
  {
@@ -12684,6 +12688,10 @@
     "rotulo": "Migalhas ↗",
     "url": "https://www.migalhas.com.br/quentes/469149/stj-justica-estadual-pode-julgar-usucapiao-mesmo-apos-adjudicacao-trabalhista"
    }
-  ]
+  ],
+  "leitura": {
+   "texto": "Usucapião em 2026: o que os tribunais decidiram.",
+   "arquivo": "artigo-usucapiao-tempo-nao-faz-dono.html"
+  }
  }
 ]
