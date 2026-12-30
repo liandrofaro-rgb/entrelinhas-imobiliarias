@@ -417,7 +417,7 @@
  {
   "slug": "advogado-usucapiao-belem",
   "area": "Usucapião",
-  "titulo_seo": "Advogado de Usucapião em Belém: Cartório ou Justiça",
+  "titulo_seo": "Advogado de Usucapião em Belém e no Pará",
   "descricao": "Usucapião em Belém: modalidades, prazos, usucapião em cartório (extrajudicial) ou na Justiça, documentos e provas da posse. Advogado em Belém.",
   "kicker": "Usucapião em Belém",
   "h1": "Mora no imóvel há anos e ele não está no seu nome? A <mark class=\"sb-mark\">usucapião</mark> pode resolver.",
@@ -485,45 +485,53 @@
   ],
   "pilares": [
    [
-    "Usucapião: quando cabe, quando não cabe e como pedir",
+    "Usucapião: guia completo, de quando cabe a como pedir",
     "artigo-usucapiao-quando-cabe.html"
+   ],
+   [
+    "Usucapião em 2026: o que os tribunais decidiram",
+    "artigo-usucapiao-tempo-nao-faz-dono.html"
    ]
   ],
   "leia_fixos": [
    [
-    "Invadiram meu terreno: o que fazer logo, e por que agir antes de um ano e um dia muda o processo.",
-    "artigo-invasao-terreno-o-que-fazer.html"
-   ],
-   [
     "Quanto tempo morando na casa dá direito à usucapião? De 2 a 15 anos, conforme a modalidade.",
     "artigo-usucapiao-quanto-tempo-prazos.html"
+   ],
+   [
+    "Documentos para usucapião: o que juntar, o que vale depois de muitos anos e o que não fazer antes de pedir.",
+    "artigo-documentos-e-provas-para-usucapiao.html"
    ],
    [
     "Herdeiro pode usucapir o imóvel da família: o que decide é a posse exclusiva, e não o parentesco.",
     "artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html"
    ],
    [
+    "Comprei com recibo ou contrato de gaveta: dá usucapião, e o papel pode encurtar o prazo para 10 anos.",
+    "artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html"
+   ],
+   [
+    "Imóvel público, da COHAB ou em terreno de marinha: por que não dá usucapião e quais são os outros caminhos.",
+    "artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html"
+   ],
+   [
     "Usucapião no cartório ou na Justiça: a escolha depende menos do prazo e mais de quem pode discordar.",
     "artigo-usucapiao-cartorio-ou-justica-quem-pode-discordar.html"
    ],
    [
-    "Juíza de Cotia reconhece usucapião extraordinária de terreno herdado de compromisso de compra e venda de 1992.",
-    "noticia-tjsp-cotia-usucapiao-extraordinaria-terreno-irmao-falecido-compromisso-compra-venda-1992.html"
-   ],
-   [
-    "STJ afasta usucapião em área de inflamáveis no DF ocupada há mais de 20 anos.",
-    "noticia-stj-terceira-turma-usucapiao-afastada-setor-inflamaveis-sul-df-area-risco-resp-2102586.html"
-   ],
-   [
-    "Usucapião em cartório: quanto tempo demora e quanto custa? A lei fixa prazos de 15 dias por etapa, e no Pará o custo soma ata notarial, taxas do registro e o trabalho técnico.",
+    "Usucapião em cartório: quanto tempo demora e quanto custa no Pará.",
     "artigo-usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa.html"
    ],
    [
-    "TJPI: usucapião individual não vale em área transferida ao município por regularização fundiária coletiva.",
-    "noticia-tjpi-usucapiao-individual-area-reurb-transferida-municipio-parnaiba-bem-publico.html"
+    "Usucapião familiar: quando quem ficou na casa após a separação fica com o imóvel inteiro.",
+    "artigo-usucapiao-familiar-abandono-do-lar-dois-anos.html"
+   ],
+   [
+    "O dono apareceu e contestou a usucapião: o que interrompe o prazo e o que não interrompe.",
+    "artigo-usucapiao-contestada-o-dono-apareceu.html"
    ]
   ],
-  "leia_total": 9,
+  "leia_total": 11,
   "palavras": [
    "usucapi",
    "posse"

@@ -1,92 +1,112 @@
 [
  {
   "slug": "usucapiao-tempo-nao-faz-dono",
-  "titulo": "O tempo não faz ninguém dono: o que decisões recentes do STJ mostram sobre a usucapião.",
-  "titulo_seo": "Usucapião: o tempo não faz ninguém dono (STJ)",
-  "subtitulo": "Quatro julgamentos de 2026 indicam que a usucapião deixou de premiar quem mora há anos e passou a exigir prova de como o imóvel é ocupado.",
-  "descricao": "Análise de quatro decisões de 2026 do STJ que mostram a usucapião como prova de comportamento de dono, e não como prêmio pelo tempo de moradia.",
+  "titulo": "Usucapião em 2026: o que os tribunais decidiram, e por que o tempo, sozinho, não faz ninguém dono.",
+  "titulo_seo": "Usucapião em 2026: o que os tribunais decidiram",
+  "subtitulo": "Não houve uma nova lei de usucapião em 2026. As mudanças vieram das decisões: mais rigor com quem mora de favor e com área pública, mais flexibilidade com recibo, matrícula e loteamento irregular.",
+  "descricao": "Usucapião em 2026: as decisões do STJ e dos tribunais sobre família, bem público, recibo, matrícula e loteamento irregular, e o que elas mudam na prática.",
   "area": "Usucapião",
   "formato": "analise",
   "data_publicacao": "2026-10-15",
   "relacionadas": [
-   "usucapiao-imovel-herdado-filha",
-   "usucapiao-area-preservacao-permanente",
-   "usucapiao-familiar-limite-250-m2",
-   "recibo-compra-venda-justo-titulo"
+   "recibo-compra-venda-justo-titulo",
+   "stj-terceira-turma-usucapiao-matricula-individualizada-desnecessaria-aresp-3026652-df",
+   "stj-terceira-turma-usucapiao-area-submersa-reservatorio-lajeado-bem-publico",
+   "usucapiao-familiar-limite-250-m2"
   ],
   "base_legal": [
-   "**Código Civil**, art. 1.238 (usucapião extraordinária e intenção de agir como dono), art. 1.240-A (usucapião familiar, limite de 250 m²) e art. 1.242 (usucapião ordinária)",
-   "**Código Florestal**, arts. 7º e 8º (áreas de preservação permanente), conforme citados pelo STJ"
+   "**Código Civil**, arts. 1.208, 1.238, 1.240-A e 1.242 (posse, extraordinária, familiar e ordinária)",
+   "**Constituição Federal**, arts. 183, § 3º, e 191 (imóveis públicos)",
+   "**Código Florestal**, arts. 7º e 8º (áreas de preservação permanente)"
   ],
   "fontes": [
    {
-    "rotulo": "STJ · ocupação por herdeiro, notícia de 30/9/2026 ↗",
+    "rotulo": "STJ · ocupação por herdeiro (30/09/2026) ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30092026-Ocupacao-prolongada-de-imovel-por-herdeiro-nao-basta-para-usucapiao.aspx"
    },
    {
-    "rotulo": "STJ · usucapião em APP, notícia de 6/2/2026 ↗",
+    "rotulo": "STJ · usucapião em APP (06/02/2026) ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06022026-Para-Terceira-Turma--lei-impede-usucapiao-de-imovel-situado-em-area-de-preservacao-permanente.aspx"
    },
    {
-    "rotulo": "STJ · usucapião familiar e limite de 250 m², notícia de 30/6/2026 ↗",
+    "rotulo": "STJ · usucapião familiar e limite de 250 m² (30/06/2026) ↗",
     "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/30062026-quarta-turma-afasta-usucapiao-familiar-sobre-parte-de-imovel-com-area-total-superior-a-250-m%C2%B2.aspx"
    },
    {
-    "rotulo": "STJ · recibo como justo título, notícia de 24/4/2026 ↗",
+    "rotulo": "STJ · recibo como justo título (24/04/2026) ↗",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24042026-Recibo-de-compra-e-venda-do-imovel-pode-servir-como-justo-titulo-em-acao-de-usucapiao-ordinaria.aspx"
+   },
+   {
+    "rotulo": "IRIB · STJ, AREsp 3.026.652 ↗",
+    "url": "https://www.irib.org.br/usucapiao-matricula-individualizada-desnecessidade/"
+   },
+   {
+    "rotulo": "Migalhas · área submersa (10/11/2026) ↗",
+    "url": "https://www.migalhas.com.br/quentes/468287/3-turma-do-stj-nega-usucapiao-de-terreno-submerso"
+   },
+   {
+    "rotulo": "Migalhas · área de risco no DF (01/12/2026) ↗",
+    "url": "https://www.migalhas.com.br/quentes/469634/stj-autoriza-retomada-de-area-de-risco-ocupada-por-familias-ha-20-anos-no-df"
    }
   ],
   "abertura": [
-   "“Moro aqui há mais de vinte anos, então o imóvel é meu.” A frase está entre as crenças mais repetidas do direito imobiliário brasileiro, e é incompleta. Quem ocupa um imóvel por muito tempo pode, de fato, adquiri-lo por usucapião. Mas o tempo, sozinho, não faz ninguém dono.",
-   "Quatro decisões do Superior Tribunal de Justiça (STJ) divulgadas em 2026, lidas em conjunto e detalhadas ao longo deste texto, mostram por quê. Elas desenham uma linha clara: a usucapião não é um prêmio pela duração da moradia, e sim o reconhecimento de quem sempre se comportou como proprietário. O que o tribunal examina primeiro não é o calendário, e sim a pergunta que vem antes dele: como esse imóvel foi ocupado?"
+   "“Moro aqui há mais de vinte anos, então o imóvel é meu.” A frase está entre as crenças mais repetidas do direito imobiliário brasileiro, e é incompleta. O tempo é só uma das condições da usucapião, e as decisões de 2026 mostram, caso a caso, quais são as outras.",
+   "Quem procura por uma \"nova lei de usucapião\" em 2026 não vai encontrar uma lei que tenha mudado os prazos ou os requisitos do Código Civil. O que mudou foi a forma como os tribunais aplicam as regras antigas. Este texto reúne as decisões mais relevantes do ano e é atualizado quando surgem outras. O [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html) explica os requisitos de cada modalidade."
   ],
   "secoes": [
    {
-    "titulo": "Por que o tempo parece suficiente, e não é",
+    "titulo": "Família: morar com permissão não conta prazo",
     "paragrafos": [
-     "A crença tem origem compreensível. A [usucapião](/advogado-usucapiao-belem.html) existe para dar segurança a quem ocupa um imóvel por longos períodos, e a lei fixa prazos que variam conforme o tipo de usucapião. Como o prazo é o requisito mais fácil de enxergar, acabou virando, na cabeça de muita gente, o único.",
-     "Na prática, o prazo é só uma das condições. A posse precisa ser exercida **como dono**, de forma contínua e sem oposição, sobre um bem que a lei permita usucapir. A diferença entre posse e simples detenção é central: quem usa o imóvel com a permissão de outra pessoa, sem a intenção de ser dono, exerce detenção, e detenção não vira propriedade por mais anos que dure. É a essa intenção de agir como dono que o direito chama de *animus domini*.",
-     "Quando falta algum desses elementos, os anos de moradia perdem o peso que se imagina. O que as decisões recentes do STJ fazem é mostrar, em casos concretos, onde exatamente a conta deixa de fechar."
+     "A decisão mais comentada do ano envolveu um casal que ocupou por 29 anos um imóvel de herança ainda não partilhada, com permissão da família e oposição dos demais herdeiros. Em 30.09.26, o STJ divulgou a decisão unânime da Quarta Turma (rel. Min. Raul Araújo) que negou a usucapião. O relator afirmou que a usucapião entre herdeiros não é proibida, mas exige posse exclusiva, com intenção de dono e sem oposição.",
+     "É um caso concreto, e não uma regra contra os herdeiros. O ponto que ele confirma é antigo: atos de permissão ou tolerância não geram posse (Código Civil, art. 1.208). Na mesma linha, mas com resultado oposto, a 8ª Câmara de Direito Civil do TJSC entendeu, em decisão divulgada em 19.11.26, que a doação verbal não impede a usucapião extraordinária, porque a posse pode começar como de dono. Os dois cenários estão explicados nos artigos sobre o [herdeiro e o imóvel da família](/artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html) e sobre o [filho e o imóvel do pai vivo](/artigo-filho-pode-usucapir-imovel-do-pai-vivo.html)."
     ]
    },
    {
-    "titulo": "O que quatro decisões de 2026 têm em comum",
+    "titulo": "Bem público e áreas protegidas: o tempo não alcança",
     "paragrafos": [
-     "O primeiro caso envolve uma filha e o genro que ocuparam, por 29 anos, um imóvel que fazia parte de uma herança ainda não partilhada. Em 30.09.26, o STJ divulgou a decisão unânime da Quarta Turma (AREsp 2.983.084, rel. Min. Raul Araújo) que negou a usucapião. Para o relator, a posse necessária para adquirir a propriedade não se confunde com a simples permanência no imóvel: no ambiente familiar, morar em um bem pode decorrer naturalmente de afeto e tolerância, sem a intenção de ser dono. Admitir a usucapião nessas circunstâncias significaria, nas palavras do ministro, “abrir via alternativa para a transferência patrimonial desordenada entre ascendentes e descendentes”, fora das regras da sucessão.",
-     "> “…manifestações de afeto, solidariedade, auxílio e liberalidade entre parentes ou mesmo expressão de conveniência doméstica.” | Ministro Raul Araújo, relator, sobre as razões que podem levar um parente a morar no imóvel (AREsp 2.983.084)",
-     "O segundo caso mostra que há territórios que o tempo não alcança. Em 06.02.26, o STJ divulgou decisão da Terceira Turma (REsp 2.211.711, rel. Min. Nancy Andrighi) segundo a qual um imóvel em Área de Preservação Permanente não pode ser usucapido, ainda que o ocupante alegasse mais de 20 anos de posse. Para a relatora, ocupar irregularmente essas áreas é antijurídico, porque favorece a supressão da vegetação e dificulta a fiscalização ambiental, e nesse conflito o interesse coletivo prevalece sobre o individual.",
+     "Foi o tema com mais decisões no ano, todas no mesmo sentido. Em 06.02.26, o STJ divulgou decisão da Terceira Turma (REsp 2.211.711, rel. Min. Nancy Andrighi) segundo a qual imóvel em Área de Preservação Permanente não pode ser usucapido, mesmo com mais de 20 anos de ocupação.",
      "> “Do contrário, estar-se-ia estimulando a invasão dessas áreas, situação absolutamente deletéria do ponto de vista da garantia da propriedade e, mais além, da sua função socioambiental.” | Ministra Nancy Andrighi, relatora (REsp 2.211.711)",
-     "O terceiro caso trata do tamanho do pedido. Na usucapião familiar, uma mulher que morava em um imóvel de 360 m² pediu a usucapião de apenas 250 m², justamente o limite que a lei estabelece para essa modalidade. Em 30.06.26, o STJ divulgou a decisão unânime da Quarta Turma (processo sob segredo de justiça, rel. Min. Antonio Carlos Ferreira) que recusou o pedido. Para o relator, a tese da recorrente transforma o imóvel, objeto da norma, em mero parâmetro quantitativo, e a pretensão de usucapião parcial sobre imóvel maior, concluiu, “constitui fraude à norma”.",
-     "> “O limite de 250 m² qualifica o imóvel como um todo, e não apenas a fração que se pretende adquirir.” | Ministro Antonio Carlos Ferreira, relator (processo sob segredo de justiça)",
-     "O quarto caso caminha no sentido oposto, e por isso é revelador. Em 24.04.26, o STJ divulgou decisão unânime da Terceira Turma (REsp 2.215.421, rel. Min. Nancy Andrighi) que admitiu que um recibo de compra e venda pode servir como justo título na usucapião ordinária, porque demonstra a intenção de transmitir a propriedade. A relatora ponderou que o conceito de justo título não deve se restringir à documentação formalmente perfeita, sob pena de esvaziar a utilidade da usucapião ordinária. Reconheceu que o recibo, isoladamente, parece insuficiente, mas entendeu que ele pode servir para demonstrar a intenção de transmissão, em sintonia com a função social da propriedade e com o direito à moradia. O guia sobre [quando a usucapião cabe e quando não cabe](/artigo-usucapiao-quando-cabe.html) resume os requisitos de cada modalidade."
+     "Vieram depois a área de reservatório desapropriada (STJ, REsp 2.230.789, julgado em 10.11.26), o imóvel de autarquia municipal (TJRS, 29.10.26), a área de parque nacional (TRF4, 21.10.26), a área transferida ao município por regularização coletiva (TJPI) e a área de risco no Setor de Inflamáveis de Brasília, em que a Terceira Turma do STJ afastou a usucapião por maioria em 01.12.26 (REsp 2.102.586, rel. Min. Moura Ribeiro). Segue em aberto o caso dos imóveis de companhias de habitação (REsp 2.226.773), com voto da relatora contra a usucapião. O que fazer nesses casos está no artigo sobre [imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html)."
     ]
    },
    {
-    "titulo": "Menos formalidade, mais verdade",
+    "titulo": "Onde os tribunais facilitaram: recibo, matrícula e loteamento",
     "paragrafos": [
-     "Postas lado a lado, as quatro decisões citadas revelam um padrão. O STJ é exigente com o comportamento do ocupante, porque quem ocupa por tolerância não é dono; exigente com o objeto, ou seja, com o que pode ser usucapido e em que medida; e, ao mesmo tempo, flexível com a prova do negócio, já que um recibo simples pode bastar para mostrar que alguém comprou e agiu como dono. A usucapião passa a exigir menos formalidade e mais verdade.",
-     "A objeção é previsível: isso não seria injusto com quem vive há décadas em um imóvel sem documento? Muitas famílias dependem da usucapião como único caminho realista de regularização, e exigir prova de comportamento de dono pode parecer mais um obstáculo. A resposta que as decisões sugerem é que a proteção continua existindo, mas não como atalho. Ela não vale contra os demais herdeiros, contra o meio ambiente ou contra o limite que a lei escolheu fixar. Dentro dessas balizas, quem comprou, pagou e agiu como dono, mesmo sem escritura, encontra abrigo.",
-     "Na vida prática, isso significa que provas de comportamento de dono importam: contratos, recibos, pagamento de impostos e contas, obras, ausência de contestação. Já ceder o imóvel por afeto ou tolerância, por si só, não transforma o ocupante em dono, o que também protege quem cedeu o imóvel de boa-fé."
+     "Em 24.04.26, o STJ divulgou decisão unânime da Terceira Turma (REsp 2.215.421, rel. Min. Nancy Andrighi) que admitiu o recibo de compra e venda como justo título na usucapião ordinária, que exige 10 anos. A relatora entendeu que o conceito não deve se limitar à documentação formalmente perfeita. O efeito prático está no artigo sobre [usucapião com recibo ou contrato de gaveta](/artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html).",
+     "Na sessão virtual encerrada em 27.10.26, a Terceira Turma (AREsp 3.026.652/DF, rel. Min. Ricardo Villas Bôas Cueva) decidiu que a falta de matrícula individualizada não impede a usucapião. E, em 25.11.26, o TJMG manteve usucapião de lote em parcelamento irregular sem exigir a regularização prévia do loteamento. Os dois casos estão no artigo sobre [terreno sem matrícula e loteamento irregular](/artigo-usucapiao-terreno-sem-matricula-loteamento-irregular.html)."
+    ]
+   },
+   {
+    "titulo": "Limites de modalidade e de caminho",
+    "paragrafos": [
+     "Na usucapião familiar, em 30.06.26, o STJ divulgou decisão unânime da Quarta Turma (rel. Min. Antonio Carlos Ferreira, processo em segredo de justiça) que negou o pedido de 250 m² dentro de um imóvel de 360 m².",
+     "> “O limite de 250 m² qualifica o imóvel como um todo, e não apenas a fração que se pretende adquirir.” | Ministro Antonio Carlos Ferreira, relator",
+     "No cartório, o Conselho Superior da Magistratura do TJSP encerrou dois pedidos extrajudiciais em 2026: um por impugnação da União, por terreno de marinha (13.08.26), e outro porque a curadora de uma herdeira interditada também pedia o imóvel para si (18.11.26). Em ambos, a discussão foi para a Justiça. Os detalhes estão nos artigos sobre a [usucapião familiar](/artigo-usucapiao-familiar-abandono-do-lar-dois-anos.html) e sobre [cartório ou Justiça](/artigo-usucapiao-cartorio-ou-justica-quem-pode-discordar.html)."
     ]
    },
    {
     "titulo": "Nas entrelinhas: o tempo é o começo da conversa",
     "paragrafos": [
-     "O ponto de fundo é uma mudança de pergunta. Durante muito tempo, o debate girou em torno de quanto tempo a pessoa ocupou. Nas decisões recentes, a questão central passa a ser que papel ela exerceu no imóvel: dona, parente acolhida, ocupante de área protegida ou compradora de boa-fé.",
-     "Isso aproxima a usucapião de um juízo sobre conduta e confiança. O tribunal protege quem se comportou como dono de modo verificável e recusa a tentativa de converter tolerância em propriedade. Há também uma escolha sobre quem define os limites: ao tratar a usucapião familiar como política habitacional voltada a imóveis pequenos, o STJ deixa ao legislador a definição de seus critérios, em vez de ampliá-los por interpretação.",
-     "Convém lembrar, por fim, o alcance desta leitura. São quatro decisões de turmas do STJ, citadas acima, em casos concretos e sem efeito vinculante automático. Indicam uma tendência, e cada situação continua dependendo dos documentos, do tempo e da forma de ocupação."
+     "Postas lado a lado, as decisões de 2026 mostram um padrão. Os tribunais são exigentes com o comportamento de quem ocupa, porque quem mora por favor não é dono, e com o objeto, porque bem público, área protegida e área de risco ficam fora. Ao mesmo tempo, são flexíveis com a prova do negócio e com a situação registral: recibo simples, falta de matrícula e loteamento irregular deixaram de ser obstáculos automáticos.",
+     "A objeção previsível é que isso pesa sobre famílias que vivem há décadas sem documento. A leitura mais consistente é que ==a proteção continua existindo para quem agiu como dono, e o que se recusa é converter tolerância ou ocupação de área pública em propriedade==. Os limites desta leitura: são decisões de turmas e câmaras, em casos concretos, sem efeito vinculante automático, lidas a partir de notícias e ementas."
     ]
    }
   ],
-  "destaque": "A usucapião não premia quem ocupa por muito tempo, e sim quem consegue comprovar que sempre agiu como dono.",
+  "destaque": "Em 2026, a pergunta dos tribunais deixou de ser há quanto tempo a pessoa mora e passou a ser como ela ocupou o imóvel.",
   "destaque_apos_secao": 1,
   "decisoes": [
-   "Herdeiro ocupante: STJ, Quarta Turma, AREsp 2.983.084, rel. Min. Raul Araújo, unânime (divulgado em 30.09.26).",
-   "Área de preservação permanente: STJ, Terceira Turma, REsp 2.211.711, rel. Min. Nancy Andrighi (divulgado em 06.02.26).",
-   "Limite de 250 m²: STJ, Quarta Turma, processo sob segredo de justiça, rel. Min. Antonio Carlos Ferreira, unânime (divulgado em 30.06.26).",
-   "Recibo como justo título: STJ, Terceira Turma, REsp 2.215.421, rel. Min. Nancy Andrighi, unânime (divulgado em 24.04.26)."
+   "Imóvel de família ocupado por 29 anos com permissão: STJ, Quarta Turma, rel. Min. Raul Araújo, decisão unânime divulgada em 30.09.26.",
+   "Área de Preservação Permanente: STJ, Terceira Turma, REsp 2.211.711, rel. Min. Nancy Andrighi, divulgada em 06.02.26.",
+   "Recibo como justo título: STJ, Terceira Turma, REsp 2.215.421, rel. Min. Nancy Andrighi, divulgada em 24.04.26.",
+   "Limite de 250 m² na usucapião familiar: STJ, Quarta Turma, rel. Min. Antonio Carlos Ferreira, divulgada em 30.06.26.",
+   "Matrícula individualizada desnecessária: STJ, Terceira Turma, AREsp 3.026.652/DF, rel. Min. Ricardo Villas Bôas Cueva, sessão virtual de 20 a 27.10.26.",
+   "Área de reservatório desapropriada: STJ, Terceira Turma, REsp 2.230.789, rel. Min. Nancy Andrighi, julgado em 10.11.26.",
+   "Área de risco no Setor de Inflamáveis Sul (DF): STJ, Terceira Turma, REsp 2.102.586, rel. Min. Moura Ribeiro, julgado em 01.12.26 (maioria).",
+   "Parcelamento irregular: TJMG, 2ª Câmara Cível, Apelação 1.0000.25.465336-3/001, julgada em 25.11.26.",
+   "Doação verbal e usucapião extraordinária: TJSC, 8ª Câmara de Direito Civil, processo 5029303-38.2022.8.24.0008, divulgada em 19.11.26."
   ],
-  "titulo_capa": "O tempo não faz ninguém dono."
+  "titulo_capa": "Usucapião em 2026: o que mudou nos tribunais",
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "airbnb-condominio-destinacao-nao-plataforma",
@@ -248,88 +268,6 @@
    "**Lei 13.786/2018** (Lei do Distrato)",
    "**Código de Defesa do Consumidor**, art. 51, inciso IV (cláusulas abusivas)",
    "**Código Civil**, art. 413 (redução da pena convencional manifestamente excessiva)"
-  ]
- },
- {
-  "slug": "caso-heranca-quem-cuidou-da-casa",
-  "titulo": "Cuidar dos pais não faz da casa herança de um só: o caso de Helena.",
-  "titulo_seo": "Cuidou dos pais: a casa vira herança de um só?",
-  "titulo_capa": "Cuidar não faz herdeiro dono.",
-  "subtitulo": "Uma filha ficou na casa dos pais, cuidou deles até o fim e acha que o imóvel é dela. O que o STJ e o CNJ dizem sobre os caminhos possíveis.",
-  "descricao": "Caso hipotético sobre herança: a filha que cuidou dos pais e ficou na casa, e o que decisões recentes do STJ e do CNJ dizem sobre usucapião, acordo e inventário.",
-  "area": "Herança",
-  "formato": "caso",
-  "hipotetico": true,
-  "data_publicacao": "2026-10-15",
-  "relacionadas": [
-   "usucapiao-imovel-herdado-filha",
-   "partilha-amigavel-quinhoes-desiguais",
-   "cnj-inventario-cartorio-itcmd"
-  ],
-  "abertura": [
-   "A história de Helena é hipotética, criada para mostrar uma situação que se repete em muitas famílias. Helena era a caçula. Quando os irmãos Carlos e Roberto foram morar em outras cidades, ela ficou na casa dos pais, em Belém. Cuidou da mãe durante a doença, cuidou do pai até o fim, pagou o IPTU, trocou o telhado, pintou as paredes. Os irmãos apareciam no Natal.",
-   "Os pais morreram com dois anos de diferença, e a casa continuou no nome deles, sem inventário. Helena continuou lá. Um dia, Carlos disse que era hora de vender e dividir em três partes iguais. Helena respondeu o que muita gente responderia: “A casa é minha. Fui eu que cuidei.” Quem tem razão?"
-  ],
-  "secoes": [
-   {
-    "titulo": "O caminho que parece óbvio: ficar tempo suficiente",
-    "paragrafos": [
-     "A primeira reação de Helena, e de quem a aconselha informalmente, costuma ser a usucapião: afinal, são mais de vinte anos morando no imóvel, e foi ela quem o conservou. A resposta recente do Superior Tribunal de Justiça (STJ) a situações parecidas é desanimadora.",
-     "Em 30.09.26, o STJ divulgou a decisão unânime da Quarta Turma (AREsp 2.983.084, rel. Min. Raul Araújo) que negou a usucapião a uma filha e ao genro que ocupavam, havia 29 anos, um imóvel de uma herança ainda não partilhada. Para o relator, é preciso demonstrar que a posse foi exercida como de dono, e não apenas porque os familiares concordavam com a permanência. No ambiente familiar, a moradia pode decorrer de afeto e tolerância, sem a intenção de ser dono.",
-     "> “…manifestações de afeto, solidariedade, auxílio e liberalidade entre parentes ou mesmo expressão de conveniência doméstica.” | Ministro Raul Araújo, relator, sobre as razões que podem levar um parente a morar no imóvel (AREsp 2.983.084)",
-     "O cuidado de Helena, na leitura da decisão, cabe exatamente nessa descrição. A [usucapião entre herdeiros](/artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html) não é absolutamente proibida, mas é excepcional: exige posse exclusiva, exercida como dona, pelo prazo legal e sem oposição dos demais herdeiros. E o relator advertiu que admitir a usucapião como regra seria abrir uma “via alternativa para a transferência patrimonial desordenada entre ascendentes e descendentes”, fora das regras da sucessão. Na história de Helena, Carlos e Roberto já se opõem."
-    ]
-   },
-   {
-    "titulo": "O caminho que funciona: o acordo entre os irmãos",
-    "paragrafos": [
-     "Sem usucapião, resta a regra geral: os filhos herdam em partes iguais, e a casa seria dividida em três. Mas a lei não obriga os herdeiros a dividir igualmente, desde que todos concordem. Se Carlos e Roberto reconhecerem o que Helena fez e aceitarem que ela fique com o imóvel ou com a maior parte dele, existe um caminho validado pelos tribunais.",
-     "Em 06.07.26, o STJ divulgou a decisão unânime da Terceira Turma (REsp 2.225.451, rel. Min. Nancy Andrighi) que admitiu a partilha amigável com quinhões desiguais, desde que haja cessão de direitos hereditários e que os herdeiros sejam maiores e capazes. O juiz deve verificar apenas a regularidade do acordo e a livre vontade das partes.",
-     "> “Não se exige, entretanto, que a igualdade entre quinhões seja sempre absoluta.” | Ministra Nancy Andrighi, relatora (REsp 2.225.451)",
-     "Para formalizar, Carlos, Roberto e Helena podem até dispensar o juiz: em 18.08.26, o Plenário do Conselho Nacional de Justiça decidiu que o [inventário](/advogado-inventario-belem.html) feito em cartório não depende mais do pagamento prévio do ITCMD para a lavratura da escritura (Pedido de Providências 0008622-24.2025.2.00.0000, rel. Min. Mauro Campbell). O imposto continua devido, e a cessão gratuita de direitos entre irmãos pode ser tributada como doação, o que o fisco analisa à parte. Mas a burocracia diminui, e o acordo pode virar escritura."
-    ]
-   },
-   {
-    "titulo": "E se os irmãos não aceitarem? O que os pais poderiam ter feito",
-    "paragrafos": [
-     "Sem acordo, o caminho é o inventário judicial, com a divisão igual como regra. O esforço de Helena, por mais real que tenha sido, não vira título por si só. A lei, porém, deixa instrumentos para quem quer reconhecer o cuidado em vida: o testamento sobre a parte da herança de que o dono pode dispor livremente e a doação em vida, que a decisão do STJ citada acima lembra ser, em regra, adiantamento do que o filho receberia por herança.",
-     "O ponto é que esses instrumentos exigem antecipação. Os pais de Helena poderiam ter organizado a sucessão enquanto estavam vivos. Depois da morte, só resta o acordo, e acordo depende de os irmãos quererem."
-    ]
-   },
-   {
-    "titulo": "Nas entrelinhas: o afeto não é título, e isso incomoda",
-    "paragrafos": [
-     "A regra tem boas razões. A igualdade entre herdeiros evita que a ocupação de fato decida quem fica com o patrimônio, e o STJ lembrou que a usucapião não pode virar um atalho para driblar as regras da sucessão. Se bastasse morar no imóvel da família por muito tempo, qualquer herdeiro que ficasse na casa teria um trunfo contra os demais, e o parentesco, em vez de proteger, passaria a gerar disputas.",
-     "Ao mesmo tempo, a regra incomoda, e o incômodo é legítimo. O cuidado com os pais idosos tem custo real em tempo, dinheiro e renúncias, e o sistema de herança não tem um mecanismo direto para reconhecê-lo: quem cuidou e quem se ausentou recebem, em princípio, o mesmo. A decisão do STJ não nega o valor do que Helena fez; apenas diz que esse valor não se converte em propriedade pela via da posse.",
-     "A saída está em outro lugar: no planejamento feito em vida e na conversa franca entre os irmãos antes que o conflito se instale. O caso mostra que o direito oferece caminhos, mas todos dependem de algo que a família precisa fazer, e não de algo que o tempo faça sozinho.",
-     "Convém lembrar que a história é hipotética e que as decisões citadas são de turmas do STJ e de um plenário administrativo do CNJ, sem efeito vinculante automático. Cada situação depende dos documentos, da composição da família e do que foi combinado."
-    ]
-   }
-  ],
-  "destaque": "O cuidado com os pais tem valor, mas a lei não o transforma em propriedade: para virar título, precisa de acordo ou de planejamento.",
-  "destaque_apos_secao": 1,
-  "decisoes": [
-   "Usucapião de herdeiro: STJ, Quarta Turma, AREsp 2.983.084, rel. Min. Raul Araújo, unânime (divulgado em 30.09.26).",
-   "Partilha com quinhões desiguais: STJ, Terceira Turma, REsp 2.225.451, rel. Min. Nancy Andrighi, unânime (divulgado em 06.07.26).",
-   "Inventário em cartório sem ITCMD prévio: CNJ, Plenário, Pedido de Providências 0008622-24.2025.2.00.0000, rel. Min. Mauro Campbell, unânime (sessão de 18.08.26)."
-  ],
-  "fontes": [
-   {
-    "rotulo": "STJ · ocupação por herdeiro (30/9/2026) ↗",
-    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30092026-Ocupacao-prolongada-de-imovel-por-herdeiro-nao-basta-para-usucapiao.aspx"
-   },
-   {
-    "rotulo": "STJ · partilha amigável desigual (6/7/2026) ↗",
-    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06072026-E-possivel-partilha-amigavel-com-divisao-desigual-dos-quinhoes-hereditarios--decide-Terceira-Turma.aspx"
-   },
-   {
-    "rotulo": "CNJ · inventário em cartório sem ITCMD prévio (19/8/2026) ↗",
-    "url": "https://www.cnj.jus.br/inventario-extrajudicial-nao-exigira-mais-pagamento-previo-de-imposto-sobre-transmissao/"
-   }
-  ],
-  "base_legal": [
-   "**Código Civil**, arts. 1.829, inciso I, e 1.834 (descendentes herdam em igualdade), art. 1.789 (parte disponível da herança) e art. 544 (doação a descendente como adiantamento da herança)",
-   "**Código Civil**, arts. 1.238 (usucapião extraordinária), 2.015 e 2.017 (partilha amigável e igualdade possível)"
   ]
  },
  {
@@ -673,7 +611,7 @@
     "paragrafos": [
      "O pedido segue as regras da [usucapião extraordinária](/advogado-usucapiao-belem.html), descrita no art. 1.238 do Código Civil. A lei exige tempo, continuidade e uma qualidade específica de posse, a de quem se comporta como proprietário.",
      "> “por quinze anos, sem interrupção, nem oposição, possuir como seu um imóvel” | Código Civil, art. 1.238",
-     "O prazo cai para dez anos se o possuidor estabeleceu no imóvel a sua moradia habitual ou nele realizou obras ou serviços de caráter produtivo, como prevê o parágrafo único do mesmo artigo. Para o herdeiro que mora na casa da família e a conserva, é essa a hipótese mais comum. O guia prático do site, [Usucapião: quando cabe, quando não cabe e como pedir](/artigo-usucapiao-quando-cabe.html), resume os demais prazos.",
+     "O prazo cai para dez anos se o possuidor estabeleceu no imóvel a sua moradia habitual ou nele realizou obras ou serviços de caráter produtivo, como prevê o parágrafo único do mesmo artigo. Para o herdeiro que mora na casa da família e a conserva, é essa a hipótese mais comum. O [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html) resume os demais requisitos, e as provas que costumam convencer estão na [lista de documentos para usucapião](/artigo-documentos-e-provas-para-usucapiao.html).",
      "O ponto delicado está nas palavras “possuir como seu”. A lei não reconhece posse nos atos de simples favor.",
      "> “Não induzem posse os atos de mera permissão ou tolerância” | Código Civil, art. 1.208",
      "Quem mora no imóvel porque os pais deixaram, e depois da morte segue ali porque os irmãos toleram, ocupa por favor, e o favor não gera propriedade, por mais tempo que dure. Para usucapir, o herdeiro precisa mostrar que a situação mudou: passou a agir como único dono, recusou-se a dividir, decidiu sozinho sobre o imóvel, e os demais, cientes disso, nada fizeram durante o prazo. Se algum irmão pede a partilha, cobra aluguel ou propõe a venda, a oposição afasta o requisito."
@@ -684,6 +622,14 @@
     "paragrafos": [
      "Em 30.09.26, o STJ divulgou decisão unânime da Quarta Turma (rel. Min. Raul Araújo) que negou a usucapião a um casal que ocupava havia 29 anos um imóvel de herança. O bem ainda constava de inventário em andamento, a ocupação decorria de permissão da família e outros herdeiros se opuseram ao pedido. A decisão costuma ser lida como um “não” aos herdeiros, mas essa leitura vai além do julgamento. O próprio relator afirmou que a usucapião de bem hereditário por um herdeiro não é proibida e exige posse exclusiva, intenção de dono, prazo legal e ausência de oposição dos demais.",
      "Trata-se, portanto, de uma única decisão, tomada sobre um caso com três circunstâncias que raramente aparecem juntas: partilha pendente, oposição dos coerdeiros e posse nascida da tolerância. Quando essas circunstâncias mudam, o resultado pode mudar. Em decisão unânime da 7ª Câmara Cível, divulgada em 28.10.26 (processo não informado pela fonte), o TJGO reconheceu a usucapião de um imóvel cuja ocupação nasceu de um compromisso de compra e venda não quitado. A posse, que começou ligada a um contrato, passou a ser exercida como de dona, e a empresa vendedora não tomou medida judicial concreta a tempo. A situação é outra, mas a lógica é a mesma: a origem da posse não a condena para sempre, e pesam os atos posteriores e a inércia de quem poderia reagir."
+    ]
+   },
+   {
+    "titulo": "Quando não há usucapião: o acordo entre irmãos e o que os pais podem fazer em vida",
+    "paragrafos": [
+     "Nem todo herdeiro que cuidou da casa terá posse exclusiva para usucapir. Quando os irmãos participam das decisões ou já pediram a partilha, a saída passa pelo acordo. A lei não obriga a dividir em partes iguais, desde que todos concordem: em 06.07.26, o STJ divulgou decisão unânime da Terceira Turma (REsp 2.225.451, rel. Min. Nancy Andrighi) que admitiu a partilha amigável com quinhões desiguais entre herdeiros maiores e capazes.",
+     "> “Não se exige, entretanto, que a igualdade entre quinhões seja sempre absoluta.” | Ministra Nancy Andrighi, relatora (REsp 2.225.451)",
+     "Esse acordo pode ser feito em cartório, no [inventário extrajudicial](/advogado-inventario-belem.html), e a cessão gratuita de direitos entre irmãos pode ser tributada como doação. Para quem ainda está vivo, o testamento sobre a parte disponível e a doação em vida permitem reconhecer o cuidado de um filho sem depender de prova de posse. Quando os pais ainda vivem, as regras próprias estão no artigo sobre o [filho que quer usucapir o imóvel do pai vivo](/artigo-filho-pode-usucapir-imovel-do-pai-vivo.html), e, se o imóvel é do casal e um dos cônjuges saiu de casa, na [usucapião familiar](/artigo-usucapiao-familiar-abandono-do-lar-dois-anos.html)."
     ]
    },
    {
@@ -698,7 +644,8 @@
   "destaque_apos_secao": 2,
   "decisoes": [
    "Usucapião de imóvel de herança por casal que ocupava há 29 anos, com inventário em andamento e oposição dos demais herdeiros: STJ, Quarta Turma, rel. Min. Raul Araújo, decisão unânime divulgada em 30.09.26.",
-   "Usucapião de imóvel ocupado a partir de compromisso de compra e venda não quitado (interversão da posse): TJGO, 7ª Câmara Cível, rel. Des. Sebastião Luiz Fleury, decisão unânime divulgada em 28.10.26."
+   "Usucapião de imóvel ocupado a partir de compromisso de compra e venda não quitado (interversão da posse): TJGO, 7ª Câmara Cível, rel. Des. Sebastião Luiz Fleury, decisão unânime divulgada em 28.10.26.",
+   "Partilha amigável com quinhões desiguais: STJ, Terceira Turma, REsp 2.225.451, rel. Min. Nancy Andrighi, unânime (divulgado em 06.07.26)."
   ],
   "fontes": [
    {
@@ -708,12 +655,18 @@
    {
     "rotulo": "Registro de Imóveis do Brasil · decisão do TJGO ↗",
     "url": "https://www.registrodeimoveis.org.br/familia-conquista-usucapiao-apos-ter-se-tornado-inadimplente"
+   },
+   {
+    "rotulo": "STJ · partilha amigável desigual (06/07/2026) ↗",
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06072026-E-possivel-partilha-amigavel-com-divisao-desigual-dos-quinhoes-hereditarios--decide-Terceira-Turma.aspx"
    }
   ],
   "base_legal": [
    "**Código Civil**, art. 1.784 (saisine), art. 1.791, parágrafo único (condomínio hereditário até a partilha)",
-   "**Código Civil**, art. 1.208 (permissão ou tolerância não induzem posse) e art. 1.238 (usucapião extraordinária, 15 anos, ou 10 com moradia habitual ou obras)"
-  ]
+   "**Código Civil**, art. 1.208 (permissão ou tolerância não induzem posse) e art. 1.238 (usucapião extraordinária, 15 anos, ou 10 com moradia habitual ou obras)",
+   "**Código Civil**, arts. 2.015 e 2.017 (partilha amigável) e art. 544 (doação a descendente como adiantamento da herança)"
+  ],
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "usucapiao-cartorio-ou-justica-quem-pode-discordar",
@@ -752,8 +705,8 @@
    {
     "titulo": "Quanto custa, e quando a Justiça é gratuita",
     "paragrafos": [
-     "No cartório, os gastos são antecipados pelo requerente. Além do advogado, há a ata notarial, em que o tabelião registra o tempo e as características da posse, a planta e o memorial assinados por profissional habilitado, com a anotação de responsabilidade técnica, e as certidões exigidas. Há ainda os emolumentos do registro, que o provimento previu em duas etapas, metade pelo processamento e metade se o pedido for deferido, calculados, enquanto o estado não legisla de outra forma, sobre o valor venal do imóvel. Cada estado tem a sua tabela. Notificar os confrontantes por cartório também pode pesar. Em compensação, o provimento manda não exigir ITBI no registro da usucapião, porque ela é uma aquisição originária de domínio, e não uma compra. O guia sobre [usucapião em cartório: prazo e custo no Pará](/artigo-usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa.html) detalha essa conta.",
-     "Na Justiça, o requerente paga custas e despesas do processo, a perícia técnica, se houver, e a publicação do edital, quando os interessados são incertos. Mas é na via judicial que a lei garante expressamente a gratuidade, e ela ainda cabe a depender do caso. O art. 98 do Código de Processo Civil a reconhece a quem se enquadra nesta situação:",
+     "No cartório, os gastos são antecipados pelo requerente: ata notarial, planta e memorial com responsabilidade técnica, certidões, notificações dos vizinhos e as taxas do registro, além do advogado. Em compensação, o provimento do CNJ manda não exigir ITBI no registro da usucapião, porque ela é aquisição originária, e não compra. Os valores do Pará estão no guia sobre [usucapião em cartório: prazo e custo](/artigo-usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa.html).",
+     "Na Justiça, o requerente paga custas, perícia, se houver, e editais, como detalha o guia sobre [usucapião na Justiça: custo, prazo e gratuidade](/artigo-usucapiao-na-justica-quanto-custa-quanto-demora.html). Mas é na via judicial que a lei garante expressamente a gratuidade, e ela ainda cabe a depender do caso. O art. 98 do Código de Processo Civil a reconhece a quem se enquadra nesta situação:",
      "> “com insuficiência de recursos para pagar as custas, as despesas processuais e os honorários advocatícios” | Código de Processo Civil, art. 98",
      "A declaração de insuficiência feita por pessoa natural presume-se verdadeira (art. 99, § 3º), embora o juiz possa exigir comprovação quando houver indícios em sentido contrário, e a gratuidade pode ser parcial ou permitir o parcelamento. Ela alcança também os emolumentos do registro da sentença na matrícula (art. 98, § 1º, IX). Na via do cartório, as fontes consultadas não trazem regra nacional equivalente; eventual isenção depende de norma estadual, que deve ser conferida na corregedoria do estado e no próprio cartório."
     ]
@@ -797,7 +750,8 @@
    "**Lei 6.015/1973** (Lei de Registros Públicos), art. 216-A (usucapião extrajudicial, incluído pelo Código de Processo Civil de 2015)",
    "**Provimento CNJ 65/2017**, arts. 10, 15, 18, 24 e 26 (notificação de confrontantes, oposição de entes públicos, impugnação, ITBI e emolumentos)",
    "**Código de Processo Civil**, art. 98 (gratuidade da justiça), art. 99, § 3º (presunção da declaração de pessoa natural)"
-  ]
+  ],
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "contrato-de-gaveta-vale-mas-nao-faz-dono",
@@ -842,7 +796,8 @@
     "titulo": "O que o contrato não resolve",
     "paragrafos": [
      "A primeira consequência é tributária. Em 20.10.26, a Segunda Turma do STJ decidiu, por unanimidade (REsp 2.294.977-SC, rel. Min. Francisco Falcão, Informativo 908), que a transferência da posse por instrumento particular, ainda que comunicada ao município antes do fato gerador, não afasta a responsabilidade do proprietário registral pelo IPTU. O vendedor segue cobrável enquanto estiver na matrícula, e o comprador, que usa o imóvel, também pode ser cobrado. O registro coloca fim a essa disputa.",
-     "A segunda consequência aparece na execução. Em 23.09.26, a 7ª Turma Cível do TJDFT (Apelação 0712799-54.2026.8.07.0001, rel. Des. Robson Barbosa de Azevedo) entendeu que a penhora de direitos aquisitivos é admissível, mas que a averbação na matrícula depende de o titular corresponder ao nome do registro, de modo que a falta de registro do título de aquisição impede a averbação direta em nome do adquirente. A ementa foi divulgada pelo IRIB em 14.10.26. Na prática, o imóvel continua exposto a dívidas do vendedor, e o comprador depende de defender a posse. O mesmo vale se o vendedor morre ou se divorcia: a matrícula segue em nome dele, e a escritura passa a depender dos herdeiros ou de uma ação. A página sobre [contrato de gaveta em Belém](/advogado-contrato-de-gaveta-belem.html) reúne os caminhos para regularizar."
+     "A segunda consequência aparece na execução. Em 23.09.26, a 7ª Turma Cível do TJDFT (Apelação 0712799-54.2026.8.07.0001, rel. Des. Robson Barbosa de Azevedo) entendeu que a penhora de direitos aquisitivos é admissível, mas que a averbação na matrícula depende de o titular corresponder ao nome do registro, de modo que a falta de registro do título de aquisição impede a averbação direta em nome do adquirente. A ementa foi divulgada pelo IRIB em 14.10.26. Na prática, o imóvel continua exposto a dívidas do vendedor, e o comprador depende de defender a posse. O mesmo vale se o vendedor morre ou se divorcia: a matrícula segue em nome dele, e a escritura passa a depender dos herdeiros ou de uma ação. A página sobre [contrato de gaveta em Belém](/advogado-contrato-de-gaveta-belem.html) reúne os caminhos para regularizar.",
+     "Quando o vendedor sumiu ou a cadeia de contratos se perdeu, o papel ainda ajuda: ele pode servir como justo título e reduzir o prazo, como explica o artigo sobre [usucapião com recibo ou contrato de gaveta](/artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html)."
     ]
    },
    {
@@ -885,7 +840,8 @@
    "**Código Civil**, art. 108 (escritura pública), art. 1.227 e art. 1.245 (a propriedade do imóvel se adquire com o registro)",
    "**Lei 6.015/1973**, art. 216-B (adjudicação compulsória extrajudicial, incluído pela Lei 14.382/2022)",
    "**Código Tributário Nacional**, art. 34 (contribuinte do IPTU: proprietário, titular do domínio útil ou possuidor a qualquer título)"
-  ]
+  ],
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "itbi-belem-base-de-calculo-e-capital-da-empresa",
@@ -2904,14 +2860,16 @@
     "titulo": "Herdeiro pode somar o tempo de quem faleceu?",
     "paragrafos": [
      "Pode. O Código Civil (art. 1.243) permite somar a posse dos antecessores, desde que todas sejam contínuas e pacíficas. Assim, o filho que continua na casa onde os pais moravam como donos pode contar o tempo deles. O mesmo vale para quem comprou por contrato de gaveta e soma a posse de quem vendeu.",
-     "Outro ponto comum nas famílias é o herdeiro que mora sozinho no imóvel da herança. O site tratou do tema em outro artigo: o que decide, nesses casos, é se a posse dele foi **exclusiva**, excluindo os demais herdeiros, e não apenas o parentesco."
+     "Outro ponto comum nas famílias é o herdeiro que mora sozinho no imóvel da herança. O site tratou do tema em outro artigo: o que decide, nesses casos, é se a posse dele foi **exclusiva**, excluindo os demais herdeiros, e não apenas o parentesco.",
+     "Quem comprou com recibo ou contrato de gaveta pode usar o papel para reduzir o prazo, como explica o artigo sobre [usucapião com recibo ou contrato de gaveta](/artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html). Os requisitos de todas as modalidades estão no [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html)."
     ]
    },
    {
     "titulo": "Quais imóveis não podem ser usucapidos?",
     "paragrafos": [
      "Imóveis públicos não são adquiridos por usucapião, por regra expressa da Constituição (arts. 183, § 3º, e 191, parágrafo único). Isso inclui terrenos da União, do Estado e do Município, como as áreas afetadas a uso público. A jurisprudência discute casos de imóveis de empresas estatais e de sociedades de economia mista, e o STJ tem processo sobre o tema em andamento.",
-     "Também não corre o prazo em algumas situações pessoais, como entre cônjuges durante o casamento, salvo a usucapião familiar, ou contra absolutamente incapazes (Código Civil, arts. 197, 198 e 1.244). E a oposição do dono, por meio de ação judicial para retomar o imóvel, interrompe a posse mansa e pacífica."
+     "Também não corre o prazo em algumas situações pessoais, como entre cônjuges durante o casamento, salvo a usucapião familiar, ou contra absolutamente incapazes (Código Civil, arts. 197, 198 e 1.244). E a oposição do dono, por meio de ação judicial para retomar o imóvel, interrompe a posse mansa e pacífica.",
+     "Para quem mora em área pública, de companhia de habitação ou em terreno de marinha, os caminhos alternativos estão no artigo sobre [imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html)."
     ]
    },
    {
@@ -2984,7 +2942,8 @@
    "rotulo": "Usucapião em Belém: cartório ou Justiça",
    "texto": "Como funciona o pedido de usucapião, os documentos e as dúvidas mais comuns."
   },
-  "data_publicacao": "2026-12-12"
+  "data_publicacao": "2026-12-12",
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "georreferenciamento-quantos-hectares-prazo-2029",
@@ -3414,7 +3373,8 @@
     "titulo": "O que encarece e o que atrasa o pedido?",
     "paragrafos": [
      "Cada vizinho ou titular que não assina a planta gera uma notificação cobrada à parte, e quem não é encontrado pode exigir edital. O Provimento 65/2017 deixa claro que diligências, notificações, editais e certidões são atos autônomos, cobrados conforme a lei local (art. 26, parágrafo único). Por isso, imóvel com muitos confrontantes, herdeiros espalhados ou matrícula antiga costuma custar mais e demorar mais do que o imóvel de vizinhança organizada.",
-     "A ata notarial também pesa, por depender do valor do imóvel, e não pode se basear apenas nas declarações do interessado: o tabelião pode ouvir testemunhas, ver documentos e ir ao local (Provimento 65/2017, art. 5º). Documentos bem reunidos desde o início reduzem idas e vindas. Se o pedido for rejeitado, nada impede a ação judicial de usucapião (§ 9º)."
+     "A ata notarial também pesa, por depender do valor do imóvel, e não pode se basear apenas nas declarações do interessado: o tabelião pode ouvir testemunhas, ver documentos e ir ao local (Provimento 65/2017, art. 5º). Documentos bem reunidos desde o início reduzem idas e vindas. Se o pedido for rejeitado, nada impede a ação judicial de usucapião (§ 9º).",
+     "Quando a via do cartório não serve, os custos e o tempo da ação estão no artigo sobre [usucapião na Justiça](/artigo-usucapiao-na-justica-quanto-custa-quanto-demora.html), e a lista do que reunir está em [documentos para usucapião](/artigo-documentos-e-provas-para-usucapiao.html)."
     ]
    },
    {
@@ -3484,7 +3444,8 @@
    "rotulo": "Usucapião em Belém: cartório ou Justiça",
    "texto": "Como funciona o pedido de usucapião, os documentos e as dúvidas mais comuns."
   },
-  "data_publicacao": "2026-12-23"
+  "data_publicacao": "2026-12-23",
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "contrato-de-gaveta-imovel-financiado-caixa",
@@ -4128,7 +4089,8 @@
     "titulo": "Em Belém e no Pará",
     "paragrafos": [
      "Em Belém, parte da regularização envolve terrenos de marinha, da União. Em 28.05.2024, a Secretaria do Patrimônio da União autorizou a alienação de terrenos de marinha e acrescidos na modalidade REURB-S em 13 bairros, entre eles Guamá, Terra Firme, Condor, Cremação, Jurunas e Cidade Velha, segundo o Diário do Pará. A medida resultou de articulação entre a Corregedoria do TJPA, a CODEM, a UFPA e a SPU no projeto Regularizar, ligado ao programa permanente criado pelo Provimento 144/2023 do CNJ.",
-     "Como a área é pública, a usucapião individual não resolve esses casos, e o caminho passa pelos instrumentos da REURB. Quem mora em terreno particular fora de um núcleo em regularização, por outro lado, continua dependendo da usucapião ou de outra via individual, como a adjudicação compulsória."
+     "Como a área é pública, a usucapião individual não resolve esses casos, e o caminho passa pelos instrumentos da REURB. Quem mora em terreno particular fora de um núcleo em regularização, por outro lado, continua dependendo da usucapião ou de outra via individual, como a adjudicação compulsória.",
+     "A regra que impede a usucapião de imóvel público, e os outros caminhos para quem mora nele, estão no artigo sobre [imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html). Para terreno particular, o [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html) resume os requisitos."
     ]
    }
   ],
@@ -4188,7 +4150,8 @@
    "rotulo": "Regularização fundiária (REURB) em Belém",
    "texto": "Como a REURB transforma ocupações em propriedade registrada, e quem pode pedir."
   },
-  "data_publicacao": "2026-12-23"
+  "data_publicacao": "2026-12-23",
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "doacao-com-usufruto-paga-imposto-itcmd-para",
@@ -4596,7 +4559,8 @@
     "titulo": "E depois da morte do pai, o que muda?",
     "paragrafos": [
      "A casa passa a todos os herdeiros, e o filho que mora nela se torna coproprietário. A partir daí, a usucapião da parte dos irmãos é possível quando a posse é **exclusiva**, como dono, sem oposição deles e pelo prazo legal, como explica o artigo sobre o [herdeiro e o imóvel da família](/artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html).",
-     "Se os irmãos participam das decisões, pedem a venda ou abrem o inventário, a posse deixa de ser exclusiva. Para muitas famílias de Belém, em que duas ou três gerações dividem o mesmo terreno, conversar e documentar enquanto o pai está vivo custa menos do que discutir, depois, o que cada um lembra do combinado."
+     "Se os irmãos participam das decisões, pedem a venda ou abrem o inventário, a posse deixa de ser exclusiva. Para muitas famílias de Belém, em que duas ou três gerações dividem o mesmo terreno, conversar e documentar enquanto o pai está vivo custa menos do que discutir, depois, o que cada um lembra do combinado.",
+     "Se a casa é do casal e um dos pais saiu de casa, a regra é outra, a da [usucapião familiar](/artigo-usucapiao-familiar-abandono-do-lar-dois-anos.html). Os requisitos gerais estão no [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html)."
     ]
    }
   ],
@@ -4657,7 +4621,8 @@
    "rotulo": "Usucapião em Belém",
    "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
   },
-  "data_publicacao": "2026-12-27"
+  "data_publicacao": "2026-12-27",
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "moro-ha-40-anos-no-imovel-tenho-algum-direito",
@@ -4707,14 +4672,16 @@
     "paragrafos": [
      "As que mostrem o tempo e o comportamento de dono, em épocas diferentes. Ninguém guarda tudo por quarenta anos, e a lei não exige um documento por mês. O conjunto é que convence.",
      "1. Contas antigas de luz, água e telefone e carnês de IPTU, mesmo com falhas entre os anos.\n2. Recibo ou contrato de compra, ainda que feito à mão.\n3. Fotos datadas da casa e das reformas, notas de material de construção.\n4. Documentos com o endereço: matrícula escolar dos filhos, cartão de posto de saúde, correspondência, título de eleitor.\n5. Nomes de vizinhos antigos que possam ser testemunhas.\n6. Certidão do cartório de imóveis sobre o terreno, para saber em nome de quem está.",
-     "A certidão costuma ser o primeiro passo, porque responde de quem é o imóvel. Se não houver matrícula, isso não impede o pedido, mas será preciso verificar se a área é pública. Planta e memorial descritivo, feitos por profissional habilitado, entram na fase seguinte."
+     "A certidão costuma ser o primeiro passo, porque responde de quem é o imóvel. Se não houver matrícula, isso não impede o pedido, mas será preciso verificar se a área é pública. Planta e memorial descritivo, feitos por profissional habilitado, entram na fase seguinte.",
+     "A lista completa, com o que vale depois de muitos anos e o que não fazer antes de pedir, está no artigo sobre [documentos para usucapião](/artigo-documentos-e-provas-para-usucapiao.html)."
     ]
    },
    {
     "titulo": "Apareceu alguém dizendo que é o dono. O que fazer?",
     "paragrafos": [
      "Não assine nada e não saia sem ordem judicial ou orientação. Um documento em que a família “reconhece” o outro como dono, aceita pagar aluguel ou promete desocupar pode enfraquecer uma posse construída por décadas. Se receber uma citação da Justiça, o prazo para responder é, em regra, de **quinze dias**.",
-     "A usucapião pode ser usada **como defesa** no processo que pede a saída da família (Súmula 237 do STF). Se o prazo já estava completo quando a contestação surgiu, a oposição tardia não apaga o direito, que nasce com o tempo e os requisitos, e a sentença apenas o declara. Em Belém, onde muitos bairros se formaram por ocupação antiga e em áreas com origem pública, vale pedir a certidão do terreno antes de qualquer negociação."
+     "A usucapião pode ser usada **como defesa** no processo que pede a saída da família (Súmula 237 do STF). Se o prazo já estava completo quando a contestação surgiu, a oposição tardia não apaga o direito, que nasce com o tempo e os requisitos, e a sentença apenas o declara. Em Belém, onde muitos bairros se formaram por ocupação antiga e em áreas com origem pública, vale pedir a certidão do terreno antes de qualquer negociação.",
+     "O que interrompe ou não o prazo, e o que acontece no cartório e na Justiça, está no artigo sobre [o dono que aparece e contesta a usucapião](/artigo-usucapiao-contestada-o-dono-apareceu.html). O [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html) reúne os demais temas."
     ]
    }
   ],
@@ -4782,7 +4749,8 @@
    "rotulo": "Usucapião em Belém",
    "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
   },
-  "data_publicacao": "2026-12-27"
+  "data_publicacao": "2026-12-27",
+  "data_atualizacao": "2026-12-30"
  },
  {
   "slug": "minha-casa-minha-vida-2027-belem-teto-juros",
@@ -5579,5 +5547,950 @@
    "texto": "Terreno aforado ou em área de marinha: certidões, resgate, inventário e transferência na CODEM e na SPU."
   },
   "data_publicacao": "2026-12-28"
+ },
+ {
+  "slug": "usucapiao-imovel-publico-cohab-terreno-de-marinha",
+  "titulo": "Imóvel público, da COHAB ou em terreno de marinha dá usucapião? Em regra, não, mas quem mora nele tem outros caminhos.",
+  "titulo_seo": "Usucapião de imóvel público, COHAB e marinha",
+  "titulo_capa": "Terreno público dá usucapião?",
+  "subtitulo": "A Constituição proíbe a usucapião de bem público. Em Belém, onde boa parte das casas está em área da União, do Estado ou do município, a saída costuma ser a regularização, a concessão ou o aforamento.",
+  "descricao": "Imóvel público, da COHAB ou em terreno de marinha dá usucapião? Quando não dá, o que fazer: REURB, concessão de uso para moradia e aforamento em Belém.",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "**Em regra, não.** A Constituição e o Código Civil proíbem a usucapião de imóvel público: da União, do Estado, do município e das suas autarquias. Isso inclui terreno de marinha e área desapropriada.",
+   "Quem mora há anos nesses terrenos, porém, não fica sem saída. Conforme o caso, cabem a **regularização fundiária (REURB)**, a **concessão de uso especial para moradia** ou, em terreno já aforado a particular, a **usucapião do domínio útil**."
+  ],
+  "abertura": [
+   "A família mora há trinta anos, construiu, paga as contas e nunca foi incomodada. Quando vai ao cartório, descobre que o terreno é da União, ou que a casa da COHAB ainda está em nome da companhia. A pergunta seguinte é sempre a mesma: e a usucapião?",
+   "Em Belém, essa pergunta aparece mais do que em quase qualquer outra capital, porque grande parte da cidade está em terreno de marinha, em área da Primeira Légua administrada pelo município ou em conjuntos habitacionais. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "Por que imóvel público não pode ser usucapido?",
+    "paragrafos": [
+     "Porque a Constituição diz isso em dois artigos, um para a cidade e outro para o campo, e o Código Civil repete a regra:",
+     "> “Os imóveis públicos não serão adquiridos por usucapião.” | Constituição Federal, art. 183, § 3º",
+     "> “Os bens públicos não estão sujeitos a usucapião.” | Código Civil, art. 102",
+     "A ideia é que o patrimônio de todos não pode passar a um particular só porque o poder público deixou de vigiar. Por isso o tempo de moradia, por maior que seja, não conta contra a União, o Estado ou o município. Os tribunais estendem a regra às **autarquias**: em 29.10.26, a 19ª Câmara Cível do TJRS negou usucapião de imóvel registrado em nome de autarquia municipal de habitação de Porto Alegre, como mostra a [notícia do site](/noticia-tjrs-usucapiao-imovel-autarquia-municipal-demhab-bem-publico-detencao-precaria.html).",
+     "O mesmo vale para área que já foi **desapropriada** ou transferida ao município por regularização coletiva. Em 10.11.26, a Terceira Turma do STJ (REsp 2.230.789, rel. Min. Nancy Andrighi) negou usucapião de área de reservatório de hidrelétrica, por ser bem público, e o TJPI rejeitou usucapião individual em área que uma REURB coletiva havia passado ao município."
+    ]
+   },
+   {
+    "titulo": "E a casa da COHAB ou de outra companhia de habitação?",
+    "paragrafos": [
+     "A resposta está em aberto nos tribunais. A COHAB-PA é sociedade de economia mista, uma empresa com capital do Estado, e não um órgão público. Parte da jurisprudência admite usucapião de imóvel dessas empresas quando ele não está ligado a um serviço público, e parte entende que o imóvel destinado à habitação popular tem proteção de bem público.",
+     "O STJ começou a julgar a questão em outubro de 2026 (REsp 2.226.773), sobre terreno da companhia de habitação do Rio de Janeiro. A relatora, ministra Nancy Andrighi, votou contra a usucapião, e o julgamento foi suspenso por pedido de vista. Até a decisão final, a usucapião contra a COHAB é aposta de risco.",
+     "Na prática, quem comprou a casa de um mutuário costuma ter caminho mais seguro na própria companhia, que tem procedimento para regularizar casas repassadas a terceiros. O [guia das casas da COHAB em Belém e Ananindeua](/artigo-cohab-belem-ananindeua-regularizacao.html) explica como saber em nome de quem a casa está e o que pedir."
+    ]
+   },
+   {
+    "titulo": "Terreno de marinha: existe alguma usucapião possível?",
+    "paragrafos": [
+     "A propriedade do terreno de marinha é da União e não pode ser usucapida. Quando o terreno já foi **aforado** a um particular, porém, ele tem o chamado **domínio útil**, um direito que se compra, se vende e se herda, e os tribunais admitem a usucapião desse domínio útil contra o particular que o detém, sem prejudicar a União.",
+     "Esse pedido tem um ponto sensível: a União costuma participar e pode impugnar. Em 13.08.26, o Conselho Superior da Magistratura do TJSP encerrou um pedido de usucapião em cartório porque a União apontou que parte do imóvel era terreno de marinha, e mandou o caso para a Justiça. Em Belém, antes de qualquer passo, vale saber se o imóvel tem inscrição na SPU, o RIP, explicado no [guia do terreno de marinha em Belém](/artigo-terreno-de-marinha-belem-regua-1831.html).",
+     "Na Primeira Légua Patrimonial, o terreno é do município e o aforamento é administrado pela CODEM. A lógica é parecida: a usucapião não alcança o terreno do município, mas o domínio útil já aforado pode ser discutido. O [guia da 1ª e da 2ª Légua](/artigo-primeira-e-segunda-legua-patrimonial-belem-mapa-bairros.html) mostra os bairros de cada área."
+    ]
+   },
+   {
+    "titulo": "Se não dá usucapião, o que dá?",
+    "paragrafos": [
+     "Para quem mora em imóvel público urbano, há três instrumentos principais. Nenhum depende de vencer o poder público em uma ação de usucapião:",
+     "|| Instrumento | Para quem | O que entrega\nREURB e legitimação fundiária | Moradores de núcleo urbano informal consolidado até 22.12.2016 | Propriedade registrada, por ato do poder público\nConcessão de uso especial para moradia | Quem morava 5 anos, até 22.12.2016, em até 250 m² de área pública urbana, sem ter outro imóvel | Direito de uso registrado, que passa aos herdeiros\nAforamento ou ocupação na SPU ou na CODEM | Quem ocupa terreno de marinha ou da Légua | Inscrição regular, com foro ou taxa anual",
+     "A concessão de uso especial está na Medida Provisória 2.220/2001, com a data de corte dada pela Lei 13.465/2017. A REURB depende de o município ou o Estado instaurar o procedimento para o núcleo, e o artigo sobre [legitimação fundiária e usucapião](/artigo-legitimacao-fundiaria-x-usucapiao.html) mostra quando ela substitui a usucapião com vantagem."
+    ]
+   },
+   {
+    "titulo": "Como saber se o terreno é público?",
+    "paragrafos": [
+     "O primeiro documento é a **certidão da matrícula** no registro de imóveis. Se o imóvel tem matrícula em nome de particular, a usucapião é possível, mesmo que o terreno fique perto de área pública. Se está em nome da União, do Estado, do município ou de uma autarquia, a usucapião está fora.",
+     "Quando não há matrícula, a falta de registro não transforma o terreno em público. Nesse caso, é preciso verificar a SPU, a CODEM e o ITERPA, conforme a região. O artigo sobre [terreno sem matrícula e loteamento irregular](/artigo-usucapiao-terreno-sem-matricula-loteamento-irregular.html) explica essa verificação, e o [guia de usucapião](/artigo-usucapiao-quando-cabe.html) traz o teste rápido para saber se o caso aponta para a usucapião."
+    ]
+   }
+  ],
+  "destaque": "Em terreno público, o tempo não faz dono. O que faz dono é a regularização.",
+  "destaque_apos_secao": 0,
+  "perguntas": [
+   {
+    "pergunta": "Imóvel público pode ser usucapido?",
+    "resposta": "Não. A Constituição (arts. 183, § 3º, e 191) e o Código Civil (art. 102) proíbem a usucapião de bens da União, do Estado, do município e das suas autarquias, qualquer que seja o tempo de moradia. Quem mora nesses imóveis pode buscar a REURB, a concessão de uso especial para moradia ou o aforamento."
+   },
+   {
+    "pergunta": "Casa da COHAB pode ser usucapida?",
+    "resposta": "É uma questão em aberto. A COHAB-PA é sociedade de economia mista, e os tribunais divergem sobre a usucapião dos imóveis dessas empresas. O STJ começou a julgar o tema em 2026, com voto da relatora contra a usucapião. Em geral, o procedimento de regularização da própria companhia é mais seguro."
+   },
+   {
+    "pergunta": "Dá para fazer usucapião em terreno de marinha?",
+    "resposta": "Da propriedade, não, porque o terreno de marinha é da União. Quando o terreno já foi aforado a um particular, os tribunais admitem a usucapião do domínio útil contra esse particular. A União costuma participar do processo e pode impugnar, o que leva o pedido para a Justiça."
+   },
+   {
+    "pergunta": "Moro há 30 anos em área da Prefeitura. Tenho algum direito?",
+    "resposta": "Não à usucapião, mas há outros caminhos. Se o núcleo estava consolidado até 22.12.2016, a REURB pode levar ao título de propriedade. Quem morava cinco anos em até 250 m² nessa data, sem ter outro imóvel, pode ter direito à concessão de uso especial para moradia."
+   },
+   {
+    "pergunta": "Terreno sem registro é público?",
+    "resposta": "Não necessariamente. A falta de matrícula não basta para presumir que o terreno é público. É preciso verificar, conforme a região, a SPU, a CODEM e o ITERPA. Se não houver dono público, a usucapião pode ser pedida e abrirá uma matrícula nova para o imóvel."
+   }
+  ],
+  "relacionadas": [
+   "tjrs-usucapiao-imovel-autarquia-municipal-demhab-bem-publico-detencao-precaria",
+   "stj-usucapiao-terreno-sociedade-economia-mista-cehab-vista",
+   "tjsp-usucapiao-extrajudicial-uniao-terreno-marinha-impugnacao"
+  ],
+  "decisoes": [
+   "Área de reservatório desapropriada não se usucape: STJ, Terceira Turma, REsp 2.230.789, rel. Min. Nancy Andrighi, julgado em 10.11.26.",
+   "Terreno de companhia estadual de habitação: STJ, Terceira Turma, REsp 2.226.773, rel. Min. Nancy Andrighi, julgamento suspenso por pedido de vista (outubro de 2026).",
+   "Imóvel de autarquia municipal: TJRS, 19ª Câmara Cível, Apelação 5213503-83.2025.8.21.0001, rel. Des. Alexandre Fernandes Gastal, julgada em 29.10.26.",
+   "Área transferida ao município por REURB coletiva: TJPI, 2ª Câmara Especializada Cível, Apelação 0804093-33.2022.8.18.0031, rel. Des. Manoel de Sousa Dourado, publicada em 07.07.26.",
+   "Impugnação da União por terreno de marinha na usucapião em cartório: TJSP, Conselho Superior da Magistratura, Apelação 1000134-42.2024.8.26.0366, rel. Desa. Silvia Rocha, julgada em 13.08.26."
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Constituição Federal ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+   },
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Medida Provisória 2.220/2001 ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/mpv/2220.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei 13.465/2017 (REURB) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm"
+   },
+   {
+    "rotulo": "Migalhas · STJ nega usucapião de terreno submerso (10/11/2026) ↗",
+    "url": "https://www.migalhas.com.br/quentes/468287/3-turma-do-stj-nega-usucapiao-de-terreno-submerso"
+   },
+   {
+    "rotulo": "Migalhas · STJ julga usucapião de imóvel de sociedade de economia mista ↗",
+    "url": "https://www.migalhas.com.br/quentes/466415/stj-julga-usucapiao-em-imovel-de-sociedade-de-economia-mista"
+   },
+   {
+    "rotulo": "IRIB · usucapião de imóvel de autarquia municipal ↗",
+    "url": "https://www.irib.org.br/usucapiao-extraordinaria-bem-publico-autarquia-municipal-imprescritibilidade-impossibilidade/"
+   }
+  ],
+  "base_legal": [
+   "**Constituição Federal**, arts. 183, § 3º, e 191, parágrafo único (imóveis públicos não se usucapem)",
+   "**Código Civil**, art. 102 (bens públicos não estão sujeitos a usucapião)",
+   "**Medida Provisória 2.220/2001**, art. 1º (concessão de uso especial para moradia)",
+   "**Lei 13.465/2017**, arts. 9º e 23 (REURB e legitimação fundiária)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
+ },
+ {
+  "slug": "usucapiao-familiar-abandono-do-lar-dois-anos",
+  "titulo": "Usucapião familiar: o ex saiu de casa há dois anos. A casa pode ficar inteira para quem ficou?",
+  "titulo_seo": "Usucapião familiar: abandono do lar e 2 anos",
+  "titulo_capa": "O ex saiu de casa. A casa fica?",
+  "subtitulo": "A lei permite, em imóvel urbano de até 250 m², quando o outro abandonou o lar e a família. Mas sair de casa não é o mesmo que abandonar, e o prazo é curto para os dois lados.",
+  "descricao": "Usucapião familiar: quando quem ficou na casa após a separação fica com o imóvel inteiro em 2 anos. Requisitos, o que é abandono do lar e o limite de 250 m².",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "**Pode, em casos específicos.** O Código Civil (art. 1.240-A) permite que quem ficou no imóvel do casal adquira a parte do ex-cônjuge ou ex-companheiro que **abandonou o lar**, depois de **2 anos** de posse exclusiva, sem oposição.",
+   "O imóvel precisa ser **urbano**, ter **até 250 m²** no total, servir de moradia e quem pede não pode ter outro imóvel. E abandono não é qualquer saída de casa: é deixar a família e o imóvel sem amparo e sem reclamar a sua parte."
+  ],
+  "abertura": [
+   "O casal se separa, um sai de casa e o outro fica com os filhos. Ninguém fala em partilha, ninguém paga nada a ninguém, e o tempo passa. Dois anos depois, quem ficou quer saber se a casa já é toda sua.",
+   "A lei criou uma modalidade própria para essa situação, a mais curta de todas, mas com exigências que costumam ser esquecidas. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "O que a lei exige na usucapião familiar?",
+    "paragrafos": [
+     "A regra entrou no Código Civil em 2011, pela Lei 12.424, e é detalhada:",
+     "> “Aquele que exercer, por 2 (dois) anos ininterruptamente e sem oposição, posse direta, com exclusividade, sobre imóvel urbano de até 250m² (duzentos e cinquenta metros quadrados) cuja propriedade divida com ex-cônjuge ou ex-companheiro que abandonou o lar” | Código Civil, art. 1.240-A",
+     "- O imóvel é **do casal**, em nome dos dois ou dos dois por força do regime de bens.\n- É **urbano** e tem **até 250 m²**.\n- Quem pede **mora nele** com a família e **não tem outro imóvel**, urbano ou rural.\n- O outro **abandonou o lar**, e quem ficou exerce a posse sozinho, sem oposição, por **2 anos seguidos**.\n- O direito só pode ser reconhecido **uma vez** para a mesma pessoa.",
+     "O resultado é a propriedade inteira: quem ficou adquire a metade, ou a fração, que era do outro."
+    ]
+   },
+   {
+    "titulo": "Sair de casa é abandonar o lar?",
+    "paragrafos": [
+     "Não necessariamente, e é aqui que a maioria dos pedidos se decide. A doutrina e os tribunais entendem o abandono como a saída voluntária somada ao **desamparo da família**: quem saiu deixou de cuidar do imóvel, de contribuir para os filhos e de reclamar a sua parte. A Jornada de Direito Civil registrou esse entendimento no Enunciado 595.",
+     "Por isso, não é abandono a saída imposta por medida protetiva, a saída combinada com a promessa de partilha, nem a de quem continua pagando pensão e as despesas da casa. Quem saiu por violência doméstica, por exemplo, não perde o imóvel por ter se protegido. A mulher que ficou em casa e foi impedida de usar o imóvel tem outros caminhos, tratados no artigo sobre [violência patrimonial](/artigo-cartorio-violencia-patrimonial-mulher-provimento-222.html).",
+     "A **oposição** também interrompe o caminho. Se, dentro dos dois anos, o outro pediu o divórcio com partilha, cobrou aluguel pelo uso exclusivo ou notificou a sua intenção de dividir, a posse deixa de ser pacífica."
+    ]
+   },
+   {
+    "titulo": "E se o imóvel tiver mais de 250 m²?",
+    "paragrafos": [
+     "Então a usucapião familiar não cabe, nem sobre uma parte. Em 30.06.26, o STJ divulgou decisão unânime da Quarta Turma (rel. Min. Antonio Carlos Ferreira, processo em segredo de justiça) que negou o pedido de uma mulher que queria usucapir 250 m² de um imóvel de 360 m², como relata a [notícia do site](/noticia-usucapiao-familiar-limite-250-m2.html).",
+     "> “O limite de 250 m² qualifica o imóvel como um todo, e não apenas a fração que se pretende adquirir.” | Ministro Antonio Carlos Ferreira, relator",
+     "Nesses casos, restam a partilha no divórcio ou, com o tempo maior, as outras modalidades de usucapião, que exigem 10 ou 15 anos de posse exclusiva. Os prazos de cada uma estão no artigo sobre [quanto tempo é preciso para a usucapião](/artigo-usucapiao-quanto-tempo-prazos.html)."
+    ]
+   },
+   {
+    "titulo": "Usucapião familiar ou partilha no divórcio: o que compensa?",
+    "paragrafos": [
+     "Depende de onde está o outro. Se ele é localizável e aceita conversar, a **partilha** no divórcio, em cartório ou na Justiça, resolve o imóvel junto com o resto do patrimônio e permite compensar a parte dele com outros bens. O artigo sobre [divórcio com imóvel financiado](/artigo-divorcio-imovel-financiado-partilha.html) mostra como isso funciona quando ainda há dívida.",
+     "A usucapião familiar faz mais sentido quando o outro sumiu, não paga nada, não responde e nunca reclamou a casa. Ela pode ser pedida no cartório, se houver concordância, ou na Justiça. Antes de escolher, vale ver se a casa está registrada em nome do casal: imóvel só com contrato de gaveta ou em área pública muda a conta, como explicam o artigo sobre [recibo e contrato de gaveta](/artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html) e o de [imóvel público](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html)."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "Em bairros de Belém e Ananindeua, é comum o casal ter construído em terreno que não está registrado em nome de nenhum dos dois, ou em casa da COHAB ainda em nome do mutuário. Nesses casos, a usucapião familiar pressupõe que a propriedade seja do casal, e o primeiro passo é ver a matrícula.",
+     "Quem saiu de casa e quer preservar a sua parte deve agir dentro dos dois anos: pedir o divórcio com partilha, propor acordo por escrito ou formalizar a cobrança pelo uso exclusivo. A página sobre [divórcio e partilha em Belém](/advogado-divorcio-partilha-belem.html) explica esses caminhos."
+    ]
+   }
+  ],
+  "destaque": "Na usucapião familiar, o que conta não é quem saiu de casa, e sim quem deixou a família sem amparo.",
+  "destaque_apos_secao": 1,
+  "perguntas": [
+   {
+    "pergunta": "O que é usucapião familiar?",
+    "resposta": "É a modalidade do art. 1.240-A do Código Civil. Quem fica no imóvel urbano de até 250 m² que dividia com o ex-cônjuge ou ex-companheiro que abandonou o lar pode adquirir a parte dele depois de 2 anos de posse exclusiva, sem oposição, usando o imóvel como moradia e sem ter outro."
+   },
+   {
+    "pergunta": "Meu ex saiu de casa há 2 anos. A casa é minha?",
+    "resposta": "Não automaticamente. É preciso provar que ele abandonou o lar e a família, sem contribuir e sem reclamar a sua parte, e que você ficou sozinho no imóvel, sem oposição, por 2 anos. O imóvel deve ser urbano, ter até 250 m² e você não pode ter outro."
+   },
+   {
+    "pergunta": "Quem sai de casa perde o direito ao imóvel?",
+    "resposta": "Não por sair. A perda pela usucapião familiar exige abandono do lar com desamparo da família e dois anos sem oposição. Quem saiu por medida protetiva, por acordo ou continua pagando pensão e despesas não abandonou. Pedir a partilha ou notificar o outro preserva a sua parte."
+   },
+   {
+    "pergunta": "Usucapião familiar vale para imóvel maior que 250 m²?",
+    "resposta": "Não. O STJ decidiu em 2026 que o limite de 250 m² vale para o imóvel inteiro, e não para a parte pedida. Em imóvel maior, a saída é a partilha no divórcio ou outra modalidade de usucapião, com prazo de 10 ou 15 anos."
+   },
+   {
+    "pergunta": "A usucapião familiar pode ser feita em cartório?",
+    "resposta": "Pode, pela via extrajudicial do art. 216-A da Lei de Registros Públicos, quando não há impugnação. Se o ex-cônjuge ou ex-companheiro discordar, o pedido vai para a Justiça, onde o abandono do lar costuma ser discutido com testemunhas e documentos."
+   }
+  ],
+  "relacionadas": [
+   "usucapiao-familiar-limite-250-m2",
+   "tjgo-reintegracao-posse-ex-companheira-violencia-patrimonial-cidade-ocidental"
+  ],
+  "decisoes": [
+   "Limite de 250 m² vale para o imóvel inteiro: STJ, Quarta Turma, rel. Min. Antonio Carlos Ferreira, processo em segredo de justiça, decisão unânime divulgada em 30.06.26."
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "STJ · usucapião familiar e limite de 250 m² (30/06/2026) ↗",
+    "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/30062026-quarta-turma-afasta-usucapiao-familiar-sobre-parte-de-imovel-com-area-total-superior-a-250-m%C2%B2.aspx"
+   },
+   {
+    "rotulo": "Migalhas · usucapião familiar por abandono do lar ↗",
+    "url": "https://www.migalhas.com.br/coluna/familia-e-sucessoes/352327/a-usucapiao-especial-urbana-individual-por-abandono-do-lar"
+   },
+   {
+    "rotulo": "Planalto · Lei de Registros Públicos (Lei 6.015/1973) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   }
+  ],
+  "base_legal": [
+   "**Código Civil**, art. 1.240-A (usucapião familiar, incluído pela Lei 12.424/2011)",
+   "**Enunciado 595** da VII Jornada de Direito Civil (abandono do lar como abandono voluntário da posse e da família)",
+   "**Lei 6.015/1973**, art. 216-A (usucapião em cartório)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
+ },
+ {
+  "slug": "documentos-e-provas-para-usucapiao",
+  "titulo": "Documentos para usucapião: o que juntar, o que vale depois de muitos anos e o que ninguém deve fazer antes de pedir.",
+  "titulo_seo": "Documentos para usucapião: lista e provas",
+  "titulo_capa": "Documentos para usucapião",
+  "subtitulo": "A usucapião se ganha com prova de tempo e de comportamento de dono. Nenhum papel resolve sozinho, mas o conjunto certo, de épocas diferentes, costuma decidir o caso.",
+  "descricao": "Documentos para usucapião: lista do que juntar no cartório e na Justiça, que provas valem depois de muitos anos, testemunhas, planta e ata notarial.",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "Os documentos servem para provar **três coisas**: há quanto tempo a posse existe, que ela foi **de dono**, contínua e sem oposição, e **qual é a área**. Contas, IPTU, recibos, fotos, notas de obra e testemunhas provam as duas primeiras; a planta e o memorial descritivo, a terceira.",
+   "No cartório, a lei pede ainda **ata notarial**, **certidões negativas** e a **certidão da matrícula**. Na Justiça, as mesmas provas, com testemunhas ouvidas pelo juiz e, se preciso, perícia."
+  ],
+  "abertura": [
+   "Ninguém guarda papel pensando em usucapião. Quando a família decide regularizar, descobre que as contas antigas foram para o lixo, que o recibo de compra está apagado e que o vizinho que conhecia a história morreu. A boa notícia é que a lei não exige um documento por mês: exige um conjunto convincente.",
+   "Este guia organiza esse conjunto em uma lista de conferência. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "Que documentos a lei exige na usucapião em cartório?",
+    "paragrafos": [
+     "O art. 216-A da Lei de Registros Públicos lista o mínimo para o pedido extrajudicial:",
+     "1. **Ata notarial**, lavrada por tabelião, que atesta o tempo de posse do requerente e dos antecessores.\n2. **Planta e memorial descritivo** assinados por profissional habilitado, com a anotação de responsabilidade técnica (ART ou RRT), e, se possível, pelos vizinhos e pelo dono registrado.\n3. **Certidões negativas** dos distribuidores da comarca do imóvel e do domicílio do requerente.\n4. **Justo título** ou outros documentos que mostrem a origem, a continuidade, a natureza e o tempo da posse, como o pagamento de impostos e taxas.",
+     "A esses se somam a certidão da matrícula, quando existe, documentos pessoais e, para quem é casado, os do cônjuge. O cartório pode pedir outros conforme o caso. Os custos de cada etapa estão no artigo sobre [usucapião em cartório: prazo e custo no Pará](/artigo-usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa.html)."
+    ]
+   },
+   {
+    "titulo": "Quais provas mostram a posse de dono?",
+    "paragrafos": [
+     "As que mostram alguém **agindo como proprietário**, e não como inquilino ou hóspede. Quanto mais variadas e espalhadas no tempo, melhor:",
+     "|| Prova | O que mostra | Cuidado\nCarnês de IPTU e taxas | Que você assumiu o imposto do imóvel | Sozinho não basta: inquilino também paga\nContas de luz, água, internet | Moradia contínua no endereço | Guardar ao menos algumas de cada época\nRecibo, contrato ou cessão | A origem da posse e a intenção de comprar | Recibo antigo vale como justo título\nNotas de material e fotos de obras | Investimento de dono | Fotos com data ou com algo que situe a época\nCorrespondência, matrícula escolar, cadastro em posto de saúde | Endereço ao longo dos anos | Úteis para preencher lacunas\nTestemunhas (vizinhos, comerciantes) | O que todos sabiam sobre quem é o dono | Pessoas sem parentesco convencem mais",
+     "Imagens antigas de mapas na internet e fotos aéreas também ajudam a mostrar desde quando a construção existe. O artigo [moro há 40 anos no imóvel](/artigo-moro-ha-40-anos-no-imovel-tenho-algum-direito.html) mostra como montar a prova quando o tempo é muito longo."
+    ]
+   },
+   {
+    "titulo": "Perdi as contas antigas. E agora?",
+    "paragrafos": [
+     "Dá para reconstruir boa parte. A concessionária de energia e a de água costumam emitir **histórico de consumo** ou segunda via de contas antigas. A prefeitura emite **certidão de lançamento** ou de débitos do IPTU com o nome de quem consta no cadastro. Escola, posto de saúde, igreja e associação de moradores podem declarar desde quando a família está no endereço.",
+     "As **testemunhas** preenchem o que o papel não cobre. Elas não precisam saber datas exatas, mas devem conhecer a história: quem construiu, quem mora, se alguém já reclamou o imóvel. A ata notarial pode registrar essas declarações, e o tabelião pode ir ao local (Provimento 65/2017 do CNJ, hoje no Código Nacional de Normas)."
+    ]
+   },
+   {
+    "titulo": "O que não fazer antes de pedir a usucapião?",
+    "paragrafos": [
+     "Algumas atitudes bem-intencionadas enfraquecem a posse:",
+     "- **Assinar contrato de aluguel ou comodato** com quem aparece dizendo ser dono, ou recibo de aluguel: isso reconhece que o imóvel é de outro.\n- **Pedir autorização** por escrito ao dono registrado para reformar ou construir.\n- **Declarar em documento** que mora \"de favor\" ou \"com permissão\".\n- **Deixar de pagar** o IPTU e as contas, ou transferir as contas para o nome de outra pessoa sem registro do motivo.\n- **Sair do imóvel** e deixá-lo fechado por longos períodos, sem ninguém cuidando.",
+     "Se alguém já contestou a posse, o caminho muda, como explica o artigo sobre [o dono que aparece e contesta a usucapião](/artigo-usucapiao-contestada-o-dono-apareceu.html)."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "Antes de juntar qualquer prova, vale saber **de quem é o terreno**. Em Belém, a certidão da matrícula no registro de imóveis da área responde à pergunta; se não houver matrícula, é preciso consultar a SPU, para terreno de marinha, a CODEM, na Primeira Légua, e o ITERPA, em área rural do Estado. Terreno público muda todo o caminho, como mostra o artigo sobre [usucapião de imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html).",
+     "A planta e o memorial devem seguir as exigências do cartório da área, que podem incluir coordenadas georreferenciadas. Combinar o trabalho do engenheiro ou agrimensor só depois de ver a matrícula e os vizinhos evita pagar duas vezes."
+    ]
+   }
+  ],
+  "destaque": "Na usucapião, não existe o documento que resolve tudo. Existe o conjunto que conta a história sem lacunas.",
+  "destaque_apos_secao": 1,
+  "perguntas": [
+   {
+    "pergunta": "Quais documentos são necessários para a usucapião?",
+    "resposta": "No cartório: ata notarial, planta e memorial descritivo com ART ou RRT, certidões negativas dos distribuidores, certidão da matrícula e documentos que provem a posse, como IPTU, contas, recibos e fotos. Na Justiça, as mesmas provas, com testemunhas e, se preciso, perícia."
+   },
+   {
+    "pergunta": "Pagar IPTU garante a usucapião?",
+    "resposta": "Não sozinho. O IPTU é uma boa prova de comportamento de dono, mas inquilinos e pessoas que moram de favor também pagam. Ele precisa vir junto com outras provas: contas, obras, recibos, testemunhas e a ausência de oposição durante todo o prazo."
+   },
+   {
+    "pergunta": "Testemunha vale como prova de usucapião?",
+    "resposta": "Vale e costuma ser decisiva, sobretudo quando faltam papéis antigos. Vizinhos e comerciantes que conhecem a história do imóvel há anos convencem mais que parentes. No cartório, as declarações podem constar da ata notarial; na Justiça, as testemunhas são ouvidas em audiência."
+   },
+   {
+    "pergunta": "Não tenho recibo de compra. Posso pedir usucapião?",
+    "resposta": "Pode. A usucapião extraordinária dispensa título e boa-fé, e exige 15 anos de posse de dono, ou 10 se você mora no imóvel ou fez obras produtivas. O recibo, quando existe, pode reduzir o prazo na usucapião ordinária e ajuda a provar a origem da posse."
+   },
+   {
+    "pergunta": "Quem faz a planta para usucapião?",
+    "resposta": "Engenheiro, arquiteto ou técnico com habilitação, que assina a planta e o memorial descritivo e recolhe a anotação de responsabilidade técnica (ART ou RRT). O preço é livre. Vale ver antes a matrícula e as exigências do cartório da área, que pode pedir georreferenciamento."
+   }
+  ],
+  "relacionadas": [
+   "recibo-compra-venda-justo-titulo",
+   "tjsc-doacao-verbal-nao-impede-usucapiao-extraordinaria-blumenau-sentenca-anulada"
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Lei de Registros Públicos (Lei 6.015/1973) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Código de Processo Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+   }
+  ],
+  "base_legal": [
+   "**Lei 6.015/1973**, art. 216-A (documentos da usucapião em cartório)",
+   "**Provimento 65/2017 do CNJ**, incorporado ao Código Nacional de Normas (Provimento 149/2023)",
+   "**Código Civil**, arts. 1.238, 1.242 e 1.243 (modalidades e soma das posses)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
+ },
+ {
+  "slug": "usucapiao-com-recibo-ou-contrato-de-gaveta",
+  "titulo": "Comprei com recibo ou contrato de gaveta: dá usucapião? Dá, e o papel pode encurtar o prazo para 10 anos.",
+  "titulo_seo": "Usucapião com recibo ou contrato de gaveta",
+  "titulo_capa": "Recibo ou gaveta dá usucapião?",
+  "subtitulo": "O contrato de gaveta não faz dono, mas mostra que a posse começou como compra. Com ele, a usucapião ordinária pede 10 anos; sem ele, a extraordinária pede 15, ou 10 com moradia.",
+  "descricao": "Contrato de gaveta ou recibo dá usucapião? Prazo de 10 anos com justo título, quando a adjudicação compulsória é melhor e o que fazer se o vendedor sumiu.",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "**Dá.** O recibo ou o contrato de gaveta podem servir como **justo título** na usucapião ordinária, que exige **10 anos** de posse de dono, com boa-fé (Código Civil, art. 1.242). O STJ admitiu o recibo como justo título em 2026.",
+   "Se o preço foi pago e o vendedor é conhecido, a **adjudicação compulsória** pode ser mais rápida, porque não depende de prazo de posse. A usucapião é a saída quando o vendedor sumiu, morreu sem inventário ou a cadeia de contratos se perdeu."
+  ],
+  "abertura": [
+   "Comprar com contrato de gaveta é comum em Belém: o vendedor não tinha escritura, o comprador não tinha dinheiro para o cartório, e o negócio ficou no papel assinado. Anos depois, o vendedor some, e o comprador descobre que a casa continua no nome de outra pessoa.",
+   "O contrato não fez dele dono, como explica o artigo sobre [contrato de gaveta que vale, mas não faz dono](/artigo-contrato-de-gaveta-vale-mas-nao-faz-dono.html). Mas ele pesa, e muito, na usucapião. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "O contrato de gaveta conta como justo título?",
+    "paragrafos": [
+     "Conta. **Justo título** é o documento que, em tese, serviria para transferir a propriedade, mas tem algum defeito, como a falta de escritura ou de registro. A Jornada de Direito Civil entende que a expressão abrange qualquer ato que, em tese, seria hábil a transferir a propriedade, independentemente de registro (Enunciado 86).",
+     "Em 24.04.26, o STJ divulgou decisão unânime da Terceira Turma (REsp 2.215.421, rel. Min. Nancy Andrighi) que admitiu um **recibo de compra e venda** como justo título, como relata a [notícia do site](/noticia-recibo-compra-venda-justo-titulo.html). Para a relatora, o conceito não deve se limitar à documentação formalmente perfeita, sob pena de esvaziar a usucapião ordinária.",
+     "Com justo título e boa-fé, o prazo é de 10 anos:",
+     "> “Adquire também a propriedade do imóvel aquele que, contínua e incontestadamente, com justo título e boa-fé, o possuir por dez anos.” | Código Civil, art. 1.242"
+    ]
+   },
+   {
+    "titulo": "Qual o prazo com contrato de gaveta?",
+    "paragrafos": [
+     "Depende da modalidade que melhor se encaixa. O contrato abre a porta da ordinária, mas as outras continuam disponíveis:",
+     "|| Modalidade | Prazo | Exige\nOrdinária | 10 anos | Justo título (recibo, contrato) e boa-fé\nExtraordinária | 15 anos, ou 10 com moradia ou obras | Só posse de dono, sem título\nEspecial urbana | 5 anos | Imóvel urbano de até 250 m², moradia e nenhum outro imóvel",
+     "O prazo de 5 anos da ordinária, previsto no parágrafo único do art. 1.242, vale só para quem comprou com base em registro que depois foi cancelado, e não alcança o contrato de gaveta comum. O tempo de quem vendeu a posse pode ser **somado** ao do comprador (art. 1.243), o que ajuda quando a casa passou por várias mãos. O quadro completo está no artigo sobre [quanto tempo é preciso para a usucapião](/artigo-usucapiao-quanto-tempo-prazos.html)."
+    ]
+   },
+   {
+    "titulo": "E se eu não terminei de pagar?",
+    "paragrafos": [
+     "A posse que nasce de uma compra parcelada começa ligada ao contrato. Enquanto o comprador reconhece a dívida e o vendedor cobra, a usucapião contra o vendedor é difícil. A situação muda quando a posse passa a ser exercida como de dono e o vendedor fica inerte por todo o prazo.",
+     "Em decisão divulgada em 28.10.26, a 7ª Câmara Cível do TJGO reconheceu a usucapião de imóvel nunca quitado em Goiânia, porque a família construiu, pagou o IPTU e a vendedora não tomou medida judicial a tempo, como mostra a [notícia do site](/noticia-tjgo-usucapiao-compromisso-compra-venda-nao-quitado-interversao-posse.html). É um caso concreto, e a dívida pode continuar a ser discutida."
+    ]
+   },
+   {
+    "titulo": "Usucapião ou adjudicação compulsória?",
+    "paragrafos": [
+     "As duas resolvem o registro, por caminhos diferentes. A **adjudicação compulsória** obriga o vendedor, ou os herdeiros dele, a cumprir o contrato, e pode ser feita no cartório desde 2022. Ela exige preço pago e prova do negócio, mas dispensa prazo de posse. O artigo sobre [imóvel quitado sem escritura](/artigo-imovel-quitado-sem-escritura-adjudicacao-compulsoria.html) explica o procedimento.",
+     "A **usucapião** é melhor quando a cadeia de contratos tem buracos, o vendedor não é localizável, o preço não foi quitado ou o imóvel nem tem matrícula. Ela é aquisição originária: não depende de quem vendeu e abre caminho mesmo quando o dono registrado é desconhecido. Os documentos que ajudam nos dois casos estão na [lista de documentos para usucapião](/artigo-documentos-e-provas-para-usucapiao.html)."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "Em Belém, o contrato de gaveta muitas vezes envolve casa da COHAB, terreno de marinha ou imóvel financiado pela Caixa. Nesses casos, a usucapião contra o órgão ou o banco encontra obstáculos próprios, tratados nos artigos sobre [imóvel público, COHAB e marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html) e sobre [imóvel financiado](/artigo-usucapiao-imovel-financiado-banco-caixa.html).",
+     "Quando o terreno é particular, guardar todos os contratos da cadeia, com firma reconhecida quando houver, e os comprovantes de pagamento é o que transforma o contrato de gaveta de problema em prova. A página sobre [contrato de gaveta em Belém](/advogado-contrato-de-gaveta-belem.html) reúne os caminhos de regularização."
+    ]
+   }
+  ],
+  "destaque": "O contrato de gaveta não faz dono, mas faz prova: com ele, a posse começa como compra, e não como favor.",
+  "destaque_apos_secao": 0,
+  "perguntas": [
+   {
+    "pergunta": "Contrato de gaveta dá direito a usucapião?",
+    "resposta": "Sim. O contrato de gaveta pode servir como justo título na usucapião ordinária, que exige 10 anos de posse contínua, sem oposição e com boa-fé. Sem ele, a usucapião extraordinária pede 15 anos, ou 10 se a pessoa mora no imóvel ou fez obras produtivas."
+   },
+   {
+    "pergunta": "Recibo de compra serve para usucapião?",
+    "resposta": "Serve. Em 2026, a Terceira Turma do STJ (REsp 2.215.421) admitiu o recibo de compra e venda como justo título, porque mostra a intenção de transmitir a propriedade. O recibo, sozinho, não basta: é preciso provar o tempo e a posse de dono."
+   },
+   {
+    "pergunta": "Comprei com contrato de gaveta e o vendedor morreu. E agora?",
+    "resposta": "Se o preço foi pago, é possível pedir a adjudicação compulsória contra o espólio ou os herdeiros. Se a cadeia de contratos tem falhas ou os herdeiros não são localizados, a usucapião costuma ser o caminho, contando também o tempo de posse anterior."
+   },
+   {
+    "pergunta": "É melhor usucapião ou adjudicação compulsória?",
+    "resposta": "Com preço pago e vendedor identificado, a adjudicação compulsória costuma ser mais rápida, porque não exige prazo de posse. A usucapião é melhor quando há buracos na cadeia de contratos, dívida em aberto, vendedor desconhecido ou imóvel sem matrícula."
+   }
+  ],
+  "relacionadas": [
+   "recibo-compra-venda-justo-titulo",
+   "tjgo-usucapiao-compromisso-compra-venda-nao-quitado-interversao-posse",
+   "tjsp-cotia-usucapiao-extraordinaria-terreno-irmao-falecido-compromisso-compra-venda-1992"
+  ],
+  "decisoes": [
+   "Recibo de compra e venda como justo título: STJ, Terceira Turma, REsp 2.215.421, rel. Min. Nancy Andrighi, decisão unânime divulgada em 24.04.26.",
+   "Usucapião de imóvel não quitado: TJGO, 7ª Câmara Cível, rel. Des. Sebastião Luiz Fleury, decisão unânime divulgada em 28.10.26."
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "STJ · recibo como justo título (24/04/2026) ↗",
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24042026-Recibo-de-compra-e-venda-do-imovel-pode-servir-como-justo-titulo-em-acao-de-usucapiao-ordinaria.aspx"
+   },
+   {
+    "rotulo": "Registro de Imóveis do Brasil · decisão do TJGO ↗",
+    "url": "https://www.registrodeimoveis.org.br/familia-conquista-usucapiao-apos-ter-se-tornado-inadimplente"
+   },
+   {
+    "rotulo": "Planalto · Lei de Registros Públicos (Lei 6.015/1973) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   }
+  ],
+  "base_legal": [
+   "**Código Civil**, arts. 1.238, 1.242 e 1.243 (extraordinária, ordinária e soma das posses)",
+   "**Enunciado 86** da I Jornada de Direito Civil (justo título independe de registro)",
+   "**Lei 6.015/1973**, arts. 216-A e 216-B (usucapião e adjudicação compulsória em cartório)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
+ },
+ {
+  "slug": "usucapiao-terreno-sem-matricula-loteamento-irregular",
+  "titulo": "Terreno sem matrícula, sem escritura ou em loteamento irregular dá usucapião? Dá, e a sentença abre a matrícula que faltava.",
+  "titulo_seo": "Usucapião de terreno sem matrícula",
+  "titulo_capa": "Terreno sem matrícula dá usucapião?",
+  "subtitulo": "A falta de registro não impede a usucapião, e o STJ confirmou isso em 2026. O cuidado é outro: descobrir antes se o terreno é público.",
+  "descricao": "Terreno sem matrícula ou em loteamento irregular dá usucapião? O que o STJ decidiu em 2026, como saber se a área é pública e o que a usucapião não resolve.",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "**Dá.** A usucapião é forma **originária** de adquirir a propriedade: não depende de matrícula anterior nem de escritura. Em 2026, o STJ (AREsp 3.026.652) decidiu que a falta de matrícula individualizada não impede o pedido.",
+   "O loteamento irregular também não barra a usucapião, mas ela não regulariza o loteamento. Antes de tudo, é preciso descartar que o terreno seja **público**, porque aí a usucapião não cabe."
+  ],
+  "abertura": [
+   "Em muitos bairros de Belém e da região metropolitana, o lote foi comprado de quem dividiu uma área maior sem aprovação da prefeitura, ou de quem nunca teve escritura. Quando a família procura o cartório, ouve que o terreno \"não tem matrícula\" ou que \"a matrícula é da área toda\".",
+   "Isso não fecha a porta da usucapião, mas muda o caminho. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "Terreno sem matrícula pode ser usucapido?",
+    "paragrafos": [
+     "Pode. A usucapião não deriva do antigo dono: ela reconhece uma propriedade nova, que nasce da posse. Por isso, quando o terreno não tem registro, a sentença ou o reconhecimento em cartório leva à **abertura de matrícula** própria para o imóvel.",
+     "O STJ reforçou isso em decisão recente. Na sessão virtual de 20 a 27.10.26, a Terceira Turma (AREsp 3.026.652/DF, rel. Min. Ricardo Villas Bôas Cueva) afastou a exigência de matrícula individualizada para a usucapião de um terreno em parcelamento irregular no Distrito Federal e devolveu o caso ao tribunal de origem para examinar a posse, como mostra a [notícia do site](/noticia-stj-terceira-turma-usucapiao-matricula-individualizada-desnecessaria-aresp-3026652-df.html). A decisão não reconheceu a usucapião: tirou um obstáculo do caminho.",
+     "Quando o lote está dentro de uma matrícula maior, em nome do loteador ou de outra pessoa, o pedido indica essa matrícula e a área que se quer destacar, com planta e memorial."
+    ]
+   },
+   {
+    "titulo": "E se o loteamento for irregular?",
+    "paragrafos": [
+     "A irregularidade do loteamento não impede a usucapião do lote. Em 25.11.26, a 2ª Câmara Cível do TJMG (Apelação 1.0000.25.465336-3/001) manteve usucapião extraordinária de imóvel em parcelamento irregular em Nova Lima e afirmou que o registro não pode ser condicionado à regularização prévia de todo o loteamento, como relata a [notícia do site](/noticia-tjmg-segunda-camara-civel-usucapiao-extraordinaria-parcelamento-irregular-nova-lima.html).",
+     "O lote também pode ser menor do que a lei municipal exige. O STJ fixou, em recursos repetitivos (Tema 985), que a usucapião extraordinária não pode ser impedida porque a área é inferior ao módulo urbano previsto em lei municipal.",
+     "O limite é claro, porém: a usucapião regulariza o lote, e não o bairro. Rua, drenagem e infraestrutura continuam dependendo do município, e a fiscalização urbanística segue valendo. Quando o problema é do núcleo inteiro, a [REURB](/advogado-regularizacao-fundiaria-reurb-belem.html) costuma ser o instrumento adequado."
+    ]
+   },
+   {
+    "titulo": "Como saber se o terreno sem matrícula é público?",
+    "paragrafos": [
+     "A falta de registro não torna o terreno público, mas também não garante que seja particular. A verificação segue uma ordem prática:",
+     "1. **Certidão negativa ou de buscas** no registro de imóveis da área, para confirmar que não há matrícula nem transcrição antiga.\n2. **SPU**, para saber se é terreno de marinha ou acrescido, com ou sem inscrição (RIP).\n3. **CODEM**, se o imóvel está na Primeira Légua Patrimonial de Belém.\n4. **ITERPA**, se a área é rural ou de expansão urbana em terras do Estado.\n5. **Prefeitura**, para saber se a área é praça, rua projetada ou área institucional de loteamento.",
+     "Se algum desses órgãos for o dono, o caminho deixa de ser a usucapião e passa a ser a regularização, como explica o artigo sobre [imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html). A diferença entre ter matrícula e ter escritura está no artigo [matrícula x escritura](/artigo-matricula-do-imovel-e-escritura-diferenca.html)."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "Em Belém, a sobreposição de áreas é comum: o mesmo terreno pode estar em uma matrícula antiga, em terreno de marinha e na Primeira Légua. O [guia da 1ª e da 2ª Légua](/artigo-primeira-e-segunda-legua-patrimonial-belem-mapa-bairros.html) mostra os bairros de cada área. No interior do Pará, a verificação no ITERPA costuma vir primeiro.",
+     "Por isso, a planta e o memorial devem ser feitos depois das certidões, e não antes. A [lista de documentos para usucapião](/artigo-documentos-e-provas-para-usucapiao.html) mostra o restante da prova.",
+     "Outro cuidado é com os vizinhos. Sem matrícula, os limites do lote costumam ser conhecidos só pelo muro e pela memória dos moradores. Conversar com os confrontantes antes da medição, e colher a assinatura deles na planta, evita que uma divergência de poucos metros leve o pedido do cartório para a Justiça."
+    ]
+   }
+  ],
+  "destaque": "Sem matrícula não é sem dono. A primeira pergunta é se o dono é público.",
+  "destaque_apos_secao": 1,
+  "perguntas": [
+   {
+    "pergunta": "Terreno sem escritura pode ser usucapido?",
+    "resposta": "Pode. A usucapião não depende de escritura nem de matrícula anterior, porque é uma forma originária de adquirir a propriedade. É preciso provar a posse de dono pelo prazo legal e verificar antes se o terreno não é público, caso em que a usucapião não cabe."
+   },
+   {
+    "pergunta": "Lote em loteamento irregular pode ser usucapido?",
+    "resposta": "Pode. Os tribunais admitem a usucapião de lote em parcelamento irregular, e o TJMG decidiu em 2026 que o registro não depende da regularização prévia de todo o loteamento. A usucapião, porém, não regulariza o loteamento nem dispensa as exigências do município."
+   },
+   {
+    "pergunta": "Lote menor que o mínimo da prefeitura pode ser usucapido?",
+    "resposta": "Na usucapião extraordinária, sim. O STJ fixou em recursos repetitivos (Tema 985) que a área inferior ao módulo urbano previsto em lei municipal não impede o reconhecimento da usucapião, desde que os requisitos da posse estejam cumpridos."
+   },
+   {
+    "pergunta": "O que acontece com a matrícula depois da usucapião?",
+    "resposta": "Se o terreno não tinha matrícula, o registro da usucapião abre uma matrícula nova em nome de quem adquiriu. Se o lote estava dentro de uma matrícula maior, ele é destacado dela e ganha matrícula própria, conforme a planta e o memorial."
+   }
+  ],
+  "relacionadas": [
+   "stj-terceira-turma-usucapiao-matricula-individualizada-desnecessaria-aresp-3026652-df",
+   "tjmg-segunda-camara-civel-usucapiao-extraordinaria-parcelamento-irregular-nova-lima",
+   "tjpi-usucapiao-individual-area-reurb-transferida-municipio-parnaiba-bem-publico"
+  ],
+  "decisoes": [
+   "Falta de matrícula individualizada não impede a usucapião: STJ, Terceira Turma, AREsp 3.026.652/DF, rel. Min. Ricardo Villas Bôas Cueva, sessão virtual de 20 a 27.10.26.",
+   "Parcelamento irregular não impede a usucapião extraordinária: TJMG, 2ª Câmara Cível, Apelação 1.0000.25.465336-3/001, julgada em 25.11.26.",
+   "Área inferior ao módulo urbano municipal: STJ, Segunda Seção, Tema repetitivo 985 (REsps 1.667.842 e 1.667.843)."
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei de Registros Públicos (Lei 6.015/1973) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   },
+   {
+    "rotulo": "IRIB · STJ, AREsp 3.026.652 (matrícula individualizada) ↗",
+    "url": "https://www.irib.org.br/usucapiao-matricula-individualizada-desnecessidade/"
+   },
+   {
+    "rotulo": "IRIB · TJMG, usucapião em parcelamento irregular ↗",
+    "url": "https://www.irib.org.br/usucapiao-extraordinaria-parcelamento-irregular-do-solo-aquisicao-originaria-da-propriedade-previa-regularizacao-urbanistica-desnecessidade/"
+   },
+   {
+    "rotulo": "ConJur · STJ e o módulo urbano na usucapião extraordinária (07/12/2020) ↗",
+    "url": "https://www.conjur.com.br/2020-dez-07/stj-estabelece-entendimento-usucapiao-extraordinaria/"
+   }
+  ],
+  "base_legal": [
+   "**Código Civil**, art. 1.238 (usucapião extraordinária)",
+   "**Lei 6.015/1973**, art. 216-A (usucapião em cartório)",
+   "**STJ, Tema 985** (área inferior ao módulo urbano municipal)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
+ },
+ {
+  "slug": "usucapiao-na-justica-quanto-custa-quanto-demora",
+  "titulo": "Usucapião na Justiça: quanto custa, quanto demora e quando é de graça.",
+  "titulo_seo": "Usucapião na Justiça: custo, prazo e gratuidade",
+  "titulo_capa": "Usucapião na Justiça: custo e prazo",
+  "subtitulo": "A ação judicial é o caminho quando há conflito, dono desconhecido ou o cartório encerrou o pedido. Custa custas, perícia e advogado, e a lei garante a gratuidade a quem não pode pagar.",
+  "descricao": "Usucapião na Justiça: o que se paga (custas, perícia, edital, advogado), por que demora, quem tem justiça gratuita e quando ela vale mais que o cartório.",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "Na Justiça, quem pede paga as **custas do TJPA**, a **perícia**, se o juiz determinar, as **publicações** e o **advogado**. Quem não pode pagar tem direito à **justiça gratuita** (Código de Processo Civil, art. 98), que alcança até o registro da sentença.",
+   "A lei **não fixa prazo** para a ação terminar. O tempo depende de localizar e citar o dono e os vizinhos, da manifestação dos governos e de haver ou não contestação, e costuma ser maior que o do cartório."
+  ],
+  "abertura": [
+   "O cartório é o atalho quando todos concordam. Quando não concordam, quando o dono registrado é desconhecido ou quando a família não tem como antecipar ata notarial, planta e taxas, a usucapião vai para a Justiça.",
+   "Os custos e o tempo do cartório estão no artigo sobre [usucapião em cartório no Pará](/artigo-usucapiao-em-cartorio-quanto-tempo-demora-quanto-custa.html). Este guia trata da via judicial. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "O que se paga na usucapião judicial?",
+    "paragrafos": [
+     "Os gastos se dividem em quatro grupos:",
+     "|| Gasto | O que é | Observação\nCustas judiciais | Taxas cobradas pelo TJPA para processar a ação | Calculadas pela tabela do tribunal, atualizada todo ano\nPerícia | Engenheiro ou agrimensor nomeado pelo juiz para conferir a área | Só quando a planta é contestada ou insuficiente\nCitações e editais | Chamar o dono, os vizinhos e os interessados desconhecidos | Edital eletrônico reduz o custo\nAdvogado | Honorários combinados com o cliente | A tabela da OAB-PA serve de referência",
+     "A planta e o memorial descritivo também são necessários na Justiça, porque a sentença precisa descrever o imóvel para o registro. A diferença é que, na via judicial, nem sempre é preciso antecipar a ata notarial."
+    ]
+   },
+   {
+    "titulo": "Quem tem direito à justiça gratuita?",
+    "paragrafos": [
+     "Quem não tem recursos para pagar o processo sem prejudicar o próprio sustento. A regra está no Código de Processo Civil:",
+     "> “A pessoa natural ou jurídica, brasileira ou estrangeira, com insuficiência de recursos para pagar as custas, as despesas processuais e os honorários advocatícios tem direito à gratuidade da justiça” | Código de Processo Civil, art. 98",
+     "A declaração de pobreza feita por pessoa física se presume verdadeira (art. 99, § 3º), e o juiz só pode negar se houver elementos em sentido contrário. A gratuidade pode ser total, parcial ou permitir o parcelamento, e alcança os **emolumentos do registro** da sentença na matrícula (art. 98, § 1º, IX). É uma vantagem real da via judicial: no cartório, a gratuidade não tem a mesma previsão expressa, como explica o artigo [cartório ou Justiça](/artigo-usucapiao-cartorio-ou-justica-quem-pode-discordar.html).",
+     "Quem tem renda baixa pode também procurar a Defensoria Pública do Pará, que atua em ações de usucapião."
+    ]
+   },
+   {
+    "titulo": "Por que a usucapião na Justiça demora?",
+    "paragrafos": [
+     "Porque a lei exige chamar todos que possam ter interesse antes de declarar o novo dono. O proprietário registrado e os **vizinhos** são citados pessoalmente (Código de Processo Civil, art. 246, § 3º), e os interessados incertos são chamados por **edital** (art. 259, I). União, Estado e município costumam ser ouvidos sobre eventual interesse na área.",
+     "Cada um desses passos pode travar: o dono morreu e é preciso achar os herdeiros, um vizinho mudou de endereço, um ente público pede prazo para checar se a área é dele. Se alguém contesta, há audiência e prova, e o caso passa a seguir o rito de uma disputa comum, como mostra o artigo sobre [o dono que aparece e contesta](/artigo-usucapiao-contestada-o-dono-apareceu.html).",
+     "O que mais encurta o processo é chegar com a prova pronta: matrícula, planta, documentos de posse e testemunhas identificadas, como na [lista de documentos para usucapião](/artigo-documentos-e-provas-para-usucapiao.html)."
+    ]
+   },
+   {
+    "titulo": "Usucapião pode ser no juizado especial?",
+    "paragrafos": [
+     "Não. A ação de usucapião exige citação por edital dos interessados desconhecidos, e a lei dos juizados proíbe esse tipo de citação (Lei 9.099/1995, art. 18, § 2º). Por isso, ela corre na vara cível comum, ou na vara de registros públicos, onde houver.",
+     "Quando a União participa, por exemplo em terreno de marinha, o processo pode ir para a Justiça Federal. Em Belém, isso acontece com frequência, pelas razões explicadas no artigo sobre [imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html)."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "As custas do TJPA seguem a tabela publicada pelo tribunal e mudam a cada ano, por isso este guia não traz valores. O cálculo é feito na distribuição da ação, e o advogado consegue estimar o total antes de entrar com o pedido.",
+     "Para quem não tem dinheiro para antecipar os custos do cartório, a via judicial com justiça gratuita costuma ser o caminho possível, mesmo sendo mais lenta. A página sobre [usucapião em Belém](/advogado-usucapiao-belem.html) resume as duas vias."
+    ]
+   }
+  ],
+  "destaque": "Na Justiça, a usucapião é mais lenta, mas é o único caminho que a lei garante de graça a quem não pode pagar.",
+  "destaque_apos_secao": 1,
+  "perguntas": [
+   {
+    "pergunta": "Quanto custa uma usucapião na Justiça?",
+    "resposta": "Depende do caso. Somam-se as custas do TJPA, calculadas pela tabela do tribunal, a perícia, se o juiz determinar, as citações e editais, a planta e o memorial e os honorários do advogado. Quem não pode pagar tem direito à justiça gratuita, que inclui o registro da sentença."
+   },
+   {
+    "pergunta": "Quanto tempo demora a usucapião judicial?",
+    "resposta": "A lei não fixa prazo. O tempo depende de citar o dono e os vizinhos, da manifestação da União, do Estado e do município e de haver contestação. Processos sem disputa e com prova completa andam mais rápido; os contestados seguem o ritmo de uma ação comum."
+   },
+   {
+    "pergunta": "Existe usucapião gratuita?",
+    "resposta": "Na Justiça, sim: quem não tem recursos pode pedir a gratuidade (Código de Processo Civil, art. 98), que alcança custas, perícia e os emolumentos do registro da sentença. A Defensoria Pública do Pará também atua em usucapião para quem tem renda baixa."
+   },
+   {
+    "pergunta": "Usucapião pode ser feita no juizado especial?",
+    "resposta": "Não. A usucapião exige citação por edital dos interessados desconhecidos, e a Lei 9.099/1995 (art. 18, § 2º) proíbe esse tipo de citação nos juizados. A ação corre na vara cível ou de registros públicos, e na Justiça Federal quando a União participa."
+   }
+  ],
+  "relacionadas": [
+   "tjsp-csm-usucapiao-extrajudicial-herdeira-interditada-conflito-curadora-via-judicial",
+   "tjsp-usucapiao-extrajudicial-uniao-terreno-marinha-impugnacao"
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Código de Processo Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+   },
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei 9.099/1995 (juizados especiais) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm"
+   }
+  ],
+  "base_legal": [
+   "**Código de Processo Civil**, arts. 98 e 99 (gratuidade da justiça), 246, § 3º, e 259, I (citação dos confinantes e edital)",
+   "**Lei 9.099/1995**, art. 18, § 2º (proibição de citação por edital nos juizados)",
+   "**Código Civil**, arts. 1.238 a 1.242 (modalidades de usucapião)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
+ },
+ {
+  "slug": "usucapiao-contestada-o-dono-apareceu",
+  "titulo": "Apareceu o dono, ou um herdeiro dele, e contestou a usucapião: e agora? O que conta é o que aconteceu antes de o prazo fechar.",
+  "titulo_seo": "O dono apareceu e contestou a usucapião",
+  "titulo_capa": "O dono apareceu. E agora?",
+  "subtitulo": "A contestação não derruba a usucapião se o prazo já estava completo. Ela pesa quando houve oposição real durante a posse, e muda o caminho do cartório para a Justiça.",
+  "descricao": "O dono apareceu e contestou a usucapião? O que interrompe o prazo, o que não interrompe, o que acontece no cartório e na Justiça e como usar a usucapião como defesa.",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "**Depende de quando ele apareceu.** Se a posse de dono já tinha completado o prazo legal, sem oposição, a contestação posterior não apaga o direito: ela só leva a discussão para a Justiça.",
+   "Se, durante o prazo, o dono entrou com ação para retomar o imóvel ou o possuidor reconheceu o outro como dono, a contagem pode ter sido **interrompida**. No cartório, qualquer impugnação séria encerra a via extrajudicial e manda o pedido para o juiz."
+  ],
+  "abertura": [
+   "Durante vinte anos, ninguém apareceu. Basta a família pedir a usucapião, e surge um neto do antigo dono, uma empresa que diz ter comprado a área ou um vizinho que discorda da cerca. A reação natural é achar que tudo está perdido.",
+   "Não está, mas a resposta depende de datas e de atos concretos, e não do susto. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "Contestar depois do prazo derruba a usucapião?",
+    "paragrafos": [
+     "Não. A propriedade é adquirida quando a posse completa o prazo com todos os requisitos. A sentença ou o registro apenas **reconhecem** algo que já aconteceu. Se o dono só reage depois disso, ele chega tarde: pode discutir se os requisitos existiram, mas não interromper um prazo que já terminou.",
+     "Por isso, a defesa costuma girar em torno de três perguntas: a posse era de dono ou de favor, ela foi contínua e houve alguma oposição real antes de o prazo fechar. Quem mora há décadas encontra essa discussão no artigo [moro há 40 anos no imóvel](/artigo-moro-ha-40-anos-no-imovel-tenho-algum-direito.html)."
+    ]
+   },
+   {
+    "titulo": "O que interrompe o prazo da usucapião?",
+    "paragrafos": [
+     "O Código Civil aplica à usucapião as regras que interrompem a prescrição (art. 1.244). Na prática, os atos que mais pesam são:",
+     "- **Ação judicial** do dono para retomar o imóvel, como reintegração de posse ou reivindicatória, com citação válida.\n- **Reconhecimento** pelo possuidor de que o imóvel é de outro: contrato de aluguel, comodato, pedido de autorização, promessa de desocupar.\n- **Perda da posse**: sair do imóvel e deixá-lo com outra pessoa.",
+     "Já a carta, o recado ou a **notificação extrajudicial** isolada, sem medida concreta depois, costumam não bastar. Em decisão divulgada em 28.10.26, o TJGO reconheceu a usucapião porque a vendedora só notificou os ocupantes fora da Justiça e não tomou providência judicial a tempo, como relata a [notícia do site](/noticia-tjgo-usucapiao-compromisso-compra-venda-nao-quitado-interversao-posse.html)."
+    ]
+   },
+   {
+    "titulo": "O que acontece no cartório quando alguém impugna?",
+    "paragrafos": [
+     "A via do cartório depende de não haver conflito. Se o dono registrado, um vizinho ou o poder público apresenta **impugnação** fundamentada, o oficial tenta a conciliação e, sem acordo, encerra o procedimento e remete o caso ao juiz, cabendo ao requerente adaptar o pedido (Lei 6.015/1973, art. 216-A, § 10).",
+     "Os documentos já reunidos, como a ata notarial e a planta, continuam úteis na ação. Em 13.08.26, o Conselho Superior da Magistratura do TJSP encerrou um pedido em cartório porque a União apontou terreno de marinha, e mandou a discussão para a Justiça. O artigo [cartório ou Justiça](/artigo-usucapiao-cartorio-ou-justica-quem-pode-discordar.html) compara as duas vias."
+    ]
+   },
+   {
+    "titulo": "O dono entrou com ação para me tirar. Posso alegar usucapião?",
+    "paragrafos": [
+     "Pode. A usucapião pode ser usada como **defesa** na ação em que o dono pede o imóvel de volta:",
+     "> “O usucapião pode ser argüido em defesa.” | Súmula 237 do Supremo Tribunal Federal",
+     "Se o juiz reconhecer que o prazo já estava completo, o pedido do dono é negado. Para registrar o imóvel em nome da família, porém, costuma ser preciso pedir o reconhecimento da usucapião, na própria defesa, quando a lei processual permitir, ou em ação própria. A diferença entre as ações possessórias está no artigo [reintegração de posse x imissão na posse](/artigo-reintegracao-de-posse-x-imissao-na-posse.html).",
+     "Até lá, a regra prática é não assinar nada: acordo, contrato de aluguel ou termo de desocupação podem ser usados como reconhecimento de que o imóvel é do outro."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "Em Belém, a impugnação mais comum não vem de um dono particular, e sim da União ou do município, quando a área toca terreno de marinha ou a Primeira Légua. Nesses casos, a discussão deixa de ser sobre o prazo e passa a ser sobre a natureza do terreno, como mostra o artigo sobre [imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html).",
+     "Quando a contestação vem de herdeiros, o ponto central costuma ser se a posse era exclusiva ou compartilhada com a família, tema do artigo sobre o [herdeiro e o imóvel da família](/artigo-herdeiro-usucapiao-imovel-da-familia-posse-exclusiva.html)."
+    ]
+   }
+  ],
+  "destaque": "Na usucapião, o dono que aparece depois do prazo pode discutir a prova, mas não ressuscita um prazo que já terminou.",
+  "destaque_apos_secao": 0,
+  "perguntas": [
+   {
+    "pergunta": "O dono pode impedir a usucapião depois de 15 anos?",
+    "resposta": "Se a posse de dono já completou o prazo, sem interrupção e sem oposição, a contestação posterior não apaga o direito. O dono pode discutir se os requisitos existiram, por exemplo alegando que a posse era de favor, mas não interromper um prazo que já terminou."
+   },
+   {
+    "pergunta": "Notificação extrajudicial interrompe a usucapião?",
+    "resposta": "Em geral, não basta. O que interrompe o prazo é a ação judicial do dono com citação válida, o reconhecimento do outro como dono pelo possuidor ou a perda da posse. A notificação isolada, sem medida concreta depois, costuma ser vista como insuficiente pelos tribunais."
+   },
+   {
+    "pergunta": "O que acontece se alguém contestar a usucapião em cartório?",
+    "resposta": "O oficial tenta conciliar. Sem acordo, encerra o procedimento extrajudicial e remete o caso ao juiz, e o requerente adapta o pedido à ação judicial (Lei 6.015/1973, art. 216-A, § 10). Ata notarial, planta e documentos continuam servindo como prova."
+   },
+   {
+    "pergunta": "Posso alegar usucapião numa ação de reintegração de posse?",
+    "resposta": "Pode. A Súmula 237 do STF admite a usucapião como defesa. Se o prazo já estava completo, o pedido do dono é negado. Para registrar o imóvel em seu nome, porém, costuma ser preciso obter o reconhecimento da usucapião em pedido próprio."
+   }
+  ],
+  "relacionadas": [
+   "tjgo-usucapiao-compromisso-compra-venda-nao-quitado-interversao-posse",
+   "tjsp-usucapiao-extrajudicial-uniao-terreno-marinha-impugnacao",
+   "stj-terceira-turma-reintegracao-posse-fazenda-ex-companheiro-esbulho-resp-2231245"
+  ],
+  "decisoes": [
+   "Notificação extrajudicial sem medida concreta não impediu a usucapião: TJGO, 7ª Câmara Cível, rel. Des. Sebastião Luiz Fleury, decisão unânime divulgada em 28.10.26.",
+   "Impugnação da União encerra a usucapião em cartório: TJSP, Conselho Superior da Magistratura, Apelação 1000134-42.2024.8.26.0366, rel. Desa. Silvia Rocha, julgada em 13.08.26."
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei de Registros Públicos (Lei 6.015/1973) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Código de Processo Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+   },
+   {
+    "rotulo": "Registro de Imóveis do Brasil · decisão do TJGO ↗",
+    "url": "https://www.registrodeimoveis.org.br/familia-conquista-usucapiao-apos-ter-se-tornado-inadimplente"
+   },
+   {
+    "rotulo": "IRIB · TJSP, impugnação da União na usucapião extrajudicial ↗",
+    "url": "https://www.irib.org.br/usucapiao-extrajudicial-uniao-federal-impugnacao-terreno-de-marinha/"
+   }
+  ],
+  "base_legal": [
+   "**Código Civil**, arts. 1.244 e 202 (causas que interrompem o prazo)",
+   "**Lei 6.015/1973**, art. 216-A, § 10 (impugnação na usucapião em cartório)",
+   "**Súmula 237 do STF** (usucapião como defesa)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
+ },
+ {
+  "slug": "usucapiao-imovel-financiado-banco-caixa",
+  "titulo": "Imóvel financiado ou com dívida no banco dá usucapião? Contra a Caixa, no SFH, o STJ diz que não, e o caminho é outro.",
+  "titulo_seo": "Usucapião de imóvel financiado ou da Caixa",
+  "titulo_capa": "Imóvel financiado dá usucapião?",
+  "subtitulo": "Quem comprou de gaveta um imóvel ainda financiado, ou ocupa imóvel retomado pelo banco, costuma esbarrar na mesma regra: o STJ trata o imóvel do Sistema Financeiro da Habitação como bem público.",
+  "descricao": "Imóvel financiado pela Caixa dá usucapião? O que o STJ decidiu sobre imóveis do SFH, a alienação fiduciária e como regularizar a compra de gaveta com o banco.",
+  "area": "Usucapião",
+  "formato": "guia",
+  "resposta": [
+   "**Em regra, não contra a Caixa no SFH.** A Terceira Turma do STJ decidiu (REsp 1.448.026 e REsp 1.874.632) que imóvel vinculado ao Sistema Financeiro da Habitação deve ser tratado como bem público e, por isso, não pode ser usucapido, nem quando abandonado.",
+   "Na **alienação fiduciária**, o imóvel fica em nome do banco até a quitação, e quem o ocupa pelo contrato não tem posse de dono contra ele. O caminho costuma ser regularizar a compra com o banco ou quitar e transferir."
+  ],
+  "abertura": [
+   "O vendedor estava pagando o financiamento, passou a casa por contrato de gaveta e prometeu transferir quando quitasse. Anos depois, ele sumiu, as parcelas atrasaram ou o banco retomou o imóvel. O comprador, que mora lá há mais de dez anos, pensa na usucapião.",
+   "Aqui, quem está do outro lado não é uma pessoa, e sim um banco, muitas vezes com dinheiro público. Isso muda a resposta. Este texto faz parte do [guia completo de usucapião](/artigo-usucapiao-quando-cabe.html), que reúne requisitos, prazos, provas e caminhos."
+  ],
+  "secoes": [
+   {
+    "titulo": "Por que o imóvel da Caixa no SFH não se usucape?",
+    "paragrafos": [
+     "Porque o STJ entende que o imóvel financiado com recursos do Sistema Financeiro da Habitação cumpre uma finalidade pública. Em 2016, a Terceira Turma (REsp 1.448.026, rel. Min. Nancy Andrighi) concluiu que o imóvel vinculado ao SFH deve ser tratado como bem público e, por isso, é imprescritível, isto é, não se adquire pelo tempo.",
+     "Em 2021, a mesma turma (REsp 1.874.632, rel. Min. Nancy Andrighi) aplicou a regra a uma construção abandonada pela Caixa. Para a relatora, o abandono não muda a natureza pública do bem, e a inércia dos gestores não justifica a ocupação.",
+     "> “Em verdade, mesmo o eventual abandono de imóvel público não possui o condão de alterar a natureza jurídica que o permeia.” | Ministra Nancy Andrighi, relatora (REsp 1.874.632)",
+     "O efeito é o mesmo da regra dos imóveis públicos, explicada no artigo sobre [imóvel público, COHAB e terreno de marinha](/artigo-usucapiao-imovel-publico-cohab-terreno-de-marinha.html)."
+    ]
+   },
+   {
+    "titulo": "E na alienação fiduciária com outros bancos?",
+    "paragrafos": [
+     "Na alienação fiduciária, a forma mais comum de financiamento hoje, o imóvel fica registrado em nome do **banco** até a última parcela. O comprador tem a posse por causa do contrato, e é justamente o contrato que reconhece o banco como dono. Enquanto ele existe, essa posse não é de dono contra o banco.",
+     "Quem comprou de gaveta do mutuário entra nessa mesma situação: recebe uma posse que veio do contrato com o banco. Se as parcelas atrasam, o banco pode consolidar a propriedade e levar o imóvel a leilão, nos prazos da Lei 9.514/1997, e o tempo de moradia não impede isso.",
+     "Isso não significa que o ocupante fique sem nenhum direito. Quem pagou parcelas por conta do vendedor pode cobrar dele o que pagou, e quem fez benfeitorias de boa-fé pode discutir indenização. Mas esses direitos são contra o vendedor, e não uma forma de virar dono do imóvel contra o banco."
+    ]
+   },
+   {
+    "titulo": "Comprei de gaveta um imóvel financiado. Qual o caminho?",
+    "paragrafos": [
+     "O caminho mais seguro passa pelo banco, e não contra ele:",
+     "|| Situação | Caminho possível\nFinanciamento em dia, vendedor localizável | Transferência do contrato com anuência do banco, ou quitação e escritura\nContrato de gaveta antigo, do SFH | Regularização prevista na Lei 10.150/2000, conforme a data do contrato\nFinanciamento quitado, vendedor sumiu | Termo de quitação e adjudicação compulsória contra o vendedor\nImóvel retomado e leiloado | Discutir o leilão ou negociar com quem arrematou",
+     "O artigo sobre [contrato de gaveta de imóvel financiado pela Caixa](/artigo-contrato-de-gaveta-imovel-financiado-caixa.html) detalha cada um desses passos, e o de [imóvel quitado sem escritura](/artigo-imovel-quitado-sem-escritura-adjudicacao-compulsoria.html) mostra a adjudicação compulsória."
+    ]
+   },
+   {
+    "titulo": "Depois de quitado, a usucapião volta a ser possível?",
+    "paragrafos": [
+     "Quitado o financiamento, o banco dá baixa na garantia, e o imóvel volta a ser um bem particular comum, em nome do vendedor. A partir daí, a usucapião contra o vendedor ou os herdeiros dele passa a ser discutível, com as regras gerais, inclusive o uso do contrato de gaveta como justo título, explicado no artigo sobre [usucapião com recibo ou contrato de gaveta](/artigo-usucapiao-com-recibo-ou-contrato-de-gaveta.html).",
+     "Em geral, porém, com o preço pago e o vendedor identificado, a adjudicação compulsória resolve mais rápido."
+    ]
+   },
+   {
+    "titulo": "Em Belém e no Pará",
+    "paragrafos": [
+     "Em Belém, boa parte dos conjuntos habitacionais foi financiada pelo SFH, pela Caixa ou pela COHAB, e muitas casas mudaram de mãos por contrato de gaveta. Antes de pensar em usucapião, a certidão da matrícula mostra se ainda há **hipoteca** ou **alienação fiduciária** registrada e em favor de quem.",
+     "Se a garantia é da Caixa ou de outro agente do SFH, a regularização pelo banco costuma ser o único caminho seguro. A página sobre [contrato de gaveta em Belém](/advogado-contrato-de-gaveta-belem.html) reúne as opções."
+    ]
+   }
+  ],
+  "destaque": "Contra o banco do SFH, o tempo não corre. O caminho da regularização passa pelo contrato, e não pela usucapião.",
+  "destaque_apos_secao": 0,
+  "perguntas": [
+   {
+    "pergunta": "Imóvel financiado pela Caixa pode ser usucapido?",
+    "resposta": "Em regra, não. A Terceira Turma do STJ (REsp 1.448.026 e REsp 1.874.632) decidiu que imóvel vinculado ao Sistema Financeiro da Habitação deve ser tratado como bem público e não pode ser usucapido, nem quando abandonado pela Caixa."
+   },
+   {
+    "pergunta": "Comprei de gaveta um imóvel financiado. Posso pedir usucapião?",
+    "resposta": "Contra o banco, em regra não, porque a sua posse vem do contrato de financiamento, que reconhece o banco como dono ou credor. O caminho é regularizar com o banco: transferir o contrato, quitar e passar a escritura ou usar a regularização da Lei 10.150/2000 para contratos antigos do SFH."
+   },
+   {
+    "pergunta": "Imóvel com alienação fiduciária pode ser usucapido?",
+    "resposta": "Enquanto o contrato existe, quem ocupa pelo financiamento não tem posse de dono contra o banco, que é o proprietário fiduciário. Se as parcelas atrasam, o banco pode consolidar a propriedade e levar o imóvel a leilão, e o tempo de moradia não impede isso."
+   },
+   {
+    "pergunta": "Depois de quitado o financiamento, cabe usucapião?",
+    "resposta": "Pode caber, contra o vendedor ou os herdeiros dele, porque o imóvel volta a ser bem particular comum. Com o preço pago e o vendedor identificado, porém, a adjudicação compulsória costuma ser mais rápida e não depende de prazo de posse."
+   }
+  ],
+  "relacionadas": [],
+  "decisoes": [
+   "Imóvel vinculado ao SFH não pode ser usucapido: STJ, Terceira Turma, REsp 1.448.026, rel. Min. Nancy Andrighi (2016).",
+   "Construção do SFH abandonada pela Caixa continua bem público: STJ, Terceira Turma, REsp 1.874.632, rel. Min. Nancy Andrighi, unânime (divulgado em dezembro de 2021)."
+  ],
+  "fontes": [
+   {
+    "rotulo": "Planalto · Código Civil ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei 9.514/1997 (alienação fiduciária) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm"
+   },
+   {
+    "rotulo": "Planalto · Lei 10.150/2000 (contratos do SFH) ↗",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l10150.htm"
+   },
+   {
+    "rotulo": "AASP · STJ, imóveis do SFH não se usucapem (REsp 1.448.026) ↗",
+    "url": "https://www.aasp.org.br/?p=36315"
+   },
+   {
+    "rotulo": "ConJur · usucapião de imóvel abandonado do SFH (REsp 1.874.632) ↗",
+    "url": "https://www.conjur.com.br/2021-dez-23/nao-possivel-usucapiao-imovel-sfh-abandonado-stj//?print=1"
+   }
+  ],
+  "base_legal": [
+   "**Lei 9.514/1997** (alienação fiduciária de imóveis)",
+   "**Lei 10.150/2000**, art. 20 (regularização de contratos de gaveta do SFH)",
+   "**Código Civil**, arts. 102 e 1.238 (bens públicos e usucapião extraordinária)"
+  ],
+  "pagina_area": {
+   "arquivo": "advogado-usucapiao-belem.html",
+   "rotulo": "Usucapião em Belém",
+   "texto": "Modalidades, documentos e caminhos, no cartório ou na Justiça, para transformar a posse em propriedade registrada."
+  },
+  "data_publicacao": "2026-12-30"
  }
 ]

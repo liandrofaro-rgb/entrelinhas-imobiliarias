@@ -396,7 +396,72 @@ def cena_leguas():
             + '<text x="1000" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#c8a154" stroke="none">1627 · 1899</text>')
 
 
-CENAS = {'primeira-e-segunda-legua-patrimonial-belem-mapa-bairros': cena_leguas, 'iptu-belem-2027-o-que-muda-valor-venal-como-contestar': cena_iptu_belem, 'vender-imovel-2027-pessoa-fisica-paga-ibs-cbs': cena_vender_2027, 'comprar-imovel-divida-do-antigo-dono-risco-certidoes': cena_divida_antigo_dono, 'leilao-judicial-acordo-depois-da-arrematacao': cena_leilao_acordo, 'minha-casa-minha-vida-2027-belem-teto-juros': cena_mcmv_2027, 'moro-ha-40-anos-no-imovel-tenho-algum-direito': cena_quarenta_anos, 'filho-pode-usucapir-imovel-do-pai-vivo': cena_pai_filho, 'cohab-belem-ananindeua-regularizacao': cena_cohab, 'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'caso-heranca-quem-cuidou-da-casa': cena_caso_heranca, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
+# ---------- cluster usucapião (30/12/2026) ----------
+def _chao():
+    return '<polygon points="640,575 900,445 1160,575 900,705" fill="#12375b" fill-opacity=".55"/>'
+
+
+def _casa(cx, cy, a, h):
+    return (cube(cx, cy, a, h, *BLUE)
+            + f'<polygon points="{cx-a},{cy} {cx},{cy+a//2} {cx},{cy-a+15}" fill="#1e5e91"/><polygon points="{cx+a},{cy} {cx},{cy+a//2} {cx},{cy-a+15}" fill="#12375b"/>'
+            + f'<polygon points="{face("e", cx, cy, a, h, [(0.35, 0.35), (0.65, 0.35), (0.65, 1), (0.35, 1)])}" fill="#bcd3e6"/>')
+
+
+def _selo(texto, sub='', x=1040, y=240):
+    return (f'<circle cx="{x}" cy="{y}" r="74" fill="#c8a154"/><circle cx="{x}" cy="{y}" r="60" fill="none" stroke="#07172f" stroke-width="3"/>'
+            f'<text x="{x}" y="{y + (8 if not sub else 4)}" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="{46 if len(texto) < 4 else 32}" fill="#07172f" stroke="none">{texto}</text>'
+            + (f'<text x="{x}" y="{y + 32}" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="20" fill="#07172f" stroke="none">{sub}</text>' if sub else ''))
+
+
+def cena_bem_publico():
+    # prédio público com bandeira dourada ao lado de uma casa
+    return (_chao() + cube(860, 360, 120, 170, *PALE) + janelas('e', 860, 360, 120, 170, 3, 3, '#5f8fb8') + janelas('d', 860, 360, 120, 170, 3, 3, '#1e5e91')
+            + '<path d="M860 300 V170" stroke="#c8a154" stroke-width="8"/><polygon points="864,172 960,196 864,222" fill="#c8a154"/>'
+            + cube(1060, 520, 55, 45, *BLUE))
+
+
+def cena_familiar():
+    return _chao() + _casa(840, 420, 110, 110) + _selo('2', 'ANOS')
+
+
+def cena_documentos():
+    folhas = ''.join(f'<polygon points="{960 + k*14},{200 - k*18} {1110 + k*14},{230 - k*18} {1080 + k*14},{360 - k*18} {930 + k*14},{330 - k*18}" fill="{c}" stroke="#07172f" stroke-width="3"/>'
+                     for k, c in enumerate(['#bcd3e6', '#8fb8dc', '#c8a154']))
+    return _chao() + _casa(820, 430, 105, 105) + folhas
+
+
+def cena_recibo_gaveta():
+    return (_chao() + cube(860, 420, 130, 120, *BLUE)
+            + f'<polygon points="{face("d", 860, 420, 130, 120, [(0.2, 0.3), (0.8, 0.3), (0.8, 0.7), (0.2, 0.7)])}" fill="#07172f"/>'
+            + '<polygon points="900,330 1040,300 1060,380 920,410" fill="#c8a154" stroke="#07172f" stroke-width="3"/>'
+            + '<path d="M935 350 H1020 M940 372 H1000" stroke="#07172f" stroke-width="5"/>')
+
+
+def cena_sem_matricula():
+    lotes = ''
+    for i in range(3):
+        for j in range(3):
+            cx, cy = 820 + (i - j) * 90, 380 + (i + j) * 45
+            lotes += cube(cx, cy, 80, 14 if (i, j) != (1, 1) else 70, *(GOLD if (i, j) == (1, 1) else BLUE))
+    return lotes + '<path d="M1060 250 l40 40 M1100 250 l-40 40" stroke="#c8a154" stroke-width="10" stroke-linecap="round"/>'
+
+
+def cena_justica():
+    # fórum (pilares nas fachadas) e balança dourada
+    return (_chao() + cube(880, 360, 130, 160, *PALE) + janelas('e', 880, 360, 130, 160, 4, 1, '#1e5e91') + janelas('d', 880, 360, 130, 160, 4, 1, '#12375b')
+            + '<path d="M1070 170 V270 M1010 195 H1130" stroke="#c8a154" stroke-width="7" stroke-linecap="round"/>'
+            + '<path d="M995 195 l-20 40 h40 z M1125 195 l-20 40 h40 z" fill="#c8a154"/>')
+
+
+def cena_contestada():
+    return _chao() + _casa(820, 430, 105, 105) + cube(1050, 500, 60, 60, *PALE) + _selo('!', x=1040, y=230)
+
+
+def cena_financiado():
+    return _chao() + _casa(830, 430, 110, 110) + _selo('%', x=1040, y=240)
+
+
+CENAS = {'usucapiao-imovel-publico-cohab-terreno-de-marinha': cena_bem_publico, 'usucapiao-familiar-abandono-do-lar-dois-anos': cena_familiar, 'documentos-e-provas-para-usucapiao': cena_documentos, 'usucapiao-com-recibo-ou-contrato-de-gaveta': cena_recibo_gaveta, 'usucapiao-terreno-sem-matricula-loteamento-irregular': cena_sem_matricula, 'usucapiao-na-justica-quanto-custa-quanto-demora': cena_justica, 'usucapiao-contestada-o-dono-apareceu': cena_contestada, 'usucapiao-imovel-financiado-banco-caixa': cena_financiado, 'primeira-e-segunda-legua-patrimonial-belem-mapa-bairros': cena_leguas, 'iptu-belem-2027-o-que-muda-valor-venal-como-contestar': cena_iptu_belem, 'vender-imovel-2027-pessoa-fisica-paga-ibs-cbs': cena_vender_2027, 'comprar-imovel-divida-do-antigo-dono-risco-certidoes': cena_divida_antigo_dono, 'leilao-judicial-acordo-depois-da-arrematacao': cena_leilao_acordo, 'minha-casa-minha-vida-2027-belem-teto-juros': cena_mcmv_2027, 'moro-ha-40-anos-no-imovel-tenho-algum-direito': cena_quarenta_anos, 'filho-pode-usucapir-imovel-do-pai-vivo': cena_pai_filho, 'cohab-belem-ananindeua-regularizacao': cena_cohab, 'print-de-tela-vale-como-prova-no-processo-civil': cena_print_prova, 'adpf-1375-casamentos-antes-de-1988-partilhas-antigas': cena_adpf_1375, 'imovel-adjudicado-ocupado-pelo-estado-credor-recebe-o-valor': cena_adjudicado_estado, 'aluguel-reforma-tributaria-2027-quem-paga-ibs-cbs': cena_aluguel_tributo, 'aluguel-acima-da-inflacao-reajuste-segue-o-contrato': cena_aluguel_reajuste, 'condominio-furto-portaria-falha-de-quem-vigia': cena_furto_portaria, 'imovel-vendido-aos-netos-sem-pagamento-volta-ao-inventario': cena_colacao, 'herdeiro-usucapiao-imovel-da-familia-posse-exclusiva': cena_herdeiro, 'usucapiao-cartorio-ou-justica-quem-pode-discordar': cena_cartorio_justica, 'contrato-de-gaveta-vale-mas-nao-faz-dono': cena_gaveta, 'itbi-belem-base-de-calculo-e-capital-da-empresa': cena_itbi_belem, 'terreno-de-marinha-belem-regua-1831': cena_terreno_marinha, 'cartorio-violencia-patrimonial-mulher-provimento-222': cena_violencia_patrimonial, 'inventario-cartorio-itcmd-imposto-nao-sumiu': cena_inventario_itcmd, 'distrato-regime-define-retencao': cena_distrato, 'airbnb-condominio-destinacao-nao-plataforma': cena_airbnb, 'usucapiao-tempo-nao-faz-dono': cena_usucapiao}
 
 def quebra(titulo, limite=17):
     linhas, atual = [], ''
@@ -573,7 +638,7 @@ def main():
     # junto com os demais. Não há destaque fixo: o artigo mais novo aparece primeiro.
     FIXOS = [dict(arq='artigo-usucapiao-quando-cabe.html', capa='capa-usucapiao-quando-cabe-hero.svg', cat='usucapião',
                   meta='USUCAPIÃO · GUIA PRÁTICO', titulo='Usucapião: quando cabe, quando não cabe e como pedir.',
-                  data='2026-10-17'),
+                  data='2026-10-17', atualizado='2026-12-30'),
              dict(arq='artigo-cohab-belem-ananindeua-regularizacao.html', capa='capa-cohab-belem-ananindeua-regularizacao-hero.svg', cat='registro de imóveis',
                   gerar=dict(slug='cohab-belem-ananindeua-regularizacao', formato='guia', area='Regularização de imóveis', titulo_capa='Casa da COHAB: já é sua no papel?', titulo='', hero_local='Belém e Ananindeua', hero_titulo='Casa da COHAB'),
                   meta='REGISTRO DE IMÓVEIS · GUIA', titulo='Casa da COHAB em Belém e Ananindeua: ela já é sua no papel? Como saber e como regularizar.',
