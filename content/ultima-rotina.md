@@ -1,18 +1,19 @@
-# Última rotina — 2026-12-29 10:06 UTC
+# Última rotina — 2026-12-31 (UTC)
 
-## Publicado (1)
-- STJ: Justiça estadual pode julgar usucapião de terreno ocupado pelo Estado mesmo após adjudicação trabalhista — `stj-segunda-turma-usucapiao-estado-adjudicacao-trabalhista-competencia-justica-estadual-resp-1732024` — Migalhas https://www.migalhas.com.br/quentes/469149/stj-justica-estadual-pode-julgar-usucapiao-mesmo-apos-adjudicacao-trabalhista
+## Publicado (2)
+- TJSP: ocupação antiga de terreno não autoriza ampliar construção sobre o lote vizinho — `tjsp-20-camara-direito-privado-reintegracao-posse-ocupacao-antiga-nao-legitima-ampliacao-lote-vizinho-itaquera` — ConJur https://conjur.com.br/2026-dez-30/ocupacao-antiga-de-terreno-nao-autoriza-ampliar-construcao-sobre-lote-vizinho/
+- TRF-1 suspende desocupação coletiva no DF e envia caso à comissão de soluções fundiárias — `trf1-presidencia-suspende-desocupacao-coletiva-df-comissao-solucoes-fundiarias-adpf-828` — ConJur https://conjur.com.br/2026-dez-30/presidencia-do-trf-1-barra-desocupacao-prevista-para-as-vesperas-do-natal/
 
 ## Descartados
-- Já publicados: STJ imóvel submerso por hidrelétrica; todas as ementas do IRIB de 15–23/12; Airbnb/Tema 1.443; ConJur dezembro (TJ-RJ, propter rem, ITBI).
-- ConJur 25 e 28/12 (Tema 1.443, segurança em aluguel de curta temporada): artigos de análise, não notícia de decisão.
-- Informativos STJ 912–914 (bem de família, atraso na entrega, penhora de nua-propriedade): o texto bruto não carregou (a consulta devolve a página sem conteúdo); sem leitura da fonte, não publicados.
-- IBDFAM (CNJ Política de Cuidados; TJSC pensão a ex-marido): fora do escopo/já tratado. TJPA/CNJ/ANOREG: nada recente de 2026.
+- STJ Tema 1.158 (IPTU x credor fiduciário): a página lida é só um podcast, sem data de julgamento nem processo.
+- ConJur 29–30/12 (hospedagem por plataforma, Sisbajud, ITCMD/holdings, artigos de opinião): análise/opinião ou tema já coberto.
+- IBDFAM, Migalhas, IRIB: apenas conteúdo de convivência/pensão, tributário geral ou já publicado; recesso até 6/1/2027.
+- STF/TJPA/CNJ/STJ: nada novo e verificável encontrado.
 
 ## Fontes consultadas
-STJ, Migalhas, ConJur, IRIB, IBDFAM, ANOREG, TJPA, CNJ (buscas e páginas iniciais).
+ConJur, Migalhas, IRIB, IBDFAM, STJ, STF, CNJ, TJPA (buscas e páginas iniciais).
 
 ## Atenção do dono
-- Meta de 5 não atingida (1): recesso forense e pouca novidade ainda não publicada.
-- A notícia se baseia só na matéria do Migalhas (acórdão não lido). A fonte não informa data do julgamento nem se foi unânime; isso foi dito no texto.
+- Meta não atingida (2 de 5): recesso forense e poucas decisões novas.
+- Ambas baseadas só em matéria do ConJur (acórdão/decisão não lidos). Data da decisão do TRF-1 não informada; nome da relatora designada do TJSP não informado.
 - "Nas entrelinhas" é interpretação editorial.
